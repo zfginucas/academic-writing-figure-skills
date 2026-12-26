@@ -17,12 +17,14 @@ Provides:
 from __future__ import annotations
 
 import json
+import math
 import pathlib
 from typing import Any, Sequence
 
 import numpy as np
 import matplotlib.pyplot as plt
-from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Rectangle
+from matplotlib.colors import LinearSegmentedColormap
+from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
 
 
 # ---------------------------------------------------------------------------
@@ -389,7 +391,319 @@ def plot_pareto_frontier(
 
 
 # ---------------------------------------------------------------------------
-# 5. Dual Vector PDF + 300 DPI PNG Export
+# 5. Style 7 Primitives: Zero-Text-Box Geometric & Editorial Statistical Helpers
+#    (Distilled from N=60 ICML/NeurIPS/ICLR visual audit — eliminates prose boxes!)
+# ---------------------------------------------------------------------------
+def draw_shaded_hypersphere(
+    ax: plt.Axes,
+    cx: float,
+    cy: float,
+    r: float,
+    highlight: tuple[float, float] = (-0.32, 0.36),
+    zorder: float = 1.0,
+) -> Circle:
+    """Render a soft monochrome 3D-shaded unit sphere S^{d-1} with wireframe equator (ICML20/ICML24 style)."""
+    res = 120
+    xs = np.linspace(-1.0, 1.0, res)
+    ys = np.linspace(-1.0, 1.0, res)
+    X, Y = np.meshgrid(xs, ys)
+    R2 = X**2 + Y**2
+    Z = np.sqrt(np.clip(1.0 - R2, 0.0, 1.0))
+    lx, ly, lz = highlight[0], highlight[1], 0.85
+    norm = math.sqrt(lx * lx + ly * ly + lz * lz)
+    lam = np.clip((X * lx + Y * ly + Z * lz) / norm, 0.0, 1.0)
+    shade = np.clip(0.86 + 0.14 * lam - 0.10 * np.sqrt(np.clip(R2, 0.0, 1.0)), 0.74, 0.995)
+    rgba = np.zeros((res, res, 4))
+    rgba[..., 0] = shade * 0.985
+    rgba[..., 1] = shade * 0.990
+    rgba[..., 2] = shade * 1.000
+    rgba[..., 3] = np.where(R2 <= 1.0, 1.0, 0.0)
+    ax.imshow(rgba, extent=[cx - r, cx + r, cy - r, cy + r],
+              origin="lower", zorder=zorder, interpolation="bilinear")
+    circ = Circle((cx, cy), r, facecolor="none", edgecolor="#9BA6B2", lw=0.7, zorder=zorder + 2)
+    ax.add_patch(circ)
+    th = np.linspace(0.0, np.pi, 60)
+    ax.plot(cx + r * np.cos(th), cy - 0.28 * r * np.sin(th), color="#9BA6B2", lw=0.55, alpha=0.75, zorder=zorder + 1)
+    ax.plot(cx + r * np.cos(th), cy + 0.28 * r * np.sin(th), color="#9BA6B2", lw=0.5, ls="--", alpha=0.5, zorder=zorder + 1)
+    ax.plot(cx + 0.28 * r * np.sin(th), cy + r * np.cos(th), color="#B8C2CC", lw=0.45, ls=":", alpha=0.45, zorder=zorder + 1)
+    ax.scatter([cx], [cy], s=4, color="#8A95A0", zorder=zorder + 2)
+    return circ
+
+
+def draw_matrix_heatmap_strip(
+    ax: plt.Axes,
+    x: float,
+    y: float,
+    w: float,
+    h: float,
+    data: np.ndarray,
+    cmap_colors: Sequence[str] = ("#E8EEF4", "#F9FAFB", "#DF7E66", "#B83B24"),
+    top_label: str | None = None,
+    bottom_label: str | None = None,
+    fontsize: float = 6.5,
+) -> Rectangle:
+    """Render a miniature data/expression matrix heatmap tile strip instead of a text box."""
+    cmap = LinearSegmentedColormap.from_list("strip", list(cmap_colors))
+    ax.imshow(data, cmap=cmap, extent=[x, x + w, y, y + h], origin="lower", aspect="auto", zorder=3)
+    frame = Rectangle((x, y), w, h, facecolor="none", edgecolor="#7B8794", lw=0.6, zorder=4)
+    ax.add_patch(frame)
+    if top_label:
+        ax.text(x + w / 2, y + h + 0.03 * h, top_label, fontsize=fontsize, fontweight="bold",
+                color="#2B333C", ha="center", va="bottom")
+    if bottom_label:
+        ax.text(x + w / 2, y - 0.05 * h, bottom_label, fontsize=max(5.5, fontsize - 1.0),
+                color="#525D68", ha="center", va="top")
+    return frame
+
+
+def draw_weight_spectrum(
+    ax: plt.Axes,
+    x: float,
+    y: float,
+    w: float,
+    h: float,
+    weights: Sequence[float],
+    baseline: float = 1.0,
+    hi_count: int = 5,
+    lo_count: int = 6,
+    hi_color: str = "#C84B31",
+    lo_color: str = "#4A6FA5",
+    mid_color: str = "#C5CDD5",
+) -> None:
+    """Plot a miniature ordered feature/gene weight bar spectrum with dashed baseline."""
+    vals = np.asarray(weights, dtype=float)
+    vmax = max(float(vals.max()) * 1.05, baseline * 1.2)
+    ax.plot([x, x + w], [y, y], color="#8E99A4", lw=0.6, zorder=2)
+    y_base = y + h * (baseline / vmax)
+    ax.plot([x, x + w], [y_base, y_base], color="#A0ACB8", lw=0.5, ls="--", zorder=2)
+    xs = np.linspace(x + 0.02 * w, x + 0.98 * w, len(vals))
+    bw = (xs[1] - xs[0]) * 0.72 if len(vals) > 1 else w * 0.5
+    for idx, (bx, v) in enumerate(zip(xs, vals)):
+        col = hi_color if idx < hi_count else (lo_color if idx >= len(vals) - lo_count else mid_color)
+        ax.add_patch(Rectangle((bx - bw / 2, y), bw, h * (v / vmax), facecolor=col, edgecolor="none", zorder=3))
+
+
+def draw_bipartite_attention(
+    ax: plt.Axes,
+    x_left: float,
+    x_right: float,
+    y0: float,
+    y1: float,
+    weights: np.ndarray,
+    color: str = "#1F6E7A",
+) -> None:
+    """Draw a miniature cross-pool / bipartite attention chord diagram."""
+    n_l, n_r = weights.shape
+    yls = np.linspace(y0, y1, n_l)
+    yrs = np.linspace(y0, y1, n_r)
+    wmax = max(float(weights.max()), 1e-8)
+    for i, yl in enumerate(yls):
+        for j, yr in enumerate(yrs):
+            wn = float(weights[i, j]) / wmax
+            if wn > 0.22:
+                ax.plot([x_left, x_right], [yl, yr], color=color, lw=0.35 + 0.9 * wn,
+                        alpha=0.16 + 0.48 * wn, zorder=2.5)
+    ax.scatter([x_left] * n_l, yls, s=16, facecolor="white", edgecolor=color, lw=0.85, zorder=4)
+    ax.scatter([x_right] * n_r, yrs, s=16, facecolor=color, edgecolor="white", lw=0.4, zorder=4)
+
+
+def draw_eigen_spectrum(
+    ax: plt.Axes,
+    x: float,
+    y: float,
+    w: float,
+    h: float,
+    stabilized: Sequence[float],
+    collapsed: Sequence[float] | None = None,
+    bar_color: str = "#1F6E7A",
+    collapse_color: str = "#C84B31",
+) -> None:
+    """Plot a miniature backbone singular/eigenvalue bar spectrum with optional dashed collapse curve."""
+    ax.plot([x, x + w], [y, y], color="#8E99A4", lw=0.6, zorder=2)
+    ax.plot([x, x], [y, y + h], color="#8E99A4", lw=0.6, zorder=2)
+    s_arr = np.asarray(stabilized, dtype=float)
+    xs = np.linspace(x + 0.05 * w, x + 0.95 * w, len(s_arr))
+    bw = (xs[1] - xs[0]) * 0.68 if len(s_arr) > 1 else w * 0.5
+    smax = max(float(s_arr.max()), float(np.max(collapsed)) if collapsed is not None else 0.0, 1e-8)
+    for bx, v in zip(xs, s_arr):
+        ax.add_patch(Rectangle((bx - bw / 2, y), bw, h * (v / smax),
+                               facecolor=bar_color, alpha=0.78, edgecolor="none", zorder=3))
+    if collapsed is not None:
+        c_arr = np.asarray(collapsed, dtype=float)
+        ax.plot(xs[:len(c_arr)], y + h * (c_arr / smax), color=collapse_color, lw=0.95, ls="--", zorder=4)
+
+
+def draw_ot_coupling_with_marginals(
+    ax: plt.Axes,
+    x: float,
+    y: float,
+    size: float,
+    coupling: np.ndarray,
+    row_marginals: Sequence[float] | None = None,
+    cmap_colors: Sequence[str] = ("#FFFFFF", "#F9EAE5", "#E49179", "#C84B31"),
+    marginal_color: str = "#C48426",
+) -> None:
+    """Draw a sparse Optimal Transport coupling matrix P(j|i) with optional unequal left marginal mass bars."""
+    n = coupling.shape[0]
+    cmap = LinearSegmentedColormap.from_list("ot_seq", list(cmap_colors))
+    ax.imshow(coupling, cmap=cmap, vmin=0.0, vmax=max(float(coupling.max()), 1e-6),
+              extent=[x, x + size, y, y + size], origin="upper", aspect="equal", zorder=3)
+    for k in range(n + 1):
+        gp = k * (size / n)
+        ax.plot([x + gp, x + gp], [y, y + size], color="white", lw=0.45, zorder=3.5)
+        ax.plot([x, x + size], [y + gp, y + gp], color="white", lw=0.45, zorder=3.5)
+    ax.add_patch(Rectangle((x, y), size, size, facecolor="none", edgecolor="#7B8794", lw=0.65, zorder=4))
+    if row_marginals is not None:
+        rm = np.asarray(row_marginals, dtype=float)
+        rm = rm / max(float(rm.max()), 1e-8)
+        rh = (size / n) * 0.66
+        max_bar = size * 0.24
+        for i, v in enumerate(rm):
+            yc = y + size - (i + 0.5) * (size / n)
+            blen = max_bar * v
+            ax.add_patch(Rectangle((x - 0.04 * size - blen, yc - rh / 2), blen, rh,
+                                   facecolor=marginal_color, alpha=0.82, edgecolor="none", zorder=3.5))
+
+
+def draw_cell_glyph(
+    ax: plt.Axes,
+    x: float,
+    y: float,
+    r: float = 0.06,
+    edge: str = "#2B333C",
+    fill: str = "#FFFFFF",
+    nucleus_color: str = "#1F6E7A",
+    lw: float = 0.8,
+    zorder: float = 6.0,
+) -> None:
+    """Draw a crisp CloneOT-style cell-with-nucleus bio glyph."""
+    ax.add_patch(Circle((x, y), r, facecolor=fill, edgecolor=edge, lw=lw, zorder=zorder))
+    ax.add_patch(Circle((x + r * 0.12, y - r * 0.06), r * 0.44,
+                        facecolor=nucleus_color, edgecolor="none", alpha=0.85, zorder=zorder + 0.2))
+
+
+def draw_fire_badge(ax: plt.Axes, cx: float, cy: float, r: float = 0.055, zorder: float = 7.0) -> None:
+    """Draw a pure-vector trainable Fire badge (zero emoji font dependency)."""
+    ax.add_patch(Circle((cx, cy), r, facecolor="#FFF1E6", edgecolor="#EA580C", lw=0.75, zorder=zorder))
+    outer = [(cx, cy + r * 0.68), (cx + r * 0.42, cy + r * 0.05), (cx + r * 0.28, cy - r * 0.50),
+             (cx, cy - r * 0.58), (cx - r * 0.34, cy - r * 0.44), (cx - r * 0.40, cy + r * 0.10)]
+    inner = [(cx, cy + r * 0.16), (cx + r * 0.18, cy - r * 0.28), (cx, cy - r * 0.44), (cx - r * 0.18, cy - r * 0.26)]
+    ax.add_patch(Polygon(outer, closed=True, facecolor="#EA580C", edgecolor="none", zorder=zorder + 0.2))
+    ax.add_patch(Polygon(inner, closed=True, facecolor="#FBBF24", edgecolor="none", zorder=zorder + 0.3))
+
+
+def draw_snowflake_badge(ax: plt.Axes, cx: float, cy: float, r: float = 0.055, zorder: float = 7.0) -> None:
+    """Draw a pure-vector frozen Snowflake badge (zero emoji font dependency)."""
+    ax.add_patch(Circle((cx, cy), r, facecolor="#EBF5FF", edgecolor="#2563EB", lw=0.75, zorder=zorder))
+    for k in range(3):
+        ang = math.radians(k * 60.0 + 30.0)
+        dx, dy = r * 0.64 * math.cos(ang), r * 0.64 * math.sin(ang)
+        ax.plot([cx - dx, cx + dx], [cy - dy, cy + dy], color="#2563EB", lw=0.75,
+                solid_capstyle="round", zorder=zorder + 0.2)
+    ax.scatter([cx], [cy], s=4, color="#2563EB", zorder=zorder + 0.3)
+
+
+def plot_paired_dumbbell(
+    ax: plt.Axes,
+    labels: Sequence[str],
+    ctrl_vals: Sequence[float],
+    true_vals: Sequence[float],
+    colors: Sequence[str] | None = None,
+    sig_flags: Sequence[bool] | None = None,
+    ref_line: float | None = None,
+    xlabel: str = "Metric (%)",
+) -> None:
+    """Plot a despined horizontal paired-lift dumbbell chart (hollow control -> solid model)."""
+    n = len(labels)
+    ys = np.arange(n)[::-1]
+    cols = list(colors) if colors is not None else ["#8E99A4"] * n
+    sigs = list(sig_flags) if sig_flags is not None else [False] * n
+    if ref_line is not None:
+        ax.axvline(ref_line, color="#2B333C", lw=0.85, ls="--", zorder=1)
+    for y, c_v, t_v, col, sig in zip(ys, ctrl_vals, true_vals, cols, sigs):
+        ax.axhline(y, color="#DCE1E6", lw=0.4, zorder=0)
+        ax.plot([c_v, t_v], [y, y], color=col, lw=1.5, alpha=0.85, zorder=2)
+        ax.scatter([c_v], [y], s=18, facecolor="white", edgecolor="#7B8794", lw=0.8, zorder=3)
+        ax.scatter([t_v], [y], s=26, facecolor=col, edgecolor="white", lw=0.45, zorder=4)
+        ax.text(max(c_v, t_v) + 0.35, y, f"{t_v:.1f}%" + ("*" if sig else ""),
+                fontsize=6.2, va="center", ha="left", color=col, fontweight="bold" if sig else "normal")
+    ax.set_yticks(ys)
+    ax.set_yticklabels(labels)
+    ax.set_xlabel(xlabel)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+
+
+def plot_aligned_dual_bars(
+    ax_left: plt.Axes,
+    ax_right: plt.Axes,
+    labels: Sequence[str],
+    left_vals: Sequence[float],
+    right_vals: Sequence[float],
+    colors: Sequence[str],
+    left_xlabel: str,
+    right_xlabel: str,
+    left_xlim: tuple[float, float] | None = None,
+    right_xlim: tuple[float, float] | None = None,
+) -> None:
+    """Plot two borderless horizontal bar columns sharing one y-axis (clean replacement for dual y-axes)."""
+    ys = np.arange(len(labels))[::-1]
+    l_min = left_xlim[0] if left_xlim else 0.0
+    r_min = right_xlim[0] if right_xlim else 0.0
+    for y, lv, rv, col in zip(ys, left_vals, right_vals, colors):
+        ax_left.barh(y, lv - l_min, left=l_min, height=0.56, color=col, alpha=0.85, edgecolor="none", zorder=2)
+        ax_right.barh(y, rv - r_min, left=r_min, height=0.56, color=col, alpha=0.85, edgecolor="none", zorder=2)
+    ax_left.set_yticks(ys)
+    ax_left.set_yticklabels(labels)
+    plt.setp(ax_right.get_yticklabels(), visible=False)
+    ax_right.tick_params(axis="y", length=0)
+    if left_xlim:
+        ax_left.set_xlim(*left_xlim)
+    if right_xlim:
+        ax_right.set_xlim(*right_xlim)
+    ax_left.set_xlabel(left_xlabel)
+    ax_right.set_xlabel(right_xlabel)
+    for ax in (ax_left, ax_right):
+        ax.spines["top"].set_visible(False)
+        ax.spines["right"].set_visible(False)
+
+
+def plot_ci_forest(
+    ax: plt.Axes,
+    labels: Sequence[str],
+    ests: Sequence[float],
+    los: Sequence[float],
+    his: Sequence[float],
+    colors: Sequence[str] | None = None,
+    sig_flags: Sequence[bool] | None = None,
+    xlabel: str = "Effect size (95% CI)",
+) -> None:
+    """Plot a clean horizontal 95% CI forest plot with shaded positive half-plane."""
+    n = len(labels)
+    ys = np.arange(n)[::-1]
+    cols = list(colors) if colors is not None else ["#1F6E7A"] * n
+    sigs = list(sig_flags) if sig_flags is not None else [False] * n
+    xmax = max(float(np.max(his)) * 1.25, 0.5)
+    xmin = min(float(np.min(los)) * 1.2, -0.3)
+    ax.axvspan(0.0, xmax, facecolor="#F5F9F8", alpha=0.75, zorder=0)
+    ax.axvline(0.0, color="#2B333C", lw=0.75, ls="--", zorder=1)
+    for y, est, lo, hi, col, sig in zip(ys, ests, los, his, cols, sigs):
+        ax.plot([lo, hi], [y, y], color=col, lw=1.35, zorder=2.5)
+        ax.plot([lo, lo], [y - 0.12, y + 0.12], color=col, lw=0.85, zorder=2.5)
+        ax.plot([hi, hi], [y - 0.12, y + 0.12], color=col, lw=0.85, zorder=2.5)
+        ax.scatter([est], [y], s=24 if sig else 18, facecolor=col, edgecolor="white", lw=0.45, zorder=3.5)
+        ax.text(hi + (xmax - xmin) * 0.025, y, f"{est:+.2f}" + ("*" if sig else ""),
+                fontsize=6.0, va="center", ha="left", fontweight="bold" if sig else "normal", color=col)
+    ax.set_yticks(ys)
+    ax.set_yticklabels(labels)
+    ax.set_xlim(xmin, xmax * 1.15)
+    ax.set_xlabel(xlabel)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+
+
+# ---------------------------------------------------------------------------
+# 6. Dual Vector PDF + 300 DPI PNG Export
 # ---------------------------------------------------------------------------
 def save_conference_fig(fig: plt.Figure, out_stem: str | pathlib.Path, dpi: int = 300) -> tuple[pathlib.Path, pathlib.Path]:
     """Save both vector PDF (TrueType embedded) and 300 DPI PNG for mandatory visual QA."""

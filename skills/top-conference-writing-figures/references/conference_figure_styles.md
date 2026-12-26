@@ -1,6 +1,6 @@
-# Top-Tier Conference Figure Design System — Six Named Visual Styles
+# Top-Tier Conference Figure Design System — Seven Named Visual Styles
 
-> Empirically distilled from visual inspection of **30+ award-winning & Oral figures** across **9 top conferences** (`NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, MICCAI, AAAI, KDD`) and quantitative measurement across **348 accepted PDFs (2022–2026)**.
+> Empirically distilled from quantitative measurement across **348 accepted PDFs (2022–2026)** across **9 top conferences** (`NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, MICCAI, AAAI, KDD`) **plus** a dedicated **page-by-page visual craft audit of 60 ICML / Optimal Transport / SSL-JEPA / Single-Cell Bio-ML / Landmark papers (`408` papers total)**.
 
 ---
 
@@ -28,7 +28,7 @@
 
 ---
 
-## 1. The Six Named Top-Conference Visual Styles
+## 1. The Seven Named Top-Conference Visual Styles
 
 ### Style 1: `CV-Visual-Hero`（视觉冲击与局部放大流派）
 - **Best For**: CVPR / ICCV / ECCV / ICLR Vision & 3D papers — **Page-1 Teasers** and **Qualitative Comparison Grids**.
@@ -119,13 +119,46 @@
 
 ---
 
-## 2. Anti-Patterns Checklist (Instant Visual Rejection Triggers)
+### Style 7: `Geometric-Primitive-Overview`（零文字框数学与几何原语流派 — ICML / NeurIPS / ICLR 杀手锏）
+- **Best For**: **ICML, NeurIPS, ICLR** papers in **Representation Learning, Optimal Transport / Flow Matching, Self-Supervised Learning / JEPA, Statistical ML, and Single-Cell / Bio-ML** — specifically engineered to **eliminate the "lines-and-text-boxes" (`线条文字框`) anti-pattern**.
+- **Empirical Justification (`N = 60` Page-by-Page Visual Audit)**:
+  - **0 / 60 (0.0%)** top papers drew prose-packed rounded-box flowcharts in Figure 1.
+  - **61.1% (11/18)** of Oral/Spotlight/Best papers (and **47.8%** of ICML papers) built Figure 1 **purely from native mathematical/geometric visual primitives** (`visual_primitives_only`), while another **36.7%** combined real primitives with tiny 1–3 word chips.
+  - **75.0%** kept Figure 1 under **40 words** (`66.7%` of Award papers had **≤ 15 words**!), **95.7%** of ICML papers used **≤ 4 chromatic hues** (median **2.0 hues**), and only **4.3%** of ICML papers put a banner title inside the graphic (explicitly forbidden by `icml2026.sty`).
+- **Benchmarks**: *Action Matching* (ICML23), *The Linear Representation Hypothesis* (ICML24), *Alignment & Uniformity on the Hypersphere* (ICML20), *LeJEPA* (2025), *CloneOT* (2026), *Meta Flow Matching* (ICLR25), *LoRA* (ICLR22), *Autoguidance* (NeurIPS24 RU), *Beyond Neural Scaling Laws* (NeurIPS22 Outst.).
+- **Concept → Native Visual Primitive Mapping Dictionary (NEVER Draw a Text Box for These!)**:
 
-| Anti-Pattern | Why Reviewers Dislike It | Style-Locked Fix |
+| Abstract ML / Bio-ML Concept | ❌ Amateur Text-Box Flowchart | ✅ Style 7 Native Visual Primitive (`conference_figure_kit.py`) |
 | :--- | :--- | :--- |
-| Heavy black-bordered PPT rectangles stuffed with 4-line text | Looks amateurish and obscures data flow | Switch to **Style 2** pastel rounded cards + ≤ 3-word titles + crisp icons |
-| Repeating the exact same 6-item legend inside 8 subplots | Wastes 25% of plot area and clutters curves | Switch to **Style 4** Small Multiples with 1 shared bottom legend |
-| Default Matplotlib neon blue/orange/green + full box spines + 4pt shrunk ticks | Signals rushed last-minute plotting | Use `conference_figure_kit.apply_conference_rcparams()` at exact 1:1 venue width |
-| Vertical lines (`|`) everywhere in LaTeX tables + unhighlighted `Ours` row | Violates `booktabs` editorial standard; hard to scan | Strip all vertical lines, add `\rowcolor{gray!10}` on `Ours`, bold best + underline 2nd |
-| Qualitative comparison grids without zoom-in boxes or arrows | Differences between methods are invisible at 100% zoom | Apply **Style 1** red/blue zoom-in inset callouts + concise artifact labels |
-| Architecture diagram with ambiguous frozen vs. trainable modules or train vs. test paths | Triggers reviewer confusion about training leakage/cost | Add **Style 2** Snowflake/Fire icons + solid/dashed arrows + explicit Legend box |
+| Input high-dim data / scRNA-seq matrix | Box labeled `"Input Gene Matrix X"` | Miniature **gene × cell heatmap tile strip** (`draw_matrix_heatmap_strip()`) + compact `$n\times G$` math tag |
+| Representation collapse / hubness / centering | Text box `"Hubness Collapse -> Dual Centering"` | Twin **3D-shaded unit hyperspheres $S^{d-1}$** (`draw_shaded_hypersphere()`): narrow red cone vs. isotropic trajectories |
+| Per-feature / per-gene metric gate $w_\theta$ | Box `"Learned Feature Weights w_θ"` | Actual **ordered weight bar spectrum** (`draw_weight_spectrum()`): tall coral spikes + dashed `w=1` line + silenced slate-blue tail |
+| Cross-pool / cross-attention / prototype pooling | Box `"Cross-Pool Prototype Attention"` | **Bipartite attention chord graph** (`draw_bipartite_attention()`): hollow early nodes linked via weighted chords to solid late nodes |
+| Spectral anti-collapse / rank regularization | Box `"SADL + Spectral Regularization"` | **Eigenvalue spectrum bars** (`draw_eigen_spectrum()`) vs. steep dashed red collapse curve |
+| Isometric / weighted branch fusion | Box `"Concat & Weighted Fusion"` | **Proportional seamless concatenated vector strip** colored in branch hues at exact ratio $(1-\lambda^*):\lambda^*$ |
+| Unbalanced / entropic Optimal Transport | Box `"Unbalanced Sinkhorn OT Solver"` | **Sparse block-diagonal coupling heatmap $P(j\mid i)$** with **unequal source marginal bars $\tau_a$** (`draw_ot_coupling_with_marginals()`) |
+| Single-cell lineage / perturbation transfer | Plain circles with `"Cell A -> Cell B"` | Crisp **cell-with-nucleus glyphs** (`draw_cell_glyph()`) + curved weighted trajectory arcs on borderless `#F6F7F9` card |
+| Train vs. test / frozen vs. trainable semantics | Prose paragraph in box | Pure-vector **Fire (`draw_fire_badge()`) & Snowflake (`draw_snowflake_badge()`)** + solid infer / dashed train-loss arrows + 1-line inline micro-key |
+| True model vs. matched permuted/null control | White diamonds buried inside noisy bars | **Horizontal paired-lift dumbbell** (`plot_paired_dumbbell()`): hollow `○` control → solid accent `●` model with connecting lift stem |
+| Two metrics on different scales (ablation/hubness) | Stacked **dual y-axes** (`4.3%` in ICML!) | **Shared-y aligned two-column horizontal bars** (`plot_aligned_dual_bars()`) — zero scale distortion! |
+| Subgroup / multi-branch statistical gains | Dense text table dumped inside plot | **95% CI horizontal forest plot** (`plot_ci_forest()`) with dashed zero line and shaded gain half-plane |
+
+- **Palette Discipline**: Maximum **3 muted chromatic hues** (`Vermilion #C84B31`, `Slate-Teal #1F6E7A`, `Ochre #C48426` or `Slate-Blue #4A6FA5`) + **neutral cool greys** (`#8E99A4`, `#CBD3DA`) for ALL baselines and competitors so `Ours` pops immediately.
+- **Repo Assets**: `assets/palettes/conference_palettes.json` (`style7_geometric_primitive_overview`), `scripts/conference_figure_kit.py` (Section 5 primitives).
+
+---
+
+## 2. Anti-Patterns Checklist (Instant Visual Rejection Triggers — Quantified on N = 60 Visual Audit)
+
+| Anti-Pattern | Observed Rate in Top 60 Papers | Why Reviewers Dislike It | Style-Locked Fix |
+| :--- | :---: | :--- | :--- |
+| Prose-filled text-box flowcharts (`线条文字框`) in Fig 1 | **0 / 60 (0.0%)** | Reads like a rushed PPT slide instead of an ML/math insight; bloats Fig 1 past 100 words | Switch to **Style 7** native geometric/matrix/spectrum primitives (`≤ 40` words) or **Style 2** compact ≤3-word chips |
+| Embedded banner title inside graphic file | **4.3% ICML** (8.3% all) | Violates official `icml2026.sty` rules; wastes vertical budget & duplicates caption | Omit overall graphic title completely; use crisp `(a)/(b)/(c)` subpanel headers only |
+| Black borders around every bar (`edgecolor='black'`) | **6.7%** (5.6% Awards) | Heavy visual clutter and dated 1990s Excel look | Set `edgecolor='none'`, differentiate via muted value/hue hierarchy |
+| Boxed callout bubbles (`bbox` + arrows) inside data plots | **6.7%** (5.6% Awards) | Obstructs curves/whitespace and screams amateur dashboard | Use clean plain-text direct labels or hairline leader lines (`lw=0.6`) |
+| Dual y-axes stacked in a single panel | **4.3% ICML** (8.3% all) | Visually misleading scale alignment; hard to parse rapidly | Use `plot_aligned_dual_bars()` (shared y-axis, two clean side-by-side columns) |
+| High-saturation 6–8 color rainbow bars for baselines | **4.3% ICML** (8.3% all) | Destroys visual hierarchy — reader cannot spot `Ours` in 1 second | Fade ALL baselines into neutral grey (`#8E99A4`); reserve 1–2 muted accents strictly for `Ours` |
+| Repeating the exact same 6-item legend inside 8 subplots | — | Wastes 25% of plot area and clutters curves | Switch to **Style 4** Small Multiples with 1 shared bottom legend or direct right-margin endpoint labels |
+| Default Matplotlib 4-sided box spines + 4pt shrunk ticks | — | Signals uncalibrated figsize shrunk in LaTeX | Always call `get_figsize(venue, span)` at exact 1:1 print width + `pdf.fonttype=42` (`0` Type-3 fonts) |
+| Vertical lines (`\|`) everywhere in LaTeX tables + unhighlighted `Ours` row | — | Violates `booktabs` editorial standard; hard to scan | Strip all vertical lines, add `\rowcolor[HTML]{F1F5F9}` on `Ours`, **bold** best + `\underline{underline}` 2nd + `↑`/`↓` headers |
+| Architecture diagram with ambiguous frozen vs. trainable modules or train vs. test paths | — | Triggers reviewer confusion about target-domain leakage/cost | Add **Style 2 / Style 7** Fire & Snowflake vector icons + solid/dashed arrows + 1-line micro-key |

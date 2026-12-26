@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "derived_from": "348 top-conference PDFs (50 award winners across 9 venues + 298 bibo papers incl. 224 ICLR 2026 Orals)",
+  "version": "2.0.0",
+  "derived_from": "408 top-conference PDFs (348 metadata-audited across 9 venues + 60 page-by-page visually audited ICML/OT/SSL/Bio-ML papers)",
   "venue_geometry": {
     "NeurIPS": {
       "columns": 1,
@@ -265,6 +265,43 @@
         "check_green": "#15803D",
         "cross_muted": "#94A3B8",
         "ink": "#1E293B"
+      }
+    },
+    "style7_geometric_primitive_overview": {
+      "name_zh": "零文字框数学与几何原语流派 (Geometric-Primitive-Overview)",
+      "target_venues": [
+        "ICML",
+        "NeurIPS",
+        "ICLR"
+      ],
+      "reference_papers": [
+        "Action Matching (ICML23)",
+        "Linear Representation Hypothesis (ICML24)",
+        "Alignment & Uniformity (ICML20)",
+        "LeJEPA (2025)",
+        "CloneOT (2026)",
+        "Meta Flow Matching (ICLR25)",
+        "LoRA (ICLR22)",
+        "Autoguidance (NeurIPS24 RU)",
+        "Beyond Neural Scaling Laws (NeurIPS22 Outst.)"
+      ],
+      "colors": {
+        "primary_vermilion": "#C84B31",
+        "primary_tint": "#F5DFD9",
+        "secondary_teal": "#1F6E7A",
+        "secondary_tint": "#DCEEEF",
+        "highlight_ochre": "#C48426",
+        "highlight_tint": "#F8ECD5",
+        "silenced_slate_blue": "#4A6FA5",
+        "anchor_charcoal": "#2B333C",
+        "muted_ink": "#525D68",
+        "baseline_grey": "#8E99A4",
+        "light_grey": "#CBD3DA",
+        "card_bg": "#F6F7F9",
+        "grid_hairline": "#DCE1E6",
+        "fire_orange": "#EA580C",
+        "frozen_blue": "#2563EB",
+        "train_loss_red": "#DC2626"
       }
     }
   }

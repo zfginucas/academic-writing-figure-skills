@@ -3,12 +3,14 @@ name: top-conference-writing-figures
 description: >-
   Drafts, polishes, audits, and draws publication-grade figures for top-tier AI/ML, Computer
   Vision, Medical Imaging, and Data Mining conferences (NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV,
-  MICCAI, AAAI, KDD). Grounded in an empirical audit of 348 accepted/award-winning conference
-  papers (2022–2026) across 9 venues (50 Best/Outstanding/Marr/YSA papers + 224 ICLR 2026 Orals
-  + spatial/RL benchmarks). Provides 6 named conference figure styles, reusable vector SVG
-  primitives, curated reference crops, exact venue column-width Matplotlib helpers, writing
-  blueprints, and 2025–2026 submission/desk-reject compliance checklists (顶会论文写作、顶会插图风格、
-  会议绘图元素库、CVPR/NeurIPS/ICLR/ICML/MICCAI/AAAI投稿标准).
+  MICCAI, AAAI, KDD). Grounded in an empirical audit of 408 accepted/award-winning conference
+  papers (2022–2026) across 9 venues (348 metadata-audited PDFs: 50 Best/Outstanding/Marr/YSA
+  papers + 224 ICLR 2026 Orals + 74 spatial/RL benchmarks; plus 60 ICML/OT/SSL/Bio-ML papers
+  audited page-by-page visually for figure craft). Provides 7 named conference figure styles
+  (including zero-text-box Geometric-Primitive-Overview for ICML/NeurIPS/ICLR), reusable vector
+  SVG & Matplotlib geometric primitives, curated reference crops, exact venue column-width
+  helpers, writing blueprints, and 2025–2026 submission/desk-reject compliance checklists
+  (顶会论文写作、顶会插图风格、会议绘图元素库、CVPR/NeurIPS/ICLR/ICML/MICCAI/AAAI投稿标准).
 ---
 
 # Top-Tier Conference Writing, Figure Styles & Submission Standards (`top-conference-writing-figures`)
@@ -17,7 +19,7 @@ Produce crisp, reviewer-proof **AI/ML, CV, Medical Imaging & AI4Science conferen
 
 ---
 
-## 1. Quick Style Router — Pick One of 6 Conference Figure Styles
+## 1. Quick Style Router — Pick One of 7 Conference Figure Styles
 
 Before drawing any figure, **lock one primary style** (and at most one secondary style) from [references/conference_figure_styles.md](./references/conference_figure_styles.md) + [assets/palettes/conference_palettes.json](./assets/palettes/conference_palettes.json):
 
@@ -29,6 +31,7 @@ Before drawing any figure, **lock one primary style** (and at most one secondary
 | **Style 4: `Quantitative-Scaling-Grid`** | High-density empirical curves, ablations & `booktabs` tables | NeurIPS, ICML, ICLR, KDD | Despined axes, 2×5 Small Multiples with **single shared bottom legend**, Curve(28%)+Grouped Bars(70%) with top numeric labels, coral/orange `#E86F1A` for Ours vs. steel-blue baselines, log Pareto frontier, zero-vertical-rule `booktabs` with `#F1F5F9` Ours shade | `04_scaling_and_quantitative_plots/*`, `07_master_tables/*` (1000-Layer RL, Flexibility Trap, AgentGym-RL, EDM Table 1) |
 | **Style 5: `Bio-Spatial-Scientific`** | AI4Science, cell segmentation, spatial omics & medical imaging | MICCAI, CVPR Bio, NeurIPS Datasets, AAAI Bio | Real WSI/CT/tissue slices with crisp scale bars (`µm/mm`), hexagonal spatial spot grids, dual-modality Amber(Gene) vs. Blue(Morphology) coding, taxonomy ribbons, compact 8-page LNCS `✓` comparison tables | `05_ai4science_bio_spatial/*`, `03_system_architectures/Bibo_HEXST_*`, `MICCAI2023_M3D_NCA_*` |
 | **Style 6: `Tight-Budget-Compact`** | Extreme space-efficiency under 7–8 page limits | AAAI (7p), MICCAI (8p), KDD (8p), ICML (8p) | Right-column Teaser beside Abstract, paired `0.48\textwidth` minipage figures, 1-column Notation & `✓` Paradigm tables, concise 35–48 word captions | `01_teasers/CVPR2026_D4RT_*`, `07_master_tables/MICCAI2025_RadSeg_*`, `KDD2024_CAT_*` |
+| **Style 7: `Geometric-Primitive-Overview`** | Zero-text-box mathematical, OT, SSL & Bio-ML mechanism diagrams + paired editorial plots | **ICML, NeurIPS, ICLR** (Representation Learning, OT/Flow, SSL/JEPA, Single-Cell/Bio-ML) | **Zero prose text-box flowcharts (`0/60` in audit!)**; 3D-shaded unit hyperspheres $S^{d-1}$, miniature matrix heatmaps, feature-weight spectra, bipartite attention chords, eigen-spectra, sparse OT coupling heatmaps with marginal mass bars, cell-with-nucleus icons, muted 2–3 hue palette (`#C84B31`, `#1F6E7A`, `#4A6FA5` + neutral grey), Fire/Snowflake train-vs-test micro-icons; paired dumbbells, aligned dual-column bars (no dual y-axis!), 95% CI forest plots & direct curve labels | Grounded in `N=60` visual audit (Action Matching, Linear Rep Hyp., LeJEPA, CloneOT, Meta Flow Matching, LoRA, Autoguidance, Beyond Scaling Laws) |
 
 ---
 
@@ -59,18 +62,22 @@ Run this mandatory gate before finalizing any conference draft:
 - [ ] **Exact page limit respected** without margin/font/spacing hacks (`\vspace{-...}` abuse triggers instant desk rejection at CVPR/ICCV/ECCV/MICCAI/AAAI).
 - [ ] **Strict double-blind anonymity**: zero author names, affiliations, grant numbers, self-identifying URLs (use anonymous repo if linking code), or PDF metadata leaks.
 - [ ] **Venue-mandatory compliance blocks included**: NeurIPS Checklist / ICML Impact Statement / ICLR Ethics & Reproducibility / AAAI Reproducibility Checklist / KDD Limitations & Artifact block.
-- [ ] **Figure readability at 100% zoom**: every tick label and diagram token `≥ 7 pt` at final column width; colorblind-safe contrast (`Ours` clearly distinguished by hue + line/marker style); every table uses `booktabs` (zero vertical lines) with bold best + underlined second-best + subtle gray row shade on `Ours`.
+- [ ] **Zero-Text-Box & Anti-Pattern Gate (`N=60` ICML/NeurIPS/ICLR Visual Audit Redlines)**:
+  - **ZERO prose text-box flowcharts** in Fig 1 (`0/60` in audit) — encode manifolds, matrices, spectra, attention graphs, and couplings visually using **Style 7** primitives (`≤ 40` words inside Fig 1; target `15–35` words + math symbols).
+  - **ZERO embedded banner titles inside graphics** (`icml2026.sty` explicitly forbids titles inside figures; `4.3%` in ICML audit) — let LaTeX captions carry titles.
+  - **ZERO black borders on bars** (`edgecolor='none'`; `6.7%` in audit), **ZERO boxed callout bubbles** (`6.7%`), **ZERO dual y-axes** (`4.3%` in ICML — split into aligned shared-y dual columns), and **≤ 3–4 chromatic hues** (baselines fade into neutral grey).
+- [ ] **Figure readability at 100% zoom**: every tick label and diagram token `≥ 7 pt` at final column width (`pdf.fonttype=42`, zero Type-3 fonts verified via `pdffonts`); colorblind-safe contrast (`Ours` clearly distinguished by hue + line/marker style); every table uses `booktabs` (zero vertical lines) with bold best + underlined second-best + subtle `#F1F5F9` row shade on `Ours`.
 - [ ] **Zero LaTeX errors / undefined refs / severe Overfull `\hbox`** and **100% numeric parity** across Abstract, Main Tables, Figures, and Text.
 
 ---
 
 ## 3. Repository Asset Map
 
-- [references/conference_figure_styles.md](./references/conference_figure_styles.md) — Detailed specification of all **6 Conference Figure Styles**, typography, layout ratios & anti-patterns.
+- [references/conference_figure_styles.md](./references/conference_figure_styles.md) — Detailed specification of all **7 Conference Figure Styles** (incl. Style 7 zero-text-box geometric primitives), typography, layout ratios & anti-patterns.
 - [references/conference_writing_blueprint.md](./references/conference_writing_blueprint.md) — Writing structures, 4 winning archetypes, section budgets & conference-vs-journal contrast.
 - [references/conference_submission_standards.md](./references/conference_submission_standards.md) — Verified 2025–2026 submission rules, templates, checklists & LLM policies for all 9 conferences.
-- [references/corpus_empirical_benchmarks.md](./references/corpus_empirical_benchmarks.md) — Empirical metrics from `N = 348` audited papers + AI4Science / Spatial / Medical Imaging playbook.
-- [scripts/conference_figure_kit.py](./scripts/conference_figure_kit.py) — Drop-in Matplotlib helper module implementing exact venue column widths, style palettes, and high-level conference diagram/chart primitives.
+- [references/corpus_empirical_benchmarks.md](./references/corpus_empirical_benchmarks.md) — Empirical metrics from `N = 348` metadata-audited PDFs + `N = 60` page-by-page visually audited ICML/OT/SSL/Bio-ML papers (`408` total).
+- [scripts/conference_figure_kit.py](./scripts/conference_figure_kit.py) — Drop-in Matplotlib helper module implementing exact venue column widths, style palettes, Style 1–6 helpers, and Style 7 zero-text-box geometric & statistical primitives.
 - [assets/palettes/conference_palettes.json](./assets/palettes/conference_palettes.json) — Machine-readable hex tokens & 9-venue page geometry specs.
 - [assets/vector_elements/](./assets/vector_elements/README.md) — 12 copyright-free editable SVG diagram primitives + `00_vector_elements_preview.png`.
 - [assets/reference_crops/](./assets/reference_crops/elements_manifest.json) — 28 high-DPI cropped reference figures from 2022–2026 award/Oral papers + `00_elements_contact_sheet.png`.

@@ -41,3 +41,37 @@
 | **Extensive Appendices Back Up Short Main Texts** | Median total PDF length is **30 pages** for ICLR 2026 Orals and **27.5 pages** for NeurIPS winners (20+ pages of proofs, full ablations, prompts & qualitative grids!). | Keep the 8–10p main text razor-sharp and push full proofs, extended per-dataset breakdowns, hyperparameter tables, and extra qualitative grids cleanly into a well-indexed Appendix (`Appendix A–F`). |
 | **Venue-Specific Compliance Signals** | **50.9%** of ICLR 2026 Orals include a Reproducibility Statement & **42.0%** Ethics/Impact; **66.7%** of ICML winners have Impact Statements; **60%** of MICCAI winners report `±` variance. | Match the exact compliance idioms of the target venue (never omit ICML Impact Statement, NeurIPS Checklist, or MICCAI `mean ± std`!). |
 | **Font & Geometry Consistency** | **10.0 pt** body text across 8 of 9 venues (**9.0 pt** for KDD `acmart`). | Lock `conference_figure_kit.py` base font to `7.5–8.5 pt` at 1:1 venue column width so figure labels harmonize cleanly with 9–10 pt body text. |
+
+---
+
+## 3. Deep Page-by-Page Visual Figure Craft Audit (`N = 60` ICML / OT / SSL / Bio-ML Papers)
+
+To complement the 348-paper structural metadata audit above, we performed a dedicated **direct visual page-image audit of 60 verified top-tier ML PDFs** across 5 focused clusters (`12 × 5 = 60`):
+- **Cluster A (12)**: ICML 2023–2025 Outstanding / Oral / Best & Representation Geometry (*Conformal Bayesian Quadrature*, *Token Ordering in Masked Diffusions*, *Score Matching w/ Missing Data*, *CollabLLM*, *Platonic Rep*, *Linear Rep Hypothesis*, *Mamba-2*, *RankMe*, *Consistency Models*, etc.)
+- **Cluster B (12)**: Optimal Transport, Flow Matching & Distributional Geometry (*OT-CFM*, *Flow Matching*, *Neural OT*, *Monge Gap*, *Wasserstein Wormhole*, *Low-Rank Sinkhorn*, *Action Matching*, *Rectified Flow*, *UOT-SW*, *CloneOT*, etc.)
+- **Cluster C (12)**: SSL, JEPA & Collapse Geometry (*I-JEPA*, *V-JEPA*, *V-JEPA 2*, *LeJEPA*, *SADL*, *$\lambda$-JEPA*, *DINOv2*, *VICReg*, *SimCLR*, *Barlow Twins*, *Alignment & Uniformity on the Hypersphere*, *Brain-JEPA*)
+- **Cluster D (12)**: Single-Cell, Trajectory & Bio-ML (*LCL ICML26*, *TrajectoryNet*, *CellOT*, *MIOFlow*, *$[\text{SF}]^2\text{M}$*, *Meta Flow Matching ICLR25*, *LIFT*, *Cell-JEPA*, *CellWorld*, *PerturbJEPA*, *GeoLDM*, *Equivariant Flow Matching*)
+- **Cluster E (12)**: Iconic Visual-Craft Top-Conference Masterpieces (*Mamba*, *DiT*, *FlashAttention*, *LoRA*, *VAR*, *Autoguidance*, *Not All LM Features Are Linear*, *Sparse Autoencoders*, *TabPFN*, *Beyond Neural Scaling Laws*, *Equiformer*, *DPO*)
+
+### Quantitative Visual Craft Table (`N = 60` Visually Inspected Papers)
+
+| Visual Craft Metric | All 60 Papers (`N=60`) | ICML Subset (`N=23`) | Award Subset: Oral / Spotlight / Best (`N=18`) | Actionable Rule |
+| :--- | :---: | :---: | :---: | :--- |
+| **Prose Text-Box Flowchart (`线条文字框`) in Fig 1** | **0 / 60 (0.0%)** | **0 / 23 (0.0%)** | **0 / 18 (0.0%)** | **Hard ban** — never build Fig 1 out of prose-filled boxes |
+| **`visual_primitives_only` Fig 1** | **21 / 60 (35.0%)** | **11 / 23 (47.8%)** | **11 / 18 (61.1%)** | Default first choice for ICML/NeurIPS/ICLR theory, OT & SSL |
+| **`hybrid_visual_plus_compact_blocks` Fig 1** | **22 / 60 (36.7%)** | **4 / 23 (17.4%)** | **4 / 18 (22.2%)** | Combine real visual primitives with tiny ≤3-word chips |
+| **Fig 1 Word Count `≤ 40 words`** | **45 / 60 (75.0%)** | **19 / 23 (82.6%)** | **14 / 18 (77.8%)** (`66.7%` ≤15 words!) | Keep prose in LaTeX caption, math & short tokens inside graphic |
+| **Embedded Banner Title Inside Graphic** | 5 / 60 (8.3%) | **1 / 23 (4.3%)** | 1 / 18 (5.6%) | Omit top banner titles inside figure PDFs (`icml2026.sty` rule) |
+| **Fig 1 Chromatic Hue Count (Median / ≤4 hues)** | **3.0** (83.3%) | **2.0** (95.7%) | **3.0** (88.9%) | Cap at 2–3 muted accent hues + neutral cool greys |
+| **Muted / Mono+Accent / Pastel Palette** | **55 / 60 (91.7%)** | **22 / 23 (95.7%)** | **16 / 18 (88.9%)** | Never use high-saturation 6–8 color rainbow bars |
+| **Direct Labels or Frameless Legend** | **34 / 60 (56.7%)** | 11 / 23 (47.8%) | **10 / 18 (55.6%)** | Prefer right-margin direct curve labels or `frameon=False` |
+| **Boxed Callout Annotations (`bbox` + arrows)** | **4 / 60 (6.7%)** | 2 / 23 (8.7%) | **1 / 18 (5.6%)** | Ban rounded-box callout bubbles inside plots |
+| **Black Borders on Bars (`edgecolor='black'`)** | **4 / 60 (6.7%)** | 2 / 23 (8.7%) | **1 / 18 (5.6%)** | Always render clean borderless bars (`edgecolor='none'`) |
+| **Dual Y-Axes in Single Panel** | 5 / 60 (8.3%) | **1 / 23 (4.3%)** | 2 / 18 (11.1%) | Split into shared-y aligned dual columns (`plot_aligned_dual_bars`) |
+| **Balanced or Generous Airy Whitespace** | **54 / 60 (90.0%)** | 20 / 23 (87.0%) | **18 / 18 (100.0%)** | Target 25–35% clean white breathing room across panels |
+
+### Top Stealable Geometric Patterns From the 60-Paper Audit
+1. **Shaded Unit Hypersphere Contrast** (*Alignment & Uniformity ICML20*, *Linear Rep ICML24*): Contrast collapsed narrow cones vs. uniform dispersion directly on lit $S^{d-1}$ globes (`draw_shaded_hypersphere`).
+2. **Borderless Pale-Grey Cards + Cell-with-Nucleus + Bipartite Coupling** (*CloneOT 2026*, *Meta Flow Matching ICLR25*): Group sub-stages on borderless `#F6F7F9` cards without dark outlines, showing cell glyphs and sparse bipartite couplings directly.
+3. **Zero-Prose Mathematical Strips** (*Action Matching ICML23*, *LeJEPA 2025*, *Autoguidance NeurIPS24*, *LoRA ICLR22*): Let tensor aspect ratios, density curves, vector fields, and marginal histograms replace entire paragraphs of diagram text.
+4. **Despined Editorial Statistical Craft** (*Beyond Neural Scaling Laws NeurIPS22*, *$\lambda$-JEPA 2026*): Pair despined L-axes, direct endpoint curve labeling, translucent replicate points behind bold medians, and aligned side-by-side columns instead of dual y-axes.

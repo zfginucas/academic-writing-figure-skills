@@ -13,7 +13,7 @@
 | **[`nature-paper-writing`](./skills/nature-paper-writing/SKILL.md)** | Top-tier manuscript architecture (*Nature Methods*, *Nature Communications*, *Genome Biology*), narrative refactoring, anti-landmine red-team auditing, LaTeX typesetting & JSON-to-LaTeX consistency verification. | `SKILL.md`, 3 deep reference guides, clean NC/GB Main & SI `.tex` templates, `audit_manuscript_consistency.py` |
 | **[`nature-scientific-figures`](./skills/nature-scientific-figures/SKILL.md)** | Publication-grade 300 DPI multi-panel scientific figures combining AI-generated biomedical sprites (flood-fill alpha matted) with crisp Matplotlib vector composition, panel diversity rules, and mandatory visual QA. | `SKILL.md`, 3 visual/code reference guides, drop-in `figure_kit.py` helper library |
 | **[`top-journal-workload-bar`](./skills/top-journal-workload-bar/SKILL.md)** | Objective journal-tier calibration (*Nature Methods* vs. *Nature Communications* / *Genome Biology* vs. *Bioinformatics* / *NeurIPS D&B*), 6-tier reviewer-proof evidence ladder, fair-control design, and Route 1 / Route 2 stop-loss planning. | `SKILL.md`, journal-tier workload matrix, experimental evidence ladder, staged execution & forensic audit playbook |
-| **[`top-conference-writing-figures`](./skills/top-conference-writing-figures/SKILL.md)** | Top-tier AI/ML, CV, Medical Imaging & Data Mining conference writing, style-locked figure design & 2025–2026 submission compliance (**NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, MICCAI, AAAI, KDD**), distilled from 348 accepted/award-winning papers. | `SKILL.md`, 4 empirical reference guides, **6 named visual styles**, `conference_figure_kit.py`, 12 editable SVG diagram primitives, hex palettes JSON & 28 curated award-paper reference crops |
+| **[`top-conference-writing-figures`](./skills/top-conference-writing-figures/SKILL.md)** | Top-tier AI/ML, CV, Medical Imaging & Data Mining conference writing, style-locked figure design & 2025–2026 submission compliance (**NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, MICCAI, AAAI, KDD**), distilled from **408** accepted/award-winning papers (`348` metadata-audited + `60` ICML/OT/SSL/Bio-ML page-by-page visual craft audit). | `SKILL.md`, 4 empirical reference guides, **7 named visual styles** (incl. Style 7 zero-text-box `Geometric-Primitive-Overview`), `conference_figure_kit.py` (with hypersphere/spectrum/bipartite/OT/dumbbell/forest primitives), 12 editable SVG primitives, hex palettes JSON & 28 curated award-paper crops |
 
 ---
 
@@ -66,10 +66,10 @@ academic-writing-figure-skills/
     │   ├── SKILL.md                # Entrypoint (tier calibration + evidence gating)
     │   └── references/             # Workload matrix, evidence ladder, stop-loss guide
     └── top-conference-writing-figures/
-        ├── SKILL.md                # Entrypoint (6 visual styles + 9-venue workflow)
-        ├── references/             # Figure styles, writing blueprint, 2025-2026 submission rules, N=348 audit
-        ├── scripts/                # conference_figure_kit.py (1:1 venue widths & plot/diagram helpers)
-        └── assets/                 # Hex palettes JSON, 12 original SVG primitives & 28 award-paper crops
+        ├── SKILL.md                # Entrypoint (7 visual styles + 9-venue workflow + zero-text-box gate)
+        ├── references/             # Figure styles, writing blueprint, 2025-2026 submission rules, N=348+60 audit
+        ├── scripts/                # conference_figure_kit.py (1:1 venue widths + Style 1-7 geometric/stat primitives)
+        └── assets/                 # Hex palettes JSON (v2.0), 12 original SVG primitives & 28 award-paper crops
 ```
 
 ### Convention for Adding New Skills
