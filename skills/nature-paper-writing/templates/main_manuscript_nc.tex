@@ -1,0 +1,160 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=1.80cm,top=1.95cm,bottom=1.95cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage[numbers,super,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=ncblue,citecolor=ncblue,urlcolor=ncblue]{hyperref}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+
+\definecolor{ncblue}{HTML}{2B567C}
+\definecolor{ncteal}{HTML}{2F7D73}
+\definecolor{ncgray}{HTML}{475569}
+
+\captionsetup{
+  font={small,sf},
+  labelfont={bf},
+  justification=raggedright,
+  singlelinecheck=false,
+  skip=5pt
+}
+
+\titleformat{\section}{\large\sffamily\bfseries\color{black}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\sffamily\bfseries\color{ncblue}}{\thesubsection}{0.5em}{}
+\titleformat{\subsubsection}{\small\sffamily\bfseries\color{ncgray}}{\thesubsubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{11pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt}{3pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{ncgray}Short Running Title \textbar\ Manuscript}
+\fancyhead[R]{\footnotesize\sffamily\color{ncgray}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setlength{\parskip}{3.5pt}
+\setlength{\parindent}{0pt}
+\emergencystretch=1.8em
+
+\begin{document}
+
+% ==================== TITLE BLOCK ====================
+\begin{flushleft}
+{\fontsize{16}{20}\selectfont\sffamily\bfseries
+MethodName: proactive, claim-driven title stating the core scientific innovation and impact}\\[10pt]
+
+{\normalsize\sffamily
+First Author\textsuperscript{1,*}, Second Author\textsuperscript{1}, and Senior Author\textsuperscript{1,*}}\\[4pt]
+
+{\footnotesize\sffamily\color{ncgray}
+\textsuperscript{1}Department / Institution, City, Country\\
+\textsuperscript{*}Correspondence: author@institution.edu}
+\end{flushleft}
+
+\vspace{2pt}
+\noindent\rule{\textwidth}{0.8pt}
+
+% ==================== ABSTRACT ====================
+\section*{Abstract}
+\begin{quote}
+\small\sffamily
+% 1-2 sentences: Broad scientific problem & fundamental bottleneck (never defensive framing).
+% 1-2 sentences: Here we introduce MethodName, built on [core mechanism].
+% 3-4 sentences: Quantitative highlights across Pillars 2, 3, and 4 (strictly verified against raw JSONs).
+% 1 sentence: Broader scientific / clinical impact.
+Replace with 200--250 word structured abstract grounded strictly in verified quantitative results.
+\end{quote}
+
+\noindent\rule{\textwidth}{0.8pt}
+
+% ==================== INTRODUCTION ====================
+\section*{Introduction}
+
+% Paragraph 1: Scientific landscape and why the task matters broadly.
+% Paragraph 2: Bottleneck 1 (heterogeneity / no universal static winner / circularity).
+% Paragraph 3: Bottleneck 2 (full-resolution scalability / compute or hardware cliff).
+% Paragraph 4: Bottleneck 3 (unanchored agents or static heuristics lacking physical verification).
+% Paragraph 5: Here we address all three bottlenecks with MethodName and BenchmarkName (Fig. 1).
+
+% ==================== RESULTS ====================
+\section*{Results}
+
+\subsection*{Pillar 1: Claim-driven heading motivating the core paradigm}
+% Empirical diagnosis + core architecture overview + Fig. 1.
+
+\begin{figure}[!t]
+  \centering
+  % \includegraphics[width=\textwidth]{figures/fig1_framework.pdf}
+  \caption{\textbf{Overview of MethodName paradigm and evaluation framework.}
+  \textbf{a}, Problem formulation and anti-circular data isolation.
+  \textbf{b}, Core algorithmic mechanism.
+  \textbf{c}, Real iterative progression example.
+  \textbf{d}, Empirical motivation across baselines.
+  \textbf{e}, Benchmark atlas and scope.}
+  \label{fig:fig1}
+\end{figure}
+
+\subsection*{Pillar 2: Controlled head-to-head benchmarking and orthogonal modality validation}
+% Same-model / multi-harness / peer comparison + independent physical modality + Table 1 + Fig. 2.
+
+\begin{table}[!t]
+  \centering
+  \caption{\textbf{Controlled multi-cohort benchmark summary.} Bold denotes top method per column; $^\dagger$official static baselines; $^\ddagger$non-spatial control.}
+  \label{tab:core}
+  \scriptsize\sffamily
+  \setlength{\tabcolsep}{4.2pt}
+  \begin{tabular}{@{}lcccc|cccc@{}}
+    \toprule
+    & \multicolumn{4}{c|}{\textbf{Discovery Cohort ($n=\dots$)}} & \multicolumn{4}{c}{\textbf{Prospective Holdout ($n=\dots$)}} \\
+    \cmidrule(lr){2-5}\cmidrule(lr){6-9}
+    \textbf{Method} & \textbf{Metric 1} & \textbf{Metric 2} & \textbf{Metric 3} & \textbf{Composite} & \textbf{Metric 1} & \textbf{Metric 2} & \textbf{Metric 3} & \textbf{Composite} \\
+    \midrule
+    \textbf{Proposed Method} & \textbf{0.0000} & 0.000 & 0.000 & \textbf{0.0000} & \textbf{0.0000} & 0.000 & 0.000 & \textbf{0.0000} \\
+    Baseline A$^\dagger$     & 0.0000          & 0.000 & 0.000 & 0.0000          & 0.0000          & 0.000 & 0.000 & 0.0000 \\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{3pt}
+  {\raggedright\tiny $^*$Explicitly document control conditions, hardware constraints, or cross-model reference notes here.\par}
+\end{table}
+
+\subsection*{Pillar 3: Full-resolution scalability vs. GPU controls and unseen multi-platform generalization}
+% Full-res scaling + fair GPU VRAM/OOM control + donor-disjoint multi-platform generalization.
+
+\subsection*{Pillar 4: Biological mechanism recovery, uncertainty calibration, and systematic ablations}
+% Gene/pathway/signaling mechanisms + uncertainty calibration + 4-part system ablation list.
+
+\subsection*{Clinical or real-world translational discovery}
+% Fair equal-granularity clinical controls + donor-level mixed-effects statistics.
+
+% ==================== DISCUSSION ====================
+\section*{Discussion}
+
+% Paragraph 1: Synthesis of core scientific advance.
+% Paragraph 2: Practical deployment blueprint (when to use zero-cost vs. full online mode).
+% Paragraph 3: Principled Limitations (3-4 objective trade-offs framed constructively as future work).
+
+% ==================== METHODS ====================
+\section*{Methods}
+
+\subsection*{Datasets, donor-disjoint splitting, and leakage prevention}
+\subsection*{Core algorithmic formulation}
+\subsection*{Black-box isolation, gating, and calibration}
+\subsection*{Fair baseline execution, GPU profiling, and statistical testing}
+\subsection*{Data and Code Availability}
+
+\bibliographystyle{naturemag}
+% \bibliography{references}
+
+\end{document}

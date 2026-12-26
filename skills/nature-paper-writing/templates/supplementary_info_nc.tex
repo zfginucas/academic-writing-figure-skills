@@ -1,0 +1,110 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=1.75cm,top=1.90cm,bottom=1.90cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage[colorlinks=true,linkcolor=ncblue,citecolor=ncblue,urlcolor=ncblue]{hyperref}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+
+\definecolor{ncblue}{HTML}{2B567C}
+\definecolor{ncgray}{HTML}{475569}
+
+\captionsetup{
+  font={small,sf},
+  labelfont={bf},
+  justification=raggedright,
+  singlelinecheck=false,
+  skip=5pt
+}
+
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\titleformat{\section}{\large\sffamily\bfseries\color{ncblue}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{ncgray}Supplementary Information \textbar\ Short Running Title}
+\fancyhead[R]{\footnotesize\sffamily\color{ncgray}S\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setlength{\parskip}{3.5pt}
+\setlength{\parindent}{0pt}
+\emergencystretch=1.8em
+
+\begin{document}
+
+\begin{flushleft}
+{\fontsize{15}{19}\selectfont\sffamily\bfseries
+Supplementary Information}\\[6pt]
+{\large\sffamily\color{ncblue}
+Full Manuscript Title Matching the Main Text}\\[6pt]
+{\normalsize\sffamily First Author\textsuperscript{1,*} \textit{et al.}}
+\end{flushleft}
+
+\noindent\rule{\textwidth}{0.8pt}
+
+\section*{Contents}
+\small\sffamily
+\begin{itemize}
+  \item \textbf{Supplementary Table S1}: Dataset inventory and donor-disjoint partitioning.
+  \item \textbf{Supplementary Table S2}: Complete per-cohort / per-patient metrics and fair controls.
+  \item \textbf{Supplementary Table S3}: System ablation matrix.
+  \item \textbf{Supplementary Figures S1--Sn}: Extended quantitative matrices, spatial/visual validations, and ablations.
+\end{itemize}
+
+\newpage
+\section*{Supplementary Tables}
+
+\begin{table}[!h]
+  \centering
+  \caption{\textbf{Dataset composition and leakage-proof partitioning.}}
+  \label{tab:s1}
+  \scriptsize\sffamily
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabularx}{\textwidth}{@{}llrrX@{}}
+    \toprule
+    \textbf{Evaluation Suite} & \textbf{Modality / Platform} & \textbf{Samples} & \textbf{Scale} & \textbf{Orthogonal Grounding} \\
+    \midrule
+    Suite 1 & Platform A & 0 & 0 & Ground-truth protocol \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\begin{table}[!h]
+  \centering
+  \caption{\textbf{System ablation matrix summarizing each architectural component.}}
+  \label{tab:s3}
+  \scriptsize\sffamily
+  \setlength{\tabcolsep}{4.0pt}
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.9cm}>{\raggedright\arraybackslash}p{2.9cm}>{\raggedright\arraybackslash}p{3.0cm}X@{}}
+    \toprule
+    \textbf{Ablation Dimension} & \textbf{Ablated Variant} & \textbf{Full Variant} & \textbf{Quantitative Outcome \& Trade-off} \\
+    \midrule
+    \textbf{Component 1} & Variant without X & Full method & Exact metric delta + honest boundary note. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\newpage
+\section*{Supplementary Figures}
+
+\begin{figure}[!h]
+  \centering
+  % \includegraphics[width=\textwidth]{figures/supp_fig1.pdf}
+  \caption{\textbf{Supplementary Figure S1 title.} Concise, self-contained panel-by-panel legend.}
+  \label{fig:s1}
+\end{figure}
+
+\end{document}
