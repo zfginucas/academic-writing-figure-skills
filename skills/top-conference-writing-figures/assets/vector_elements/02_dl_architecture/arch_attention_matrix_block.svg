@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 210" width="450" height="210">
+  <!-- Query Q Card -->
+  <rect x="14" y="34" width="68" height="32" rx="7" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="48" y="54" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Query Q</text>
+
+  <!-- Key K Card -->
+  <rect x="14" y="96" width="68" height="32" rx="7" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.8"/>
+  <text x="48" y="116" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Key K</text>
+
+  <!-- Value V Card -->
+  <rect x="14" y="160" width="68" height="32" rx="7" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="48" y="180" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Value V</text>
+
+  <!-- Wires Q & K -> MatMul 1 -->
+  <path d="M 82 50 L 99 50 Q 108 50 108 59 L 108 62" fill="none" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="108,69 104,61 112,61" fill="#2563EB"/>
+
+  <path d="M 82 112 L 99 112 Q 108 112 108 103 L 108 100" fill="none" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="108,93 104,101 112,101" fill="#E86F1A"/>
+
+  <!-- MatMul 1 Circle (x) -->
+  <circle cx="108" cy="81" r="12" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.8"/>
+  <line x1="103" y1="76" x2="113" y2="86" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="113" y1="76" x2="103" y2="86" stroke="#1E293B" stroke-width="1.8"/>
+
+  <!-- Arrow: MatMul 1 -> Attention Matrix -->
+  <line x1="120" y1="81" x2="139" y2="81" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="146,81 138,77 138,85" fill="#475569"/>
+
+  <!-- Matrix Title -->
+  <text x="204" y="21" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Causal Mask &amp; Softmax</text>
+
+  <!-- Causal Attention Matrix Outer Frame -->
+  <rect x="147" y="29" width="114" height="114" rx="8" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6"/>
+
+  <!-- 6x6 Attention Cells (origin 154,36; cell 16x16; step 17) -->
+  <!-- Row 0 -->
+  <rect x="154" y="36" width="16" height="16" rx="2" fill="#2563EB"/>
+  <rect x="171" y="36" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="188" y="36" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="205" y="36" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="222" y="36" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="239" y="36" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+
+  <!-- Row 1 -->
+  <rect x="154" y="53" width="16" height="16" rx="2" fill="#3B82F6"/>
+  <rect x="171" y="53" width="16" height="16" rx="2" fill="#60A5FA"/>
+  <rect x="188" y="53" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="205" y="53" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="222" y="53" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="239" y="53" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+
+  <!-- Row 2 -->
+  <rect x="154" y="70" width="16" height="16" rx="2" fill="#60A5FA"/>
+  <rect x="171" y="70" width="16" height="16" rx="2" fill="#DBEAFE"/>
+  <rect x="188" y="70" width="16" height="16" rx="2" fill="#2563EB"/>
+  <rect x="205" y="70" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="222" y="70" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="239" y="70" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+
+  <!-- Row 3 -->
+  <rect x="154" y="87" width="16" height="16" rx="2" fill="#93C5FD"/>
+  <rect x="171" y="87" width="16" height="16" rx="2" fill="#BFDBFE"/>
+  <rect x="188" y="87" width="16" height="16" rx="2" fill="#93C5FD"/>
+  <rect x="205" y="87" width="16" height="16" rx="2" fill="#3B82F6"/>
+  <rect x="222" y="87" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="239" y="87" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+
+  <!-- Row 4 -->
+  <rect x="154" y="104" width="16" height="16" rx="2" fill="#60A5FA"/>
+  <rect x="171" y="104" width="16" height="16" rx="2" fill="#DBEAFE"/>
+  <rect x="188" y="104" width="16" height="16" rx="2" fill="#60A5FA"/>
+  <rect x="205" y="104" width="16" height="16" rx="2" fill="#BFDBFE"/>
+  <rect x="222" y="104" width="16" height="16" rx="2" fill="#2563EB"/>
+  <rect x="239" y="104" width="16" height="16" rx="2" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="0.8"/>
+
+  <!-- Row 5 -->
+  <rect x="154" y="121" width="16" height="16" rx="2" fill="#3B82F6"/>
+  <rect x="171" y="121" width="16" height="16" rx="2" fill="#DBEAFE"/>
+  <rect x="188" y="121" width="16" height="16" rx="2" fill="#BFDBFE"/>
+  <rect x="205" y="121" width="16" height="16" rx="2" fill="#93C5FD"/>
+  <rect x="222" y="121" width="16" height="16" rx="2" fill="#60A5FA"/>
+  <rect x="239" y="121" width="16" height="16" rx="2" fill="#2563EB"/>
+
+  <!-- Upper-Right Masked Pill -->
+  <rect x="195" y="41" width="58" height="20" rx="5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="224" y="54.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#64748B" text-anchor="middle">Mask (−∞)</text>
+
+  <!-- Centered Mini Attention Colorbar below Matrix -->
+  <text x="147" y="160" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#475569" text-anchor="start">0.0</text>
+  <rect x="165" y="152" width="14" height="9" rx="1.5" fill="#DBEAFE"/>
+  <rect x="181" y="152" width="14" height="9" rx="1.5" fill="#BFDBFE"/>
+  <rect x="197" y="152" width="14" height="9" rx="1.5" fill="#93C5FD"/>
+  <rect x="213" y="152" width="14" height="9" rx="1.5" fill="#3B82F6"/>
+  <rect x="229" y="152" width="14" height="9" rx="1.5" fill="#2563EB"/>
+  <text x="261" y="160" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#475569" text-anchor="end">1.0</text>
+
+  <!-- Arrow: Matrix -> MatMul 2 -->
+  <line x1="261" y1="81" x2="298" y2="81" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="305,81 297,77 297,85" fill="#2563EB"/>
+  <text x="282" y="72" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#2563EB" text-anchor="middle">Attn A</text>
+
+  <!-- Wire: Value V -> MatMul 2 (Clear Below Colorbar) -->
+  <path d="M 82 176 L 308 176 Q 318 176 318 166 L 318 101" fill="none" stroke="#0F766E" stroke-width="1.8"/>
+  <polygon points="318,94 314,102 322,102" fill="#0F766E"/>
+
+  <!-- MatMul 2 Circle (x) -->
+  <circle cx="318" cy="81" r="13" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.8"/>
+  <line x1="312.5" y1="75.5" x2="323.5" y2="86.5" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="323.5" y1="75.5" x2="312.5" y2="86.5" stroke="#1E293B" stroke-width="1.8"/>
+
+  <!-- Arrow: MatMul 2 -> Output Context -->
+  <line x1="331" y1="81" x2="350" y2="81" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="357,81 349,77 349,85" fill="#475569"/>
+
+  <!-- Output Context Card -->
+  <rect x="357" y="34" width="79" height="96" rx="9" fill="#E0ECFF" stroke="#2563EB" stroke-width="2.0"/>
+  <text x="396.5" y="54" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Output</text>
+  <text x="396.5" y="69" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2563EB" text-anchor="middle">A · V</text>
+
+  <!-- Output Context Feature Bars -->
+  <rect x="371" y="79" width="51" height="8" rx="2.5" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.0"/>
+  <rect x="371" y="79" width="36" height="8" rx="2.5" fill="#2563EB"/>
+  <rect x="371" y="92" width="51" height="8" rx="2.5" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.0"/>
+  <rect x="371" y="92" width="24" height="8" rx="2.5" fill="#0F766E"/>
+  <rect x="371" y="105" width="51" height="8" rx="2.5" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.0"/>
+  <rect x="371" y="105" width="44" height="8" rx="2.5" fill="#7A63A8"/>
+</svg>

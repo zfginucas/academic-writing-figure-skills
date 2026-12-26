@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 212" width="440" height="212">
+  <!-- Background subtle frame -->
+  <rect x="6" y="6" width="428" height="200" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- Top Forward Noise Path (Right -> Left, dashed coral) -->
+  <path d="M 382 58 L 382 28 Q 382 22 376 22 L 64 22 Q 58 22 58 28 L 58 49" fill="none" stroke="#E86F1A" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <polygon points="58,56 53.5,48 62.5,48" fill="#E86F1A"/>
+
+  <!-- Top Forward Noise Pill: "Forward Noise  q(x_t | x_0)" (zero tspan, centered at cx=220) -->
+  <rect x="130" y="11" width="180" height="22" rx="11" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.5"/>
+  <text x="251" y="25.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="end">Forward Noise  q(x</text>
+  <text x="252" y="28" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1E293B" text-anchor="start">t</text>
+  <text x="257" y="25.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="start">| x</text>
+  <text x="270" y="28" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1E293B" text-anchor="start">0</text>
+  <text x="275" y="25.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="start">)</text>
+
+  <!-- ==================== FRAME 1: x_T (Pure Gaussian Noise) ==================== -->
+  <rect x="20" y="58" width="76" height="76" rx="8" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.8"/>
+  <!-- 6x6 Gaussian Noise Mosaic -->
+  <rect x="26" y="64" width="10" height="10" rx="1.5" fill="#C4B5FD"/>
+  <rect x="37" y="64" width="10" height="10" rx="1.5" fill="#E2E8F0"/>
+  <rect x="48" y="64" width="10" height="10" rx="1.5" fill="#93C5FD"/>
+  <rect x="59" y="64" width="10" height="10" rx="1.5" fill="#FDBA74"/>
+  <rect x="70" y="64" width="10" height="10" rx="1.5" fill="#94A3B8"/>
+  <rect x="81" y="64" width="10" height="10" rx="1.5" fill="#DDD6FE"/>
+
+  <rect x="26" y="75" width="10" height="10" rx="1.5" fill="#94A3B8"/>
+  <rect x="37" y="75" width="10" height="10" rx="1.5" fill="#FDBA74"/>
+  <rect x="48" y="75" width="10" height="10" rx="1.5" fill="#CBD5E1"/>
+  <rect x="59" y="75" width="10" height="10" rx="1.5" fill="#99F6E4"/>
+  <rect x="70" y="75" width="10" height="10" rx="1.5" fill="#C4B5FD"/>
+  <rect x="81" y="75" width="10" height="10" rx="1.5" fill="#64748B"/>
+
+  <rect x="26" y="86" width="10" height="10" rx="1.5" fill="#99F6E4"/>
+  <rect x="37" y="86" width="10" height="10" rx="1.5" fill="#64748B"/>
+  <rect x="48" y="86" width="10" height="10" rx="1.5" fill="#C4B5FD"/>
+  <rect x="59" y="86" width="10" height="10" rx="1.5" fill="#E2E8F0"/>
+  <rect x="70" y="86" width="10" height="10" rx="1.5" fill="#93C5FD"/>
+  <rect x="81" y="86" width="10" height="10" rx="1.5" fill="#FED7AA"/>
+
+  <rect x="26" y="97" width="10" height="10" rx="1.5" fill="#CBD5E1"/>
+  <rect x="37" y="97" width="10" height="10" rx="1.5" fill="#93C5FD"/>
+  <rect x="48" y="97" width="10" height="10" rx="1.5" fill="#FDBA74"/>
+  <rect x="59" y="97" width="10" height="10" rx="1.5" fill="#7A63A8"/>
+  <rect x="70" y="97" width="10" height="10" rx="1.5" fill="#CBD5E1"/>
+  <rect x="81" y="97" width="10" height="10" rx="1.5" fill="#99F6E4"/>
+
+  <rect x="26" y="108" width="10" height="10" rx="1.5" fill="#7A63A8"/>
+  <rect x="37" y="108" width="10" height="10" rx="1.5" fill="#E2E8F0"/>
+  <rect x="48" y="108" width="10" height="10" rx="1.5" fill="#99F6E4"/>
+  <rect x="59" y="108" width="10" height="10" rx="1.5" fill="#94A3B8"/>
+  <rect x="70" y="108" width="10" height="10" rx="1.5" fill="#FED7AA"/>
+  <rect x="81" y="108" width="10" height="10" rx="1.5" fill="#93C5FD"/>
+
+  <rect x="26" y="119" width="10" height="10" rx="1.5" fill="#FED7AA"/>
+  <rect x="37" y="119" width="10" height="10" rx="1.5" fill="#C4B5FD"/>
+  <rect x="48" y="119" width="10" height="10" rx="1.5" fill="#64748B"/>
+  <rect x="59" y="119" width="10" height="10" rx="1.5" fill="#93C5FD"/>
+  <rect x="70" y="119" width="10" height="10" rx="1.5" fill="#E2E8F0"/>
+  <rect x="81" y="119" width="10" height="10" rx="1.5" fill="#C4B5FD"/>
+
+  <!-- Step Arrow 1 -> 2 -->
+  <line x1="100" y1="96" x2="118" y2="96" stroke="#2563EB" stroke-width="2"/>
+  <polygon points="124,96 116,91.5 116,100.5" fill="#2563EB"/>
+  <text x="114" y="83" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#2563EB" text-anchor="end">−ε</text>
+  <text x="114.5" y="85.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#2563EB" text-anchor="start">θ</text>
+
+  <!-- ==================== FRAME 2: x_t (Coarse Emerging Structure) ==================== -->
+  <rect x="128" y="58" width="76" height="76" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.8"/>
+  <rect x="133" y="63" width="66" height="66" rx="4" fill="#EEF4FF"/>
+  <circle cx="182" cy="79" r="8" fill="#FDBA74" fill-opacity="0.75"/>
+  <polygon points="133,115 154,88 175,115" fill="#93C5FD" fill-opacity="0.8"/>
+  <polygon points="158,115 178,94 199,115" fill="#99F6E4" fill-opacity="0.8"/>
+  <rect x="133" y="115" width="66" height="14" rx="2" fill="#BFDBFE" fill-opacity="0.75"/>
+  <rect x="136" y="66" width="9" height="9" rx="1.5" fill="#CBD5E1" fill-opacity="0.85"/>
+  <rect x="155" y="69" width="8" height="8" rx="1.5" fill="#C4B5FD" fill-opacity="0.8"/>
+  <rect x="176" y="65" width="8" height="8" rx="1.5" fill="#94A3B8" fill-opacity="0.65"/>
+  <rect x="143" y="83" width="9" height="9" rx="1.5" fill="#FED7AA" fill-opacity="0.8"/>
+  <rect x="163" y="86" width="9" height="9" rx="1.5" fill="#CBD5E1" fill-opacity="0.85"/>
+  <rect x="187" y="84" width="8" height="8" rx="1.5" fill="#C4B5FD" fill-opacity="0.8"/>
+  <rect x="137" y="101" width="9" height="9" rx="1.5" fill="#94A3B8" fill-opacity="0.7"/>
+  <rect x="154" y="102" width="8" height="8" rx="1.5" fill="#FDBA74" fill-opacity="0.75"/>
+  <rect x="174" y="101" width="9" height="9" rx="1.5" fill="#DDD6FE" fill-opacity="0.85"/>
+  <rect x="186" y="116" width="8" height="8" rx="1.5" fill="#94A3B8" fill-opacity="0.75"/>
+  <rect x="148" y="118" width="8" height="8" rx="1.5" fill="#C4B5FD" fill-opacity="0.8"/>
+
+  <!-- Step Arrow 2 -> 3 -->
+  <line x1="208" y1="96" x2="226" y2="96" stroke="#2563EB" stroke-width="2"/>
+  <polygon points="232,96 224,91.5 224,100.5" fill="#2563EB"/>
+  <text x="222" y="83" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#2563EB" text-anchor="end">−ε</text>
+  <text x="222.5" y="85.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#2563EB" text-anchor="start">θ</text>
+
+  <!-- ==================== FRAME 3: x_{t-1} (Refined Structure) ==================== -->
+  <rect x="236" y="58" width="76" height="76" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.8"/>
+  <rect x="241" y="63" width="66" height="66" rx="4" fill="#E6F0FF"/>
+  <circle cx="290" cy="79" r="8" fill="#F59E0B" fill-opacity="0.85"/>
+  <polygon points="241,115 262,85 284,115" fill="#60A5FA"/>
+  <polygon points="265,115 286,91 307,115" fill="#2DD4BF"/>
+  <rect x="241" y="115" width="66" height="14" rx="2" fill="#93C5FD"/>
+  <line x1="249" y1="120" x2="271" y2="120" stroke="#E0ECFF" stroke-width="1.4"/>
+  <line x1="278" y1="124" x2="298" y2="124" stroke="#E0ECFF" stroke-width="1.4"/>
+  <rect x="246" y="69" width="6" height="6" rx="1" fill="#CBD5E1" fill-opacity="0.8"/>
+  <rect x="271" y="74" width="6" height="6" rx="1" fill="#DDD6FE" fill-opacity="0.85"/>
+  <rect x="296" y="92" width="6" height="6" rx="1" fill="#FED7AA" fill-opacity="0.8"/>
+  <rect x="254" y="106" width="6" height="6" rx="1" fill="#CBD5E1" fill-opacity="0.75"/>
+  <rect x="281" y="118" width="5" height="5" rx="1" fill="#C4B5FD" fill-opacity="0.7"/>
+
+  <!-- Step Arrow 3 -> 4 -->
+  <line x1="316" y1="96" x2="334" y2="96" stroke="#2563EB" stroke-width="2"/>
+  <polygon points="340,96 332,91.5 332,100.5" fill="#2563EB"/>
+  <text x="330" y="83" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#2563EB" text-anchor="end">−ε</text>
+  <text x="330.5" y="85.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#2563EB" text-anchor="start">θ</text>
+
+  <!-- ==================== FRAME 4: x_0 (Clean Hero Sample) ==================== -->
+  <rect x="344" y="58" width="76" height="76" rx="8" fill="#E0ECFF" stroke="#2563EB" stroke-width="2.2"/>
+  <rect x="349" y="63" width="66" height="66" rx="4" fill="#E0ECFF"/>
+  <circle cx="398" cy="79" r="8" fill="#E86F1A"/>
+  <polygon points="349,115 370,84 392,115" fill="#2563EB"/>
+  <polygon points="370,84 364,93 370,91 376,93" fill="#FFFFFF"/>
+  <polygon points="373,115 394,90 415,115" fill="#0F766E"/>
+  <polygon points="394,90 389,97 394,95.5 399,97" fill="#E6F6F2"/>
+  <rect x="349" y="115" width="66" height="14" rx="2" fill="#93C5FD"/>
+  <line x1="356" y1="120" x2="380" y2="120" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="386" y1="124" x2="408" y2="124" stroke="#FFFFFF" stroke-width="1.5"/>
+
+  <!-- ==================== FRAME LABELS (zero tspan) ==================== -->
+  <!-- x_T -->
+  <text x="58.5" y="149" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="end">x</text>
+  <text x="59" y="151.5" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1E293B" text-anchor="start">T</text>
+  <text x="58" y="164" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Gaussian Noise</text>
+
+  <!-- x_t -->
+  <text x="167" y="149" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="end">x</text>
+  <text x="167.5" y="151.5" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1E293B" text-anchor="start">t</text>
+  <text x="166" y="164" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Coarse Layout</text>
+
+  <!-- x_{t-1} -->
+  <text x="272" y="149" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="end">x</text>
+  <text x="272.5" y="151.5" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1E293B" text-anchor="start">t−1</text>
+  <text x="274" y="164" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Fine Details</text>
+
+  <!-- x_0 -->
+  <text x="382.5" y="149" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#2563EB" text-anchor="end">x</text>
+  <text x="383" y="151.5" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#2563EB" text-anchor="start">0</text>
+  <text x="382" y="164" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#2563EB" text-anchor="middle">Clean Sample</text>
+
+  <!-- ==================== BOTTOM REVERSE DENOISING BAR ==================== -->
+  <line x1="58" y1="186" x2="112" y2="186" stroke="#2563EB" stroke-width="2"/>
+  <circle cx="58" cy="186" r="3" fill="#2563EB"/>
+  <line x1="328" y1="186" x2="376" y2="186" stroke="#2563EB" stroke-width="2"/>
+  <polygon points="382,186 374,181.5 374,190.5" fill="#2563EB"/>
+
+  <!-- Bottom Pill: "Reverse Denoising  p_θ(x_{t-1} | x_t)" (zero tspan, centered at cx=220) -->
+  <rect x="112" y="175" width="216" height="22" rx="11" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="249" y="189.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="end">Reverse Denoising  p</text>
+  <text x="250" y="192" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1E293B" text-anchor="start">θ</text>
+  <text x="255.5" y="189.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="start">(x</text>
+  <text x="266" y="192" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1E293B" text-anchor="start">t−1</text>
+  <text x="279.5" y="189.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="start">| x</text>
+  <text x="292.5" y="192" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1E293B" text-anchor="start">t</text>
+  <text x="296" y="189.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="start">)</text>
+</svg>

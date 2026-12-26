@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 210" width="460" height="210">
+  <!-- Top Header -->
+  <text x="24" y="26" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="start">Full KV Cache Stream (Length L)</text>
+  <rect x="354" y="12" width="82" height="20" rx="10" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.4"/>
+  <text x="395" y="25.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#5B4490" text-anchor="middle">Memory O(L)</text>
+
+  <!-- Top 16-Block KV Strip (x_i = 24 + i*26, w=22, h=34, y=38..72) -->
+  <!-- Sinks: i=0, 1 -->
+  <rect x="24" y="38" width="22" height="34" rx="4" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.8"/>
+  <text x="35" y="59" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">S1</text>
+
+  <rect x="50" y="38" width="22" height="34" rx="4" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.8"/>
+  <text x="61" y="59" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">S2</text>
+
+  <!-- Evicted: i=2, 3 -->
+  <rect x="76" y="38" width="22" height="34" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="83" y1="51" x2="91" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+  <line x1="91" y1="51" x2="83" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+
+  <rect x="102" y="38" width="22" height="34" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="109" y1="51" x2="117" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+  <line x1="117" y1="51" x2="109" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+
+  <!-- Heavy-Hitters: i=4, 5 -->
+  <rect x="128" y="38" width="22" height="34" rx="4" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="139" y="59" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">H1</text>
+
+  <rect x="154" y="38" width="22" height="34" rx="4" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="165" y="59" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">H2</text>
+
+  <!-- Evicted: i=6, 7, 8 -->
+  <rect x="180" y="38" width="22" height="34" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="187" y1="51" x2="195" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+  <line x1="195" y1="51" x2="187" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+
+  <rect x="206" y="38" width="22" height="34" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="213" y1="51" x2="221" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+  <line x1="221" y1="51" x2="213" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+
+  <rect x="232" y="38" width="22" height="34" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="239" y1="51" x2="247" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+  <line x1="247" y1="51" x2="239" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+
+  <!-- Heavy-Hitter: i=9 -->
+  <rect x="258" y="38" width="22" height="34" rx="4" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="269" y="59" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">H3</text>
+
+  <!-- Evicted: i=10, 11 -->
+  <rect x="284" y="38" width="22" height="34" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="291" y1="51" x2="299" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+  <line x1="299" y1="51" x2="291" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+
+  <rect x="310" y="38" width="22" height="34" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="317" y1="51" x2="325" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+  <line x1="325" y1="51" x2="317" y2="59" stroke="#94A3B8" stroke-width="1.4"/>
+
+  <!-- Local Recent Window: i=12, 13, 14, 15 -->
+  <rect x="336" y="38" width="22" height="34" rx="4" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="347" y="59" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">R1</text>
+
+  <rect x="362" y="38" width="22" height="34" rx="4" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="373" y="59" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">R2</text>
+
+  <rect x="388" y="38" width="22" height="34" rx="4" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="399" y="59" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">R3</text>
+
+  <rect x="414" y="38" width="22" height="34" rx="4" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="425" y="59" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">R4</text>
+
+  <!-- Collector Brackets & Non-Crossing Funnel Curves -->
+  <!-- Sinks (x=28..68, mid=48 -> bottom x=138) -->
+  <path d="M 28 75 L 28 79 L 68 79 L 68 75" fill="none" stroke="#E86F1A" stroke-width="1.5"/>
+  <path d="M 48 79 C 48 102, 138 96, 138 114" fill="none" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="138,121 134,113 142,113" fill="#E86F1A"/>
+
+  <!-- Heavy-Hitters H1,H2 (x=132..172, mid=152 -> bottom x=190) -->
+  <path d="M 132 75 L 132 79 L 172 79 L 172 75" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+  <path d="M 152 79 C 152 100, 190 96, 190 114" fill="none" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="190,121 186,113 194,113" fill="#2563EB"/>
+
+  <!-- Heavy-Hitter H3 (x=269 -> bottom x=229) -->
+  <path d="M 269 75 C 269 100, 229 96, 229 114" fill="none" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="229,121 225,113 233,113" fill="#2563EB"/>
+
+  <!-- Local Recent Window R1..R4 (x=340..432, mid=386 -> bottom x=294) -->
+  <path d="M 340 75 L 340 79 L 432 79 L 432 75" fill="none" stroke="#0F766E" stroke-width="1.5"/>
+  <path d="M 386 79 C 386 102, 294 96, 294 114" fill="none" stroke="#0F766E" stroke-width="1.8"/>
+  <polygon points="294,121 290,113 298,113" fill="#0F766E"/>
+
+  <!-- Eviction Label in Clean Middle Corridor -->
+  <text x="217" y="92" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#64748B" text-anchor="middle">Drop Low-Attn</text>
+
+  <!-- Left Caption for Bottom Cache -->
+  <text x="58" y="142" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Compact</text>
+  <text x="58" y="156" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">KV Cache</text>
+
+  <!-- Bottom Compact KV Cache Container -->
+  <rect x="104" y="122" width="250" height="46" rx="8" fill="#F8FAFC" stroke="#2563EB" stroke-width="1.8"/>
+
+  <!-- 9 Retained Blocks inside Compact Cache -->
+  <rect x="114" y="128" width="22" height="34" rx="4" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.8"/>
+  <text x="125" y="149" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">S1</text>
+
+  <rect x="140" y="128" width="22" height="34" rx="4" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.8"/>
+  <text x="151" y="149" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">S2</text>
+
+  <rect x="166" y="128" width="22" height="34" rx="4" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="177" y="149" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">H1</text>
+
+  <rect x="192" y="128" width="22" height="34" rx="4" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="203" y="149" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">H2</text>
+
+  <rect x="218" y="128" width="22" height="34" rx="4" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="229" y="149" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">H3</text>
+
+  <rect x="244" y="128" width="22" height="34" rx="4" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="255" y="149" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">R1</text>
+
+  <rect x="270" y="128" width="22" height="34" rx="4" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="281" y="149" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">R2</text>
+
+  <rect x="296" y="128" width="22" height="34" rx="4" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="307" y="149" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">R3</text>
+
+  <rect x="322" y="128" width="22" height="34" rx="4" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="333" y="149" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">R4</text>
+
+  <!-- Right Fixed-Budget Pill -->
+  <rect x="366" y="132" width="76" height="26" rx="13" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="404" y="149" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#0F766E" text-anchor="middle">Fixed O(B)</text>
+
+  <!-- Balanced Inline Bottom Legend -->
+  <rect x="24" y="185" width="11" height="11" rx="2.5" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.4"/>
+  <text x="40" y="194" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">Attention Sinks</text>
+
+  <rect x="136" y="185" width="11" height="11" rx="2.5" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.4"/>
+  <text x="152" y="194" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">Heavy-Hitters</text>
+
+  <rect x="242" y="185" width="11" height="11" rx="2.5" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.4"/>
+  <text x="258" y="194" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">Local Window</text>
+
+  <rect x="354" y="185" width="11" height="11" rx="2.5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="2.5,1.5"/>
+  <line x1="357" y1="188" x2="362" y2="193" stroke="#94A3B8" stroke-width="1.1"/>
+  <line x1="362" y1="188" x2="357" y2="193" stroke="#94A3B8" stroke-width="1.1"/>
+  <text x="370" y="194" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">Evicted KV</text>
+</svg>

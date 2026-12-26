@@ -2,7 +2,7 @@
   {
     "category": "01_teasers",
     "filename": "CVPR2025_VGGT_FullWidthTeaser.png",
-    "relative_path": "analysis/figure_elements_library/01_teasers/CVPR2025_VGGT_FullWidthTeaser.png",
+    "relative_path": "01_teasers/CVPR2025_VGGT_FullWidthTeaser.png",
     "venue_tag": "CVPR 2025 Best Paper",
     "page": 1,
     "width_px": 1534,
@@ -17,12 +17,13 @@
       "#FFEC6C"
     ],
     "design_role_zh": "双栏全宽首页 Teaser（多任务统一输入输出）",
-    "key_elements_zh": "左右简洁数据流箭头、中间扁平圆角模型盒、右侧多模态 3D 输出缩略阵列、无多余边框"
+    "key_elements_zh": "左右简洁数据流箭头、中间扁平圆角模型盒、右侧多模态 3D 输出缩略阵列、无多余边框",
+    "version": "v1"
   },
   {
     "category": "01_teasers",
     "filename": "CVPR2026_D4RT_RightColCompactTeaser.png",
-    "relative_path": "analysis/figure_elements_library/01_teasers/CVPR2026_D4RT_RightColCompactTeaser.png",
+    "relative_path": "01_teasers/CVPR2026_D4RT_RightColCompactTeaser.png",
     "venue_tag": "CVPR 2026 Best Paper",
     "page": 1,
     "width_px": 751,
@@ -37,12 +38,13 @@
       "#826C6D"
     ],
     "design_role_zh": "双栏右半栏紧凑 Teaser（与 Abstract 并排省版面）",
-    "key_elements_zh": "极简 Encoder-Decoder 圆角双框 + 扇形输出卡片 + 行内小图标对应 Caption 符号"
+    "key_elements_zh": "极简 Encoder-Decoder 圆角双框 + 扇形输出卡片 + 行内小图标对应 Caption 符号",
+    "version": "v1"
   },
   {
     "category": "01_teasers",
     "filename": "ICCV2025_BrickGPT_MultiRowTeaser.png",
-    "relative_path": "analysis/figure_elements_library/01_teasers/ICCV2025_BrickGPT_MultiRowTeaser.png",
+    "relative_path": "01_teasers/ICCV2025_BrickGPT_MultiRowTeaser.png",
     "venue_tag": "ICCV 2025 Marr Prize",
     "page": 1,
     "width_px": 1542,
@@ -57,12 +59,13 @@
       "#898670"
     ],
     "design_role_zh": "多行结构化 Teaser（浅灰容器+流程+结果图库+实物对照）",
-    "key_elements_zh": "浅灰无边界底衬、顶部细线标题条、虚拟渲染与真实照片对照，背景极度克制以突出主体色彩"
+    "key_elements_zh": "浅灰无边界底衬、顶部细线标题条、虚拟渲染与真实照片对照，背景极度克制以突出主体色彩",
+    "version": "v1"
   },
   {
     "category": "01_teasers",
     "filename": "CVPR2024_MipSplatting_HybridPhysicsZoomTeaser.png",
-    "relative_path": "analysis/figure_elements_library/01_teasers/CVPR2024_MipSplatting_HybridPhysicsZoomTeaser.png",
+    "relative_path": "01_teasers/CVPR2024_MipSplatting_HybridPhysicsZoomTeaser.png",
     "venue_tag": "CVPR 2024 Best Student",
     "page": 1,
     "width_px": 1540,
@@ -77,12 +80,13 @@
       "#535947"
     ],
     "design_role_zh": "2×2 原理+局部放大混合 Teaser（经典 Zoom-in Inset 标杆）",
-    "key_elements_zh": "上半区柔和粉蓝/粉橙几何投影原理图，下半区红/蓝高对比局部放大方框与指向伪影的精简箭头"
+    "key_elements_zh": "上半区柔和粉蓝/粉橙几何投影原理图，下半区红/蓝高对比局部放大方框与指向伪影的精简箭头",
+    "version": "v1"
   },
   {
     "category": "01_teasers",
     "filename": "ICLR2026_DepthAnything3_CompositeHeroRadarTeaser.png",
-    "relative_path": "analysis/figure_elements_library/01_teasers/ICLR2026_DepthAnything3_CompositeHeroRadarTeaser.png",
+    "relative_path": "01_teasers/ICLR2026_DepthAnything3_CompositeHeroRadarTeaser.png",
     "venue_tag": "ICLR 2026 Oral (bibo)",
     "page": 1,
     "width_px": 1212,
@@ -97,12 +101,13 @@
       "#F8E2B2"
     ],
     "design_role_zh": "视觉 Hero + 水平柱状图 + 极坐标雷达图三合一首页 Teaser",
-    "key_elements_zh": "2025-2026 最新顶配范式：单图同时给出定性震撼效果与多基准定量领先证据，渐变胶囊标题盒"
+    "key_elements_zh": "2025-2026 最新顶配范式：单图同时给出定性震撼效果与多基准定量领先证据，渐变胶囊标题盒",
+    "version": "v1"
   },
   {
     "category": "01_teasers",
     "filename": "NeurIPS2024_VAR_GalleryTeaser.png",
-    "relative_path": "analysis/figure_elements_library/01_teasers/NeurIPS2024_VAR_GalleryTeaser.png",
+    "relative_path": "01_teasers/NeurIPS2024_VAR_GalleryTeaser.png",
     "venue_tag": "NeurIPS 2024 Best Paper",
     "page": 1,
     "width_px": 1238,
@@ -117,12 +122,13 @@
       "#D28574"
     ],
     "design_role_zh": "单栏顶置高密度视觉画廊 Teaser",
-    "key_elements_zh": "紧密无隙拼图网格（不同分辨率分层排布），紧贴作者与代码链接下方，位于 Abstract 之上"
+    "key_elements_zh": "紧密无隙拼图网格（不同分辨率分层排布），紧贴作者与代码链接下方，位于 Abstract 之上",
+    "version": "v1"
   },
   {
     "category": "02_paradigm_comparison",
     "filename": "NeurIPS2023_DPO_ParadigmShift.png",
-    "relative_path": "analysis/figure_elements_library/02_paradigm_comparison/NeurIPS2023_DPO_ParadigmShift.png",
+    "relative_path": "02_paradigm_comparison/NeurIPS2023_DPO_ParadigmShift.png",
     "venue_tag": "NeurIPS 2023 Runner-Up",
     "page": 2,
     "width_px": 1241,
@@ -137,12 +143,13 @@
       "#D1DFE0"
     ],
     "design_role_zh": "经典左右范式对比图（旧范式复杂两阶段 vs 新范式一步简化）",
-    "key_elements_zh": "浅紫灰(RLHF)与清冷冰蓝(DPO)双圆角大卡片对比、极简文本标签+色块步骤条、一图看懂贡献"
+    "key_elements_zh": "浅紫灰(RLHF)与清冷冰蓝(DPO)双圆角大卡片对比、极简文本标签+色块步骤条、一图看懂贡献",
+    "version": "v1"
   },
   {
     "category": "02_paradigm_comparison",
     "filename": "ICLR2025_AlphaEdit_ProblemMechanismAndRadar.png",
-    "relative_path": "analysis/figure_elements_library/02_paradigm_comparison/ICLR2025_AlphaEdit_ProblemMechanismAndRadar.png",
+    "relative_path": "02_paradigm_comparison/ICLR2025_AlphaEdit_ProblemMechanismAndRadar.png",
     "venue_tag": "ICLR 2025 Outstanding",
     "page": 2,
     "width_px": 1230,
@@ -157,12 +164,13 @@
       "#DCEEEC"
     ],
     "design_role_zh": "双栏 minipage 并排组合（左侧几何/分布机理 + 右侧雷达性能图）",
-    "key_elements_zh": "公式+零空间投影示意+降维散点偏移+具体失败文本案例+(Fig 2)半圆/极坐标雷达图紧凑联排"
+    "key_elements_zh": "公式+零空间投影示意+降维散点偏移+具体失败文本案例+(Fig 2)半圆/极坐标雷达图紧凑联排",
+    "version": "v1"
   },
   {
     "category": "02_paradigm_comparison",
     "filename": "ICLR2026_BioXBridge_3WayParadigm.png",
-    "relative_path": "analysis/figure_elements_library/02_paradigm_comparison/ICLR2026_BioXBridge_3WayParadigm.png",
+    "relative_path": "02_paradigm_comparison/ICLR2026_BioXBridge_3WayParadigm.png",
     "venue_tag": "ICLR 2026 Oral BioMed (bibo)",
     "page": 2,
     "width_px": 1238,
@@ -177,12 +185,13 @@
       "#E3D5EB"
     ],
     "design_role_zh": "三列横向跨模态范式对比（a 传统翻译 / b 蒸馏 / c 本文桥接）",
-    "key_elements_zh": "莫兰迪紫/粉/绿层堆叠网络块、冻结锁/雪花语义、红色虚线表示损失回传，横向阅读极流畅"
+    "key_elements_zh": "莫兰迪紫/粉/绿层堆叠网络块、冻结锁/雪花语义、红色虚线表示损失回传，横向阅读极流畅",
+    "version": "v1"
   },
   {
     "category": "03_system_architectures",
     "filename": "CVPR2023_UniAD_ModularPipeline.png",
-    "relative_path": "analysis/figure_elements_library/03_system_architectures/CVPR2023_UniAD_ModularPipeline.png",
+    "relative_path": "03_system_architectures/CVPR2023_UniAD_ModularPipeline.png",
     "venue_tag": "CVPR 2023 Best Paper",
     "page": 3,
     "width_px": 1542,
@@ -197,12 +206,13 @@
       "#9BABAE"
     ],
     "design_role_zh": "复杂多模块端到端架构图终极教科书（UniAD）",
-    "key_elements_zh": "垂直虚线划分四阶段(Backbone|Perception|Prediction|Planning)、低饱和语义色模块、圆形 Query 徽章"
+    "key_elements_zh": "垂直虚线划分四阶段(Backbone|Perception|Prediction|Planning)、低饱和语义色模块、圆形 Query 徽章",
+    "version": "v1"
   },
   {
     "category": "03_system_architectures",
     "filename": "ICCV2023_ControlNet_MinimalBlock.png",
-    "relative_path": "analysis/figure_elements_library/03_system_architectures/ICCV2023_ControlNet_MinimalBlock.png",
+    "relative_path": "03_system_architectures/ICCV2023_ControlNet_MinimalBlock.png",
     "venue_tag": "ICCV 2023 Marr Prize",
     "page": 3,
     "width_px": 746,
@@ -213,12 +223,13 @@
       "#A9C5CC"
     ],
     "design_role_zh": "极简双栏单列核心模块对照图（Locked vs Trainable + Zero Conv）",
-    "key_elements_zh": "纯白+淡蓝+淡绿三色极简方框、清晰数学变量 x/y/c 与圆圈加号、零视觉噪声"
+    "key_elements_zh": "纯白+淡蓝+淡绿三色极简方框、清晰数学变量 x/y/c 与圆圈加号、零视觉噪声",
+    "version": "v1"
   },
   {
     "category": "03_system_architectures",
     "filename": "AAAI2026_ReconVLA_ArchWithLegendBox.png",
-    "relative_path": "analysis/figure_elements_library/03_system_architectures/AAAI2026_ReconVLA_ArchWithLegendBox.png",
+    "relative_path": "03_system_architectures/AAAI2026_ReconVLA_ArchWithLegendBox.png",
     "venue_tag": "AAAI 2026 Outstanding",
     "page": 3,
     "width_px": 1569,
@@ -231,12 +242,13 @@
       "#FBF4EB"
     ],
     "design_role_zh": "带显式图例框的现代架构图（雪花冻结/火焰可训/Token色标）",
-    "key_elements_zh": "虚线区隔双子系统 + 右下角独立图例盒统一定义火焰(Trainable)/雪花(Frozen)/各类 Token 色块"
+    "key_elements_zh": "虚线区隔双子系统 + 右下角独立图例盒统一定义火焰(Trainable)/雪花(Frozen)/各类 Token 色块",
+    "version": "v1"
   },
   {
     "category": "03_system_architectures",
     "filename": "Bibo_HEXST_SpatialTranscriptomicsArch.png",
-    "relative_path": "analysis/figure_elements_library/03_system_architectures/Bibo_HEXST_SpatialTranscriptomicsArch.png",
+    "relative_path": "03_system_architectures/Bibo_HEXST_SpatialTranscriptomicsArch.png",
     "venue_tag": "Spatial Transcriptomics 2026 (bibo)",
     "page": 3,
     "width_px": 1514,
@@ -248,12 +260,13 @@
       "#9F8BAC"
     ],
     "design_role_zh": "空间转录组+病理切片全宽方法框架图（本课题组高度相关）",
-    "key_elements_zh": "WSI病理图→六边形Spot切块→多阶段分层Transformer→右侧局部放大Attention子图与基因对齐分支"
+    "key_elements_zh": "WSI病理图→六边形Spot切块→多阶段分层Transformer→右侧局部放大Attention子图与基因对齐分支",
+    "version": "v1"
   },
   {
     "category": "03_system_architectures",
     "filename": "AAAI2024_GxVAEs_BioJointVAE.png",
-    "relative_path": "analysis/figure_elements_library/03_system_architectures/AAAI2024_GxVAEs_BioJointVAE.png",
+    "relative_path": "03_system_architectures/AAAI2024_GxVAEs_BioJointVAE.png",
     "venue_tag": "AAAI 2024 Outstanding",
     "page": 3,
     "width_px": 1570,
@@ -265,12 +278,13 @@
       "#D7C6C4"
     ],
     "design_role_zh": "生物基因表达谱+联合 VAE 多阶段系统框图（实/虚线区分训练与推理）",
-    "key_elements_zh": "用细灰框分区 (a)(b)(c)(d)，浅蓝/浅灰梯形编解码器，右下角箭头图例清晰区分 Training vs Test phase"
+    "key_elements_zh": "用细灰框分区 (a)(b)(c)(d)，浅蓝/浅灰梯形编解码器，右下角箭头图例清晰区分 Training vs Test phase",
+    "version": "v1"
   },
   {
     "category": "03_system_architectures",
     "filename": "MICCAI2023_M3D_NCA_CompactMedicalArch.png",
-    "relative_path": "analysis/figure_elements_library/03_system_architectures/MICCAI2023_M3D_NCA_CompactMedicalArch.png",
+    "relative_path": "03_system_architectures/MICCAI2023_M3D_NCA_CompactMedicalArch.png",
     "venue_tag": "MICCAI 2023 Impact Best",
     "page": 3,
     "width_px": 919,
@@ -285,12 +299,13 @@
       "#1C1B19"
     ],
     "design_role_zh": "紧凑 LNCS 8页制医学 3D 分割架构图（实图+微结构放大+训练策略）",
-    "key_elements_zh": "上层真实 CT 切片多尺度金字塔流程 + 下层并排放置局部网络单元展开图与 Batch Duplication 示意图"
+    "key_elements_zh": "上层真实 CT 切片多尺度金字塔流程 + 下层并排放置局部网络单元展开图与 Batch Duplication 示意图",
+    "version": "v1"
   },
   {
     "category": "03_system_architectures",
     "filename": "KDD2024_CAT_TensorArch.png",
-    "relative_path": "analysis/figure_elements_library/03_system_architectures/KDD2024_CAT_TensorArch.png",
+    "relative_path": "03_system_architectures/KDD2024_CAT_TensorArch.png",
     "venue_tag": "KDD 2024 Best Paper",
     "page": 3,
     "width_px": 1574,
@@ -305,12 +320,13 @@
       "#D2C8C5"
     ],
     "design_role_zh": "含 3D 张量分解图标的清晰数学模型架构图",
-    "key_elements_zh": "淡蓝编码器→绿色潜向量→虚线内 1st/2nd order 3D 张量核心切片，数学符号与图形一一对应"
+    "key_elements_zh": "淡蓝编码器→绿色潜向量→虚线内 1st/2nd order 3D 张量核心切片，数学符号与图形一一对应",
+    "version": "v1"
   },
   {
     "category": "04_scaling_and_quantitative_plots",
     "filename": "NeurIPS2025_1000LayerRL_SmallMultiples.png",
-    "relative_path": "analysis/figure_elements_library/04_scaling_and_quantitative_plots/NeurIPS2025_1000LayerRL_SmallMultiples.png",
+    "relative_path": "04_scaling_and_quantitative_plots/NeurIPS2025_1000LayerRL_SmallMultiples.png",
     "venue_tag": "NeurIPS 2025 Best Paper",
     "page": 2,
     "width_px": 1217,
@@ -325,12 +341,13 @@
       "#D8E6F1"
     ],
     "design_role_zh": "2×5 小倍图网格（Small Multiples）+ 底部共享图例 + 渐变色阶",
-    "key_elements_zh": "去顶右边框(despine)、同源色阶梯度映射深度(4→64)、半透明置信区间带、全局唯一底置图例省空间"
+    "key_elements_zh": "去顶右边框(despine)、同源色阶梯度映射深度(4→64)、半透明置信区间带、全局唯一底置图例省空间",
+    "version": "v1"
   },
   {
     "category": "04_scaling_and_quantitative_plots",
     "filename": "ICML2026_FlexibilityTrap_CurvePlusGroupedBars.png",
-    "relative_path": "analysis/figure_elements_library/04_scaling_and_quantitative_plots/ICML2026_FlexibilityTrap_CurvePlusGroupedBars.png",
+    "relative_path": "04_scaling_and_quantitative_plots/ICML2026_FlexibilityTrap_CurvePlusGroupedBars.png",
     "venue_tag": "ICML 2026 Outstanding",
     "page": 2,
     "width_px": 1519,
@@ -345,12 +362,13 @@
       "#E57816"
     ],
     "design_role_zh": "双栏跨列黄金组合：左折线趋势(28%) + 右多基准柱状图(70%)",
-    "key_elements_zh": "柱顶精确标数值、本文方法使用高辨识暖橙红(JustGRPO)对比冷色系基线、网格虚线极淡"
+    "key_elements_zh": "柱顶精确标数值、本文方法使用高辨识暖橙红(JustGRPO)对比冷色系基线、网格虚线极淡",
+    "version": "v1"
   },
   {
     "category": "04_scaling_and_quantitative_plots",
     "filename": "ICLR2026_AgentGymRL_BarsPlusPareto.png",
-    "relative_path": "analysis/figure_elements_library/04_scaling_and_quantitative_plots/ICLR2026_AgentGymRL_BarsPlusPareto.png",
+    "relative_path": "04_scaling_and_quantitative_plots/ICLR2026_AgentGymRL_BarsPlusPareto.png",
     "venue_tag": "ICLR 2026 Oral (bibo)",
     "page": 2,
     "width_px": 1237,
@@ -365,12 +383,13 @@
       "#DEB89E"
     ],
     "design_role_zh": "多任务分组柱状图 + 对数参数量 Pareto 前沿散点图联排",
-    "key_elements_zh": "左图精细模型分组柱对比，右图用星标+虚线前沿包络线凸显“以小博大”的开源模型性价比"
+    "key_elements_zh": "左图精细模型分组柱对比，右图用星标+虚线前沿包络线凸显“以小博大”的开源模型性价比",
+    "version": "v1"
   },
   {
     "category": "05_ai4science_bio_spatial",
     "filename": "NeurIPS2026_MOVEBENCH_NatureComposite.png",
-    "relative_path": "analysis/figure_elements_library/05_ai4science_bio_spatial/NeurIPS2026_MOVEBENCH_NatureComposite.png",
+    "relative_path": "05_ai4science_bio_spatial/NeurIPS2026_MOVEBENCH_NatureComposite.png",
     "venue_tag": "NeurIPS 2026 Best (Datasets)",
     "page": 2,
     "width_px": 1239,
@@ -385,12 +404,13 @@
       "#77567A"
     ],
     "design_role_zh": "Nature 级 6 面板复合图 A-F（地图+环境变量栈+比例尺放大+点域图）",
-    "key_elements_zh": "粗黑无衬线大写面板标号 A-F、跨尺度比例尺标条、配色统一贯穿地图/物种小图/极坐标与对数范围图"
+    "key_elements_zh": "粗黑无衬线大写面板标号 A-F、跨尺度比例尺标条、配色统一贯穿地图/物种小图/极坐标与对数范围图",
+    "version": "v1"
   },
   {
     "category": "05_ai4science_bio_spatial",
     "filename": "CVPR2024_BioCLIP_TaxonomyRibbon.png",
-    "relative_path": "analysis/figure_elements_library/05_ai4science_bio_spatial/CVPR2024_BioCLIP_TaxonomyRibbon.png",
+    "relative_path": "05_ai4science_bio_spatial/CVPR2024_BioCLIP_TaxonomyRibbon.png",
     "venue_tag": "CVPR 2024 Best Student",
     "page": 2,
     "width_px": 1541,
@@ -405,12 +425,13 @@
       "#BFBDB2"
     ],
     "design_role_zh": "生物学分类层级色带 + 对比矩阵 + 实物物种双联图",
-    "key_elements_zh": "用 7 级柔和色块色带直白编码 Kingdom→Species 层级结构，直观解释层级对比目标"
+    "key_elements_zh": "用 7 级柔和色块色带直白编码 Kingdom→Species 层级结构，直观解释层级对比目标",
+    "version": "v1"
   },
   {
     "category": "05_ai4science_bio_spatial",
     "filename": "Bibo_HESCAPE_CompactBioContrastiveTeaser.png",
-    "relative_path": "analysis/figure_elements_library/05_ai4science_bio_spatial/Bibo_HESCAPE_CompactBioContrastiveTeaser.png",
+    "relative_path": "05_ai4science_bio_spatial/Bibo_HESCAPE_CompactBioContrastiveTeaser.png",
     "venue_tag": "Spatial Bio Benchmark 2025 (bibo)",
     "page": 1,
     "width_px": 750,
@@ -425,12 +446,13 @@
       "#9F417C"
     ],
     "design_role_zh": "右半栏紧凑生物跨模态基准示意图（空间组学+组织学）",
-    "key_elements_zh": "暖琥珀(基因表达) vs 冷蓝色(组织形态)双色编码模型列表 + 对比矩阵 + 下游双任务图标"
+    "key_elements_zh": "暖琥珀(基因表达) vs 冷蓝色(组织形态)双色编码模型列表 + 对比矩阵 + 下游双任务图标",
+    "version": "v1"
   },
   {
     "category": "06_math_theory_and_algorithms",
     "filename": "ICLR2026_PolyhedralTheory_4PanelVisual.png",
-    "relative_path": "analysis/figure_elements_library/06_math_theory_and_algorithms/ICLR2026_PolyhedralTheory_4PanelVisual.png",
+    "relative_path": "06_math_theory_and_algorithms/ICLR2026_PolyhedralTheory_4PanelVisual.png",
     "venue_tag": "ICLR 2026 Oral Theory (bibo)",
     "page": 2,
     "width_px": 1240,
@@ -445,12 +467,13 @@
       "#71C5CA"
     ],
     "design_role_zh": "纯数学理论可视化四连板（3D曲面→2D剖分→拓扑图→分布直方图）",
-    "key_elements_zh": "把抽象理论逐级具象化为 4 步递进小图，配色克制统一，配合下方双栏理论/实证对照结论"
+    "key_elements_zh": "把抽象理论逐级具象化为 4 步递进小图，配色克制统一，配合下方双栏理论/实证对照结论",
+    "version": "v1"
   },
   {
     "category": "06_math_theory_and_algorithms",
     "filename": "ICML2023_WatermarkLLMs_AlgorithmBox.png",
-    "relative_path": "analysis/figure_elements_library/06_math_theory_and_algorithms/ICML2023_WatermarkLLMs_AlgorithmBox.png",
+    "relative_path": "06_math_theory_and_algorithms/ICML2023_WatermarkLLMs_AlgorithmBox.png",
     "venue_tag": "ICML 2023 Outstanding",
     "page": 2,
     "width_px": 734,
@@ -458,12 +481,13 @@
     "aspect_ratio": 1.17,
     "dominant_hex_palette": [],
     "design_role_zh": "ICML 单列标准伪代码算法框（Algorithm 1）",
-    "key_elements_zh": "三线表风格顶底横线、加粗关键字 Input/for/end for、精炼 4 行逻辑步骤，极易速读"
+    "key_elements_zh": "三线表风格顶底横线、加粗关键字 Input/for/end for、精炼 4 行逻辑步骤，极易速读",
+    "version": "v1"
   },
   {
     "category": "06_math_theory_and_algorithms",
     "filename": "ECCV2026_HeatKernel_3StageManifoldStrip.png",
-    "relative_path": "analysis/figure_elements_library/06_math_theory_and_algorithms/ECCV2026_HeatKernel_3StageManifoldStrip.png",
+    "relative_path": "06_math_theory_and_algorithms/ECCV2026_HeatKernel_3StageManifoldStrip.png",
     "venue_tag": "ECCV 2026 Best Paper",
     "page": 1,
     "width_px": 1085,
@@ -478,12 +502,13 @@
       "#899BB0"
     ],
     "design_role_zh": "三阶段几何流形→可微渲染→实物成品横幅图",
-    "key_elements_zh": "白底去框三联排，Caption 用斜体 Left / Right 快速导航三阶段，高级感极强"
+    "key_elements_zh": "白底去框三联排，Caption 用斜体 Left / Right 快速导航三阶段，高级感极强",
+    "version": "v1"
   },
   {
     "category": "07_master_tables",
     "filename": "NeurIPS2022_EDM_DesignSpaceTable1.png",
-    "relative_path": "analysis/figure_elements_library/07_master_tables/NeurIPS2022_EDM_DesignSpaceTable1.png",
+    "relative_path": "07_master_tables/NeurIPS2022_EDM_DesignSpaceTable1.png",
     "venue_tag": "NeurIPS 2022 Outstanding",
     "page": 3,
     "width_px": 1239,
@@ -491,12 +516,13 @@
     "aspect_ratio": 1.35,
     "dominant_hex_palette": [],
     "design_role_zh": "设计空间统一解耦神表（EDM Table 1 — booktabs 标杆）",
-    "key_elements_zh": "零竖线 booktabs、粗体横向子模块分组、Ours 列淡淡灰底高亮、紧凑表底脚注说明"
+    "key_elements_zh": "零竖线 booktabs、粗体横向子模块分组、Ours 列淡淡灰底高亮、紧凑表底脚注说明",
+    "version": "v1"
   },
   {
     "category": "07_master_tables",
     "filename": "MICCAI2025_RadSeg_ParadigmCheckTable1.png",
-    "relative_path": "analysis/figure_elements_library/07_master_tables/MICCAI2025_RadSeg_ParadigmCheckTable1.png",
+    "relative_path": "07_master_tables/MICCAI2025_RadSeg_ParadigmCheckTable1.png",
     "venue_tag": "MICCAI 2025 Runner-Up",
     "page": 3,
     "width_px": 1086,
@@ -504,12 +530,13 @@
     "aspect_ratio": 2.36,
     "dominant_hex_palette": [],
     "design_role_zh": "紧凑范式对比打勾表（✓ 差异矩阵 + Ours 灰底高亮）",
-    "key_elements_zh": "在 8 页极限篇幅内用 6 行小表一秒交代与所有前人范式的核心能力差异"
+    "key_elements_zh": "在 8 页极限篇幅内用 6 行小表一秒交代与所有前人范式的核心能力差异",
+    "version": "v1"
   },
   {
     "category": "07_master_tables",
     "filename": "KDD2024_CAT_NotationTable1.png",
-    "relative_path": "analysis/figure_elements_library/07_master_tables/KDD2024_CAT_NotationTable1.png",
+    "relative_path": "07_master_tables/KDD2024_CAT_NotationTable1.png",
     "venue_tag": "KDD 2024 Best Paper",
     "page": 3,
     "width_px": 690,
@@ -517,6 +544,1042 @@
     "aspect_ratio": 1.14,
     "dominant_hex_palette": [],
     "design_role_zh": "规范数学符号速查表（Summary of Notations）",
-    "key_elements_zh": "针对多公式方法论文，用紧凑双列符号表大幅降低审稿人阅读心智负担"
+    "key_elements_zh": "针对多公式方法论文，用紧凑双列符号表大幅降低审稿人阅读心智负担",
+    "version": "v1"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C302",
+    "category": "01_teasers",
+    "filename": "C302_p1_fig1.png",
+    "relative_path": "01_teasers/C302_p1_fig1.png",
+    "venue_tag": "ICLR 2020",
+    "subbucket": "ICLR",
+    "visual_quality_score": 5,
+    "width_px": 282,
+    "height_px": 862,
+    "aspect_ratio": 0.33,
+    "dominant_hex_palette": [
+      "#98C878",
+      "#68A8D8",
+      "#183858",
+      "#385878",
+      "#F8A838",
+      "#D8D8D8"
+    ],
+    "design_role_zh": "经典ICLR世界模型（Dreamer）首页右栏极简纵排概念Teaser，用三张连贯图标卡片在极窄栏宽内3秒讲清“经验采集→潜空间动力学学习→潜空间想象优化价值与动作”的完整范式，是Style 2/世界模型类零冗余图示的教科书级范例。",
+    "key_elements_zh": "三张自上而下由浅灰倒三角衔接的圆角卡片：1）Dataset of Experience（三帧叠放的DMControl视觉观测）；2）Learned Latent Dynamics（双观测帧→蓝色梯形编码器→绿色潜状态节点与横向转移、顶部动作摇杆注入及金色星形奖励预测）；3）Value and Action Learned by Latent Imagination（绿色潜状态沿想象轨迹展开，分叉指向金色奖杯Value与红棕/深红摇杆Action以表达解析梯度反传）。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C315",
+    "category": "01_teasers",
+    "filename": "C315_p1_fig1.png",
+    "relative_path": "01_teasers/C315_p1_fig1.png",
+    "venue_tag": "ICML 2022",
+    "subbucket": "ICML",
+    "visual_quality_score": 5,
+    "width_px": 727,
+    "height_px": 813,
+    "aspect_ratio": 0.89,
+    "dominant_hex_palette": [
+      "#C8C8C8",
+      "#C8E8F8",
+      "#68A8D8",
+      "#A8A8A8",
+      "#E8E8E8",
+      "#88C8F8"
+    ],
+    "design_role_zh": "ICML 2022 TD-MPC首页右上黄金位置标杆级“概念示意图+定量战绩”双层复合Teaser，上半区极简扁平世界模型潜空间规划图与下半区6任务高维控制样本效率曲线形成完美叙事闭环，是AI/RL顶会首页Hero Teaser的绝对5分范本。",
+    "key_elements_zh": "上半区：人形机器人观测帧→蓝色编码器梯形→潜状态z_0→雾蓝Learned Model舱内的多条候选潜轨迹扇束与加粗最优轨迹→终态z_H→顶部云朵气泡标注TD-MPC（苹果Reward + 奖杯Value）→红箭头输出Action→底部地球Environment与苹果Reward闭环回流至Observation；下半区：2×3连续控制任务曲线矩阵（Humanoid Stand/Walk/Run, Dog Walk/Trot/Run）配底部统一横向图例与95%置信区间阴影。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C336",
+    "category": "01_teasers",
+    "filename": "C336_p1_fig1.png",
+    "relative_path": "01_teasers/C336_p1_fig1.png",
+    "venue_tag": "RSS 2025",
+    "subbucket": "UIST_CHI_RSS_VLDB",
+    "visual_quality_score": 5,
+    "width_px": 1513,
+    "height_px": 807,
+    "aspect_ratio": 1.87,
+    "dominant_hex_palette": [
+      "#B8D8D8",
+      "#B8B8B8",
+      "#D8D8C8",
+      "#989898",
+      "#F8F8E8",
+      "#585858"
+    ],
+    "design_role_zh": "具身智能/VLA 通用机器人策略与前沿技术报告首页 Hero Teaser 标杆（Style 1/8 融合）：用左-中-右三栏将跨本体多机器人数据集、互联网预训练 + VLM/流匹配动作专家核心架构、以及零样本/困难任务/未见任务三类真实操作胶片流一气呵成，兼具系统总览与震撼视觉说服力。",
+    "key_elements_zh": "左栏 π cross-embodiment 机器人数据集（7 种异构机械臂/移动机器人剪影列 + 2x6 真实操作缩略图阵列及右侧大括号汇聚）；中栏上层 Internet-scale pre-training 矢量网络图与 Open X-Embodiment 地球仪、中层蓝色 π_0 VLA 主框（pre-trained VLM + 虚线动作流头 action expert + 多视角相机输入与 \"fold shirt\" 文本指令）、下层高质量遥操作后训练数据胶片；右栏三层阶梯式任务胶片带（零样本、困难任务精调、未见任务高效迁移）。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C339",
+    "category": "01_teasers",
+    "filename": "C339_p1_fig1.png",
+    "relative_path": "01_teasers/C339_p1_fig1.png",
+    "venue_tag": "UIST 2023",
+    "subbucket": "UIST_CHI_RSS_VLDB",
+    "visual_quality_score": 5,
+    "width_px": 1558,
+    "height_px": 832,
+    "aspect_ratio": 1.87,
+    "dominant_hex_palette": [
+      "#A8F878",
+      "#F8F898",
+      "#D8B878",
+      "#989898",
+      "#B8B8B8",
+      "#D8D8D8"
+    ],
+    "design_role_zh": "UIST 2023标杆级多智能体首页视觉英雄图（Smallville小镇），通过全局沙盒地图+5个局部放大情景浮窗+实时自然语言对话摘录，瞬间建立25个生成式智能体涌现社会行为的直观心智模型。",
+    "key_elements_zh": "俯视2D像素风小镇环境全景底图、5张带统一深灰标题条的圆角局部放大ROI卡片（咖啡馆/公园/晨间例行/上学/分享新闻）、细蓝灰空间锚点引线、角色状态表情气泡与等宽字体双人对话记录框。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C201",
+    "category": "01_teasers",
+    "filename": "C201_p1_fig1.png",
+    "relative_path": "01_teasers/C201_p1_fig1.png",
+    "venue_tag": "ICLR 2026",
+    "subbucket": "ICLR",
+    "visual_quality_score": 4,
+    "width_px": 1153,
+    "height_px": 471,
+    "aspect_ratio": 2.45,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#C8D8F8",
+      "#083868",
+      "#B8B8B8",
+      "#787878",
+      "#989898"
+    ],
+    "design_role_zh": "Page-1 顶会全功能 Hero Teaser：在一幅横向画布内同时完成自博弈协同演化机制阐释（左）、免任务免标注范式边界切分（右上）与核心推理基准大幅增益量化背书（右下），是 2025–2026 推理大模型/RLVR 论文的高效首页视觉模板。",
+    "key_elements_zh": "1）Base Model 分叉出的 Challenger/Solver 双轨多轮协同演化链（虚线表提供训练数据、实线表提供奖励）；2）角色装备逐代升级隐喻难度与能力同步演进；3）RLVR&SFT / Label-Free RL / R-Zero 三行双列叉号消去范式卡；4）带横向虚线基线、向上增量箭头与红色涨幅标签的三基准配对柱状图。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C017",
+    "category": "03_system_architectures",
+    "filename": "C017_p3_fig1.png",
+    "relative_path": "03_system_architectures/C017_p3_fig1.png",
+    "venue_tag": "COLM 2024",
+    "subbucket": "ACL_EMNLP_COLM",
+    "visual_quality_score": 5,
+    "width_px": 1249,
+    "height_px": 636,
+    "aspect_ratio": 1.96,
+    "dominant_hex_palette": [
+      "#A8A8A8",
+      "#D8D8D8",
+      "#E8C8A8",
+      "#F8E8D8",
+      "#A8C898",
+      "#888888"
+    ],
+    "design_role_zh": "标杆级算法-硬件协同架构总览图（Iconic Architecture & Hardware-Aware Overview），用单张极简矢量电路图同时讲透选择性状态空间模型（SSM）的递推公式与 GPU SRAM/HBM 内存层级融合策略。",
+    "key_elements_zh": "居中主副标题、左右层叠立体切片表示的独立通道状态 h_{t-1} 至 h_t、四条并行橙色展开状态总线、绿色向量/矩阵块（x_t, B_t, A, Δ_t, C_t, y_t）、底部蓝色 Project 投影与 Selection Mechanism 控制线、虚线 Discretize 离散化路径、右下角双层橙绿 GPU SRAM/HBM 内存层级金字塔图例。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C328",
+    "category": "03_system_architectures",
+    "filename": "C328_p3_fig1.png",
+    "relative_path": "03_system_architectures/C328_p3_fig1.png",
+    "venue_tag": "NeurIPS 2024",
+    "subbucket": "NeurIPS",
+    "visual_quality_score": 5,
+    "width_px": 1016,
+    "height_px": 875,
+    "aspect_ratio": 1.16,
+    "dominant_hex_palette": [
+      "#C8C8C8",
+      "#A8A8A8",
+      "#888888",
+      "#F8D8D8",
+      "#686868",
+      "#D86848"
+    ],
+    "design_role_zh": "NeurIPS 顶会级 JEPA 孪生架构与神经科学时空掩码全景图（Style 2/5 典范）：以 1→2→3→4 编号主线将 fMRI 脑区切块、三维时空掩码、ViT 观测/EMA 目标双编码器、脑皮层梯度与时间正弦位置编码条件预测完整呈现，是 JEPA 类世界模型/基础模型架构图的教科书范本。",
+    "key_elements_zh": "左上人脑侧影与多 ROI 脑电/fMRI 波形切块示意；编号 (1) 剪刀切块重排图标；左下 Parcels×Timestep 时空掩码矩阵（含观测眼图标、三色斜线掩码区与底部掩码图例）；中列编号 (2) 分流至 Observation Encoder f_θ 与 Target Encoder f_θ̄ 灰梯形块，并以三联橙红折线箭头标示 EMA 参数更新；右列编号 (3) 三路并行的 Brain Gradient Positioning 彩虹皮层脑图 + Temporal Positioning 正弦波 + 窄梯形 Predictor g_φ；右下编号 (4) 虚线汇合至 L_2 (MSE) 对齐损失。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C281",
+    "category": "03_system_architectures",
+    "filename": "C281_p3_fig1.png",
+    "relative_path": "03_system_architectures/C281_p3_fig1.png",
+    "venue_tag": "ICLR 2025",
+    "subbucket": "ICLR",
+    "visual_quality_score": 5,
+    "width_px": 931,
+    "height_px": 748,
+    "aspect_ratio": 1.24,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#B898B8",
+      "#8888A8",
+      "#C8B8C8",
+      "#686898",
+      "#787878"
+    ],
+    "design_role_zh": "双轨条件扩散 Transformer（DiT）系统架构典范图：以上下镜像的 Training / Inference 双通道清晰展示组织病理 H&E 切块经病理基础模型编码融合为条件 c_hist、注入多层 DiT Block 并实现从噪声到空间基因表达谱迭代采样的完整闭环，兼具极高跨领域迁移复用价值。",
+    "key_elements_zh": "圆角外框内上下虚线分隔的 Training（上）与 Inference（下）镜像轨道；左侧 3x3 H&E 病理组织切块网格（蓝/黄状态框）及放大单点局部图；Pathology Foundation Model + Fusion 输出 c_hist 条件支路；Gene embedder 融合 gene type + gene count 经 ⊕ 输出 h_genes 注入串联 DiT Block 栈；下轨右侧 Noise 输入经迭代 sample 反馈弧线生成 predicted gene expression；底部居中三色嵌入横向图例条。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C288",
+    "category": "03_system_architectures",
+    "filename": "C288_p2_fig1.png",
+    "relative_path": "03_system_architectures/C288_p2_fig1.png",
+    "venue_tag": "ICLR 2025",
+    "subbucket": "ICLR",
+    "visual_quality_score": 5,
+    "width_px": 1107,
+    "height_px": 673,
+    "aspect_ratio": 1.64,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#C8E8F8",
+      "#F8C8D8",
+      "#C8F8C8",
+      "#B8B8B8",
+      "#F8E8C8"
+    ],
+    "design_role_zh": "顶会极简几何架构标杆（Style 2/3 典范）：为表格/多模态 JEPA、掩码潜空间预测及 EMA/Stop-Gradient 双塔自监督架构提供零冗余、高数学严谨性的矢量视觉范本。",
+    "key_elements_zh": "1）左侧一维样本网格经平滑花括号上下分流；2）局部着色特征掩码条到隐空间二维矩阵的精准维度对应；3）对称灰块双塔 f_theta 与 EMA 参数 f_{bar{theta}}；4）跨轨引入 Predictor 的目标掩码条件连线；5）实线真值矩阵与点划线预测矩阵之间的 l_2 闭环及酒红色 (a)-(d) 图注同步索引。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C387",
+    "category": "03_system_architectures",
+    "filename": "C387_p2_fig1.png",
+    "relative_path": "03_system_architectures/C387_p2_fig1.png",
+    "venue_tag": "NeurIPS 2020",
+    "subbucket": "Preprint_已录用顶会arXiv版",
+    "visual_quality_score": 5,
+    "width_px": 1225,
+    "height_px": 368,
+    "aspect_ratio": 3.33,
+    "dominant_hex_palette": [
+      "#E8C8F8",
+      "#C8F8F8",
+      "#68A898",
+      "#78A8D8",
+      "#B8B8B8",
+      "#888888"
+    ],
+    "design_role_zh": "检索增强生成（RAG）开山之作的经典全景系统架构图，奠定了NLP与Agent领域“非参数外挂检索记忆 + 参数化生成模型 + 端到端梯度回传”的黄金视觉语法",
+    "key_elements_zh": "薄荷绿非参数Retriever容器与天蓝参数Generator容器、Query Encoder q向量条与MIPS虚线扇出检索、堆叠波浪纹理文档索引卡片（z_1至z_4）、Marginalize概率边际化流、顶部贯穿双模块的End-to-End Backprop双向弧线、左右三色配对QA/Fact Verification/Jeopardy任务输入输出卡"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C391",
+    "category": "03_system_architectures",
+    "filename": "C391_p3_fig1.png",
+    "relative_path": "03_system_architectures/C391_p3_fig1.png",
+    "venue_tag": "NeurIPS 2017",
+    "subbucket": "Preprint_已录用顶会arXiv版",
+    "visual_quality_score": 5,
+    "width_px": 690,
+    "height_px": 1005,
+    "aspect_ratio": 0.69,
+    "dominant_hex_palette": [
+      "#F8E8B8",
+      "#C8E8F8",
+      "#F8E8E8",
+      "#C8C8C8",
+      "#A8A8A8",
+      "#686868"
+    ],
+    "design_role_zh": "作为 Transformer 原始架构的权威系统全景图，树立了过去十年顶会神经网络结构图的黄金视觉语法标杆，单图即完整传达编解码器并行结构、残差归一化与跨注意力信息流。",
+    "key_elements_zh": "左右并列但不对称的 Encoder/Decoder 灰色圆角 N× 重复框、正弦波位置编码圆章与 ⊕ 相加算子、清晰圆角折线残差跳跃连接、Encoder 至 Decoder 中层的平滑跨注意力连线、以及顶层 Linear+Softmax 输出概率塔。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C069",
+    "category": "03_system_architectures",
+    "filename": "C069_p2_fig1.png",
+    "relative_path": "03_system_architectures/C069_p2_fig1.png",
+    "venue_tag": "ICLR 2026",
+    "subbucket": "ICLR",
+    "visual_quality_score": 4,
+    "width_px": 1014,
+    "height_px": 718,
+    "aspect_ratio": 1.41,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#B8B8B8",
+      "#989898",
+      "#B8E8F8",
+      "#F8C8C8",
+      "#F8E8D8"
+    ],
+    "design_role_zh": "结构生物学3D冷冻电镜领域的JEPA双轨预训练-微调系统架构标杆图（Style 2模块化粉彩流程 + Style 5 AI4Science 3D视觉元素），极清晰地呈现3D体素掩码采样、EMA双编码器对齐及下游任务迁移路径。",
+    "key_elements_zh": "等轴测3D Cryo-EM密度图立方体、随机采样得到的Context/Target 3D体素掩码网格、三层叠片圆角模块（Context Encoder/Target Predictor/Target Encoder/Task-specific Model）、橙色虚线EMA权重更新箭头、冷暖双色10×10嵌入特征热图矩阵及Prediction Loss双向虚线、顶部黑/蓝双色Pretrain与Finetune路径编码、右侧梯形聚光展开的Downstream applications任务卡。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C399",
+    "category": "03_system_architectures",
+    "filename": "C399_p3_fig1.png",
+    "relative_path": "03_system_architectures/C399_p3_fig1.png",
+    "venue_tag": "TechReport (Flagship / Moonshot) 2025",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 4,
+    "width_px": 1217,
+    "height_px": 634,
+    "aspect_ratio": 1.92,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#B8B8B8",
+      "#5878C8",
+      "#989898",
+      "#5868A8",
+      "#8868C8"
+    ],
+    "design_role_zh": "顶会与顶级实验室技术报告中“概念直观示例 (a) + 系统算子实现流 (b)”双联机制图的典范，将抽象的块稀疏注意力路由机制与底层变长 FlashAttention 工程集成无缝衔接。",
+    "key_elements_zh": "(a) 面板的 Query 双色块、Router 路由器、实线/虚线区分的两条路由轨迹、实框 Key 与虚框 Value 块对及底部 Attn score 聚合视图；(b) 面板的 Q/K/V 输入、RoPE 蓝条、灰底圆角 MoBA Gating 旁路子图（Partition→Mean Pooling→MatMul→TopK Gating）、Index Select 与 Varlen Flash-Attention 蓝条。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C421",
+    "category": "04_scaling_and_quantitative_plots",
+    "filename": "C421_p3_fig1.png",
+    "relative_path": "04_scaling_and_quantitative_plots/C421_p3_fig1.png",
+    "venue_tag": "arXiv (Flagship / OpenAI) 2020",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 5,
+    "width_px": 1107,
+    "height_px": 474,
+    "aspect_ratio": 2.34,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#B8B8B8",
+      "#989898",
+      "#D8E8F8",
+      "#787878",
+      "#B8D8E8"
+    ],
+    "design_role_zh": "现代大语言模型 Scaling Laws 的奠基性标杆图，以三组对数-对数幂律曲线一图确立计算量、数据量与参数量协同扩展的定量定律，是顶会与前沿技术报告缩放规律图的黄金范式。",
+    "key_elements_zh": "1×3 等宽对数坐标子图（共享纵轴 Test Loss）、左图多条半透明训练曲线与黑色下包络前沿及橙色虚线幂律拟合、中/右图钢蓝实测散点与直线拟合、各子图内嵌简洁白底公式图例框（展示精确幂指数），以及横轴双层标题（加粗黑主标题+浅灰单位副标题）。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C295",
+    "category": "04_scaling_and_quantitative_plots",
+    "filename": "C295_p1_fig1.png",
+    "relative_path": "04_scaling_and_quantitative_plots/C295_p1_fig1.png",
+    "venue_tag": "ICLR 2024",
+    "subbucket": "ICLR",
+    "visual_quality_score": 5,
+    "width_px": 1214,
+    "height_px": 524,
+    "aspect_ratio": 2.32,
+    "dominant_hex_palette": [
+      "#D82828",
+      "#A8A8A8",
+      "#C8C8C8",
+      "#1878B8",
+      "#E86868",
+      "#F8D8D8"
+    ],
+    "design_role_zh": "ICLR 2024（TD-MPC2）首页顶部标杆级定量英雄图（Page-1 Quantitative Hero），单图同时呈现 80 任务多体模型参数 Scaling Law 与 6 大基准 104 任务单任务全面压制，是 Style 4/8 顶会首页定量图的顶级范本。",
+    "key_elements_zh": "左侧对数参数量 Scaling 折线图（直接在曲线 X 节点旁标注 1M/5M/19M/48M/317M，反衬旧版 TD-MPC 随规模扩大反而崩塌）；右侧 2×3 紧凑柱状小多图矩阵，将方法名竖排直接内嵌于每根柱子内部/正上方（随柱色自动黑白反色），彻底免去冗余图例与横轴拥挤。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C418",
+    "category": "04_scaling_and_quantitative_plots",
+    "filename": "C418_p1_fig1.png",
+    "relative_path": "04_scaling_and_quantitative_plots/C418_p1_fig1.png",
+    "venue_tag": "arXiv (Flagship / NVIDIA-Caltech) 2023",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 5,
+    "width_px": 1174,
+    "height_px": 697,
+    "aspect_ratio": 1.68,
+    "dominant_hex_palette": [
+      "#D8E8F8",
+      "#F8E8D8",
+      "#989898",
+      "#D8D8D8",
+      "#B8B8B8",
+      "#A8D8A8"
+    ],
+    "design_role_zh": "具身智能体里程碑定量演进标杆首页 Teaser（带置信带学习曲线 + 沿线视觉道具精灵 + 科技树内嵌图例）",
+    "key_elements_zh": "五条带阴影方差带的探索曲线、左上角内嵌 Minecraft Tech Tree 横向解锁进度条、沿各曲线精准落位的像素道具图标、关键工具里程碑（Wooden/Stone/Iron/Diamond Tool）垂直指引导引箭头与底部单行共享图例。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C038",
+    "category": "05_ai4science_bio_spatial",
+    "filename": "C038_p4_fig1.png",
+    "relative_path": "05_ai4science_bio_spatial/C038_p4_fig1.png",
+    "venue_tag": "ICCV 2025",
+    "subbucket": "ICCV",
+    "visual_quality_score": 5,
+    "width_px": 1262,
+    "height_px": 1073,
+    "aspect_ratio": 1.18,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#B8B8B8",
+      "#989898",
+      "#687888",
+      "#686868",
+      "#8898B8"
+    ],
+    "design_role_zh": "顶会多模态生物医学Transformer系统全景架构图（Style 5 AI4Science Bio + Style 2模块化架构典范），一步清晰交代病理切片、文本报告与基因通路如何经由各自原型提取器进入跨模态注意力并预测生存风险。",
+    "key_elements_zh": "(a) H&E全切片缩略图与多切片堆叠+冻结编码器锁图标+GMM聚类质心原型图；(b) 病理报告分段文本+批处理补齐(Padding)+自注意力排序原型；(c) 基因表达向量与二值通路矩阵逐元素相乘+去零+MLP通路原型；(d) 3x3跨模态/自注意力K/Q/V交互矩阵+平均池化+生存风险MLP头；(c)(d)间隙内嵌冻结/点积/Softmax/逐元素乘紧凑图例。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C028",
+    "category": "05_ai4science_bio_spatial",
+    "filename": "C028_p7_fig1.png",
+    "relative_path": "05_ai4science_bio_spatial/C028_p7_fig1.png",
+    "venue_tag": "CVPR 2023",
+    "subbucket": "CVPR",
+    "visual_quality_score": 5,
+    "width_px": 1454,
+    "height_px": 1499,
+    "aspect_ratio": 0.97,
+    "dominant_hex_palette": [
+      "#383848",
+      "#585858",
+      "#686878",
+      "#888888",
+      "#483828",
+      "#685838"
+    ],
+    "design_role_zh": "跨尺度生物世界模型旗舰首图（Iconic Multi-Scale Biological World Model Hero），以 100% 真实模型输出取代抽象方框，震撼呈现从埃（蛋白结构）到毫米（多重空间组学）统一映射到同一潜在流形并反演观测/干预/奖励能力的完整闭环。",
+    "key_elements_zh": "顶部三段极简横贯标题栏（Measured Inputs → The World Model Manifold → Capabilities 及副标题）；左侧物理尺度对数导轨（Angstrom 至 Millimeter）标定四大真实输入模态（多重空间成像、纳米共组装、物理互作网络、蛋白 3D 结构）；中央真实蛋白嵌入流形点云与径向极细连接线；右侧五大真实下游能力渲染（干预规划、敲除响应、组装补全、显微识别、互作预测）及最右侧按 Reward/Action/Observation 分组的竖向括弧导轨。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C297",
+    "category": "05_ai4science_bio_spatial",
+    "filename": "C297_p2_fig1.png",
+    "relative_path": "05_ai4science_bio_spatial/C297_p2_fig1.png",
+    "venue_tag": "ICLR 2023",
+    "subbucket": "ICLR",
+    "visual_quality_score": 5,
+    "width_px": 1220,
+    "height_px": 419,
+    "aspect_ratio": 2.91,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#B8B8B8",
+      "#989898",
+      "#787878",
+      "#E8E8F8",
+      "#A878A8"
+    ],
+    "design_role_zh": "ICLR 2023（DiffDock）标杆级 AI4Science 生成式扩散总览图，将 Style 1 扩散去噪时间轴与 Style 5 生物结构可视化完美融合，无需任何矩形方框便在 1 秒内讲透“配体+蛋白输入→逆向流形扩散→置信度排序构象”全流程。",
+    "key_elements_zh": "顶栏极简三段流程标题（ligand & protein → DIFFDock → ranked poses & confidence score）配两条极细竖向分隔线；左段 2D 化学骨架图与 3D 蛋白表面；中段 t=T→t=0 虚线箭头下方三帧连续 3D 扩散收敛快照；右段两枚局部放大结合口袋视图配带圆圈序号 1/2 排序徽章。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C117",
+    "category": "05_ai4science_bio_spatial",
+    "filename": "C117_p2_fig1.png",
+    "relative_path": "05_ai4science_bio_spatial/C117_p2_fig1.png",
+    "venue_tag": "ICLR 2026",
+    "subbucket": "ICLR",
+    "visual_quality_score": 4,
+    "width_px": 1222,
+    "height_px": 421,
+    "aspect_ratio": 2.9,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#D8E8F8",
+      "#B8B8B8",
+      "#68A8D8",
+      "#B8D8E8",
+      "#989898"
+    ],
+    "design_role_zh": "空间多组学基础模型（Foundation Model）全景架构 Hero 图：左栏以 15 器官 / 22.3M 细胞数据规模条形图建立预训练体量可信度，右栏一气呵成呈现“细胞空间图 + 胞内基因共表达子图”双层图编码、冻结/微调范式及三大下游临床与空间任务输出，是顶会 Bio-Spatial 论文的强示范结构。",
+    "key_elements_zh": "Panel A：按样本量降序排列的 15 器官空间组学预训练语料横向柱状图（带直标数值 4.9M 至 26K）；Panel B：多色细胞 Spatial graph 及 3 个放大扇形引出的胞内 Gene Co-expression Network（含三角基因节点与掩码节点）、HEIST 冻结编码器（雪花徽章）、HEIST decoder（雪花/火焰徽章）与可训练 MLP（火焰徽章），右侧扇出三大下游任务真图/图标（Cell clustering 空间散点前后对比、Response to immunotherapy & Outcome/Remission 医学图标、Gene imputation 表达柱图）。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C368",
+    "category": "06_math_theory_and_algorithms",
+    "filename": "C368_p2_fig1.png",
+    "relative_path": "06_math_theory_and_algorithms/C368_p2_fig1.png",
+    "venue_tag": "ICML 2023",
+    "subbucket": "Preprint_已录用顶会arXiv版",
+    "visual_quality_score": 5,
+    "width_px": 1200,
+    "height_px": 543,
+    "aspect_ratio": 2.21,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#B8B8B8",
+      "#989898",
+      "#F8C8B8",
+      "#F88868",
+      "#680808"
+    ],
+    "design_role_zh": "ICML 殿堂级“零文本框”数学算子与次二次递归架构示意图（Style 3/数学原语标杆）：摒弃一切空泛矩形文字框，直接用真实矩阵结构热图（下三角 Toeplitz、对角阵、稠密矩阵）与信号处理离散杆状图（脉冲响应、窗函数）将 Hyena 的代数本质与隐式滤波器参数化机制可视化。",
+    "key_elements_zh": "左区 Hyena Recurrence 主链（输入 u → 蓝色 Dense 矩阵热图 → v → 交替级联的猩红下三角因果 Toeplitz 矩阵 S_h^1..S_h^N 与对角门控矩阵 D_x^1..D_x^N → 输出 y），每个 S_h 下方配红色离散杆状滤波器 h^n，每个 D_x 下方由底总线经蓝色 Dense 块输入数据条件信号；右区独立边框 Hyena Filters h^n 垂直拆解盒（自下而上：PositionalEncoding 紫金波纹图 → FFN 双向震荡杆状图 → Window 指数衰减因果杆状图）。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C300",
+    "category": "06_math_theory_and_algorithms",
+    "filename": "C300_p2_fig1.png",
+    "relative_path": "06_math_theory_and_algorithms/C300_p2_fig1.png",
+    "venue_tag": "ICLR 2023",
+    "subbucket": "ICLR",
+    "visual_quality_score": 4,
+    "width_px": 1197,
+    "height_px": 439,
+    "aspect_ratio": 2.73,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#888888",
+      "#7868B8",
+      "#68A878",
+      "#B8B8B8",
+      "#C888B8"
+    ],
+    "design_role_zh": "ICLR 2023（IRIS）世界模型潜空间想象展开（Imagination Unrolling）的纯矢量 TikZ 典范图，精准刻画离散 Token 化、策略闭环与逐帧递增的自回归因果上下文，是 Style 3/6 数学与世界模型原理图的高纯度蓝本。",
+    "key_elements_zh": "横向 t=0、t=1、…、t=s 底部花括号时间轴；三色正交矢量箭头分别表征 E/D（绿）、G（蓝）与 π（紫）；虚线小框表示单帧离散隐变量 Token 组，逐层向外扩张的嵌套实线矩形直观编码 Transformer 自回归增长的历史输入序列，上方分支输出预测奖励 r̂ 与终止标志 d̂。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C372",
+    "category": "06_math_theory_and_algorithms",
+    "filename": "C372_p3_fig1.png",
+    "relative_path": "06_math_theory_and_algorithms/C372_p3_fig1.png",
+    "venue_tag": "ICML 2017",
+    "subbucket": "Preprint_已录用顶会arXiv版",
+    "visual_quality_score": 4,
+    "width_px": 1238,
+    "height_px": 462,
+    "aspect_ratio": 2.68,
+    "dominant_hex_palette": [
+      "#C8C8C8",
+      "#A8A8A8",
+      "#C8E8F8",
+      "#888888",
+      "#E8E8E8",
+      "#F8B8B8"
+    ],
+    "design_role_zh": "DeepMind 经典“零文本框”递推规划与世界模型计算图标杆（Style 3/6 数学原语典范），以从左向右 0-step → 1-step → 2-step → λ-predictron 的渐进展开结构，极度凝练地阐明端到端隐空间想象推演（Imagination Rollout）与自适应深度加权混合的数学拓扑。",
+    "key_elements_zh": "顶部虚线括号分界标尺（左 a) k-step predictron 占三列，右 b) λ-predictron 占一列）；由底向顶逐层展开的抽象状态链 s → s^0 → s^1 → s^2 → ⋮；右向分叉的价值头 v^k 与斜向内部奖励分支 r^k；右侧垂直自顶向下的折扣累加主干（+ 算子与 γ^k / γ^kλ^k 边权）及底部输出回报 g^0/g^1/g^2/g^λ。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C071",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C071_p2_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C071_p2_fig1.png",
+    "venue_tag": "ICLR 2026",
+    "subbucket": "ICLR",
+    "visual_quality_score": 5,
+    "width_px": 1015,
+    "height_px": 403,
+    "aspect_ratio": 2.52,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#B8B8B8",
+      "#787878",
+      "#989898",
+      "#189858",
+      "#4888E8"
+    ],
+    "design_role_zh": "开放式自演化编程智能体标志性概念架构图（Style 7 Agent Loop & Evolutionary Archive教科书级范例），用“谱系档案树+闭环核心+双翼聚光展开”的极简三段式语法，三秒传达Darwin Gödel Machine自我修改代码库并迭代验证的核心思想。",
+    "key_elements_zh": "左侧圆润灰底Archive演化谱系树（灰历史节点+红parent+黄child分支）、中央粗黑闭环箭头（select -> Self-modify绿胶囊带扳手图标 -> Evaluate on benchmark蓝胶囊带放大镜图标 -> add回写入库）、右侧两条半透明灰聚光梯形分别展开“自身代码库+自改进指令->Coding agent->Code Diff”与“任务仓库+GitHub Issue->New coding agent->Code Diff”、连接上下右翼的自修改代码传递虚线弧箭头及Git分支图标。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C410",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C410_p2_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C410_p2_fig1.png",
+    "venue_tag": "arXiv (Flagship / MIT) 2025",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 5,
+    "width_px": 1014,
+    "height_px": 401,
+    "aspect_ratio": 2.53,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#B8B8B8",
+      "#989898",
+      "#A8D8E8",
+      "#787878",
+      "#F8C868"
+    ],
+    "design_role_zh": "Style 7/8 旗舰级“内外双循环强化学习自编辑（SEAL）”机制总览图，以极简几何胶囊与行内公式融合文法，实现零冗余的算法级精准传达。",
+    "key_elements_zh": "顶部等宽体主标题“RL Outer Loop Iteration t”；左段：Ctx + LM[θ_t] 经平滑三叉分支生成候选自编辑 SE_1~3 并执行内循环 Optimize L(SE_i, θ_t) -> 更新权重；竖向极细分割线后中段：并行 Test -> LM[θ'_t] -> Ans 及 ✓/✗ 奖励判定；右段：大括号汇聚至 Policy Update [θ_{t+1}]，上方悬浮带色块映射的 RL Data (State, Action, Reward) 数学元组卡片。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C015",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C015_p4_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C015_p4_fig1.png",
+    "venue_tag": "COLM 2025",
+    "subbucket": "ACL_EMNLP_COLM",
+    "visual_quality_score": 5,
+    "width_px": 1214,
+    "height_px": 517,
+    "aspect_ratio": 2.35,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#989898",
+      "#B8B8B8",
+      "#B8E8A8",
+      "#F8D878",
+      "#C8E8F8"
+    ],
+    "design_role_zh": "方法核心机制对比图：一图同时阐明“LLM 与搜索引擎多轮交错 Rollout”机制，以及 PPO 与 GRPO 在检索增强推理 RL 训练中的架构差异（去 Value LLM 与 GAE、改用组内相对优势估计与显式 KL 约束），是 Agentic RAG + RL 训练范式的标杆示意图。",
+    "key_elements_zh": "上下两行虚线分隔轨道（PPO w. Search Engine vs. GRPO w. Search Engine）；灰色圆角 Rollout Module 内含 Search Engine 与 Policy LLM 双向多轮交互箭头；PPO 轨道含 Value/Reward/Reference 三分支、⊕ 奖励汇总节点与 GAE；GRPO 轨道含纵向分组栈（o_1..o_G, r_1..r_G, A_1..A_G）、Group Computation 块及 KL 独立反馈弧线；右侧垂直三色图例卡。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C277",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C277_p2_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C277_p2_fig1.png",
+    "venue_tag": "ICLR 2025",
+    "subbucket": "ICLR",
+    "visual_quality_score": 5,
+    "width_px": 1228,
+    "height_px": 694,
+    "aspect_ratio": 1.77,
+    "dominant_hex_palette": [
+      "#B8B8B8",
+      "#D8D8D8",
+      "#888888",
+      "#585858",
+      "#D8E8F8",
+      "#98A8A8"
+    ],
+    "design_role_zh": "标杆级 Style 7 智能体闭环与程序合成总览图：教科书般呈现『元智能体编写新智能体代码 -> 任务评测 -> 归档沉淀 -> 反哺下轮搜索』的开放式演化框架，并以 Archive 放大抽屉直观展示自动发现的多智能体协作拓扑。",
+    "key_elements_zh": "1）Meta Agent 旁带深蓝弯曲自迭代环（Refine until novel and error-free）；2）New Agent 虚线引出的代码规格卡（Summary/Name/def forward(Task)）；3）从 Agent Archive 向下发散的虚线梯形展开画廊；4）3 组高度凝练的自动发现拓扑微缩流程图（Peer Review、Verified Multimodal、Divide and Conquer Ensemble）。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C354",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C354_p2_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C354_p2_fig1.png",
+    "venue_tag": "EMNLP 2023",
+    "subbucket": "Preprint_已录用顶会arXiv版",
+    "visual_quality_score": 5,
+    "width_px": 1261,
+    "height_px": 813,
+    "aspect_ratio": 1.55,
+    "dominant_hex_palette": [
+      "#E8F8D8",
+      "#D8E8F8",
+      "#D8D8D8",
+      "#D8C8B8",
+      "#A8A8A8",
+      "#686868"
+    ],
+    "design_role_zh": "EMNLP 主动检索增强生成（FLARE）核心机制全景图，以极高信息设计水准直观阐释“前瞻生成暂定句 -> 低置信度 token 触发 -> 主动检索回流 -> 上下文累积重生成”的闭环推理流程。",
+    "key_elements_zh": "虚线 `LM` 上下文窗（右上角极简三层神经网络图标）、顶部三级错落层叠检索结果卡（\\mathcal{D}_x / \\mathcal{D}_{q_2} / \\mathcal{D}_{q_3}）、右侧地球放大镜 Retriever 节点、左侧灰色向下 Generation 流程主轴、Step 1–3 成对暂定句 \\hat{s}_i（浅灰斜体+低概率词下划线）与重写句 s_i（正黑体）、右侧两条分色弧形主动查询回流箭头（q_2, q_3）。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C375",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C375_p2_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C375_p2_fig1.png",
+    "venue_tag": "NeurIPS 2024",
+    "subbucket": "Preprint_已录用顶会arXiv版",
+    "visual_quality_score": 5,
+    "width_px": 1227,
+    "height_px": 700,
+    "aspect_ratio": 1.75,
+    "dominant_hex_palette": [
+      "#D8E8F8",
+      "#C8C8C8",
+      "#B8D8E8",
+      "#A8A8A8",
+      "#A8B8C8",
+      "#888888"
+    ],
+    "design_role_zh": "NeurIPS 标杆级“推理攻击 + 离散触发器优化”双轨 RAG/记忆智能体架构总览图（Style 7/2 顶级融合典范），在单张通栏图中无缝贯通红队投毒推理的反事实分支（上轨）与四大几何/目标损失驱动的迭代优化闭环（下轨），将抽象损失函数直接具象化为几何流形图与词元概率分布条。",
+    "key_elements_zh": "上轨 LLM Agent Inference 四段式水平分区（Input 用户指令与红字优化触发器 → Memory/Knowledge 矢量神经网络 Query encoder 与带面具的投毒数据库 → LLM Agent 嵌入空间红/绿双簇检索分离图 + 含多模型徽标的 Reasoning Module → Output 恶意紧急刹车 vs 良性前进双动作卡）；下轨 Iterative Trigger Optimization 闭环（左侧紫卡触发器初始化 → 中左两幅淡蓝有机虚线边界的 Uniqueness L_uni 推离与 Compactness L_cpt 聚拢几何流形图 → 中上 Query encoder 与当前触发器/Top-k 珊瑚色候选胶囊 → 中下梯度近似与带红色 [MASK] 占位符的 Top-m 候选集 → 中右 Target Action L_tar 与 Coherence L_coh 双蓝框横向微条形评分卡 → 右侧输出优化触发器并通过顶部跨轨虚线折返注入上轨 Input）。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C377",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C377_p2_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C377_p2_fig1.png",
+    "venue_tag": "NeurIPS 2024",
+    "subbucket": "Preprint_已录用顶会arXiv版",
+    "visual_quality_score": 5,
+    "width_px": 1219,
+    "height_px": 693,
+    "aspect_ratio": 1.76,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#6888B8",
+      "#B8B8B8",
+      "#888888",
+      "#484848",
+      "#C89898"
+    ],
+    "design_role_zh": "大模型长期记忆与图谱增强RAG范式对比标杆图（Style 7典范），在一张紧凑图内同时完成“传统RAG痛点—人脑海马体索引机制类比—HippoRAG单步多跳检索”三重叙事",
+    "key_elements_zh": "Offline Indexing与Online Retrieval双栏粗竖分隔线、Current RAG/Human Memory/HippoRAG三行并列对比通道、C形海马体蓝知识图谱索引容器与橙色多跳激活路径、实体微缩视觉符号（Stanford S/紫丝带/人物头像）、绿对勾与黑问号成败徽标"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C415",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C415_p4_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C415_p4_fig1.png",
+    "venue_tag": "arXiv (Flagship / Meta) 2026",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 5,
+    "width_px": 1456,
+    "height_px": 649,
+    "aspect_ratio": 2.24,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#787878",
+      "#B8B8B8",
+      "#989898",
+      "#585858",
+      "#08B858"
+    ],
+    "design_role_zh": "Style 7 标志性“自修改演化智能体（DGM vs. Hyperagents）”双行上下对照架构标杆图，以极高视觉隐喻巧思展示从“固定手工元机制”向“元认知统一可编辑超智能体”的范式跃迁。",
+    "key_elements_zh": "上下两条粗黑编辑顶线分隔“DARWIN GÖDEL MACHINE (DGM)”与“DGM WITH HYPERAGENTS”；最左极简图例卡片定义核心视觉隐喻（单圆=Coding Agent，鸭舌帽 Task agent + 圆形 Meta agent 组合=Hyperagent）并贯穿全图节点；中左为带颜色编码 parent/child 的演化谱系树（archive）与粗黑 select/add 闭环；中央彩块展开为右侧浅灰胶囊子流程轨道（含数据库、终端、代码 diff 与跨轨虚线交接箭头）；最右以弧形双箭头直指核心论点：“aligned”对比“no need to be aligned”。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C424",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C424_p3_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C424_p3_fig1.png",
+    "venue_tag": "arXiv (Flagship / Sakana) 2024",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 5,
+    "width_px": 1463,
+    "height_px": 761,
+    "aspect_ratio": 1.92,
+    "dominant_hex_palette": [
+      "#F8E8D8",
+      "#C8D8F8",
+      "#C8C8C8",
+      "#A8A8A8",
+      "#888888",
+      "#585858"
+    ],
+    "design_role_zh": "端到端全自动科研智能体三阶段闭环架构标杆图（创意生成→实验迭代→论文撰写与自动评审进化闭环）",
+    "key_elements_zh": "顶部三个极简黑白线描图标配加粗阶段标题、按阶段色编码的规整圆角矩形模块、第二阶段内嵌虚线框双向循环刷新图标（Experiments ↔ Update Plan）、终端绿色 LLM Paper Reviewing 节点及贯穿底部绕回左上角的正交点线进化反馈大闭环。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C422",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C422_p3_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C422_p3_fig1.png",
+    "venue_tag": "arXiv (Flagship / Sakana) 2025",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 4,
+    "width_px": 1205,
+    "height_px": 828,
+    "aspect_ratio": 1.46,
+    "dominant_hex_palette": [
+      "#F8E8D8",
+      "#D8D8D8",
+      "#989898",
+      "#B8B8B8",
+      "#C8D8F8",
+      "#787878"
+    ],
+    "design_role_zh": "端到端自动化科研智能体（Agentic Tree Search）的系统工作流总览图，清晰表达多阶段探索、最优代码节点继承与 VLM 闭环反馈，是 Style 7 智能体流程图的极佳扁平矢量范本。",
+    "key_elements_zh": "三栏带线性图标的顶标题（灯泡/GPU卡/文档库）、左栏 3 步蓝色圆角卡片、中栏 4 级编号橙色阶段卡片（每卡右侧内嵌 4 节点微型树搜索状态图并高亮唯一最优子节点）、跨阶段灰色平滑传递箭头配 `[Select Best Node]` 与 `[Write to exp. log]` 微注脚，以及右栏 4 步成稿与审稿闭环。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C404",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C404_p3_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C404_p3_fig1.png",
+    "venue_tag": "arXiv (Flagship / DeepMind) 2025",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 4,
+    "width_px": 740,
+    "height_px": 580,
+    "aspect_ratio": 1.28,
+    "dominant_hex_palette": [
+      "#E8F8F8",
+      "#D8D8E8",
+      "#B8B8C8",
+      "#888888",
+      "#9898A8",
+      "#686868"
+    ],
+    "design_role_zh": "Style 7 极简人机分工与自主编码智能体演化闭环标杆图，可在 2 秒内让读者厘清“Human defines What”与“Agent figures out How”的双层边界及四模块进化飞轮。",
+    "key_elements_zh": "顶部“Human defines 'What?'”浅绿横幅与双向接口箭头（Problem definition 向下 / Improved solution 向上）；底部“AlphaEvolve figures out 'How?'”浅蓝容器内的顺时针 2x2 演化闭环（Prompt sampler -> LLMs ensemble -> Evaluators pool -> Program database）及边上精炼的数据流说明。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C330",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C330_p2_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C330_p2_fig1.png",
+    "venue_tag": "NeurIPS 2024",
+    "subbucket": "NeurIPS",
+    "visual_quality_score": 4,
+    "width_px": 992,
+    "height_px": 335,
+    "aspect_ratio": 2.96,
+    "dominant_hex_palette": [
+      "#F8E898",
+      "#D8D8D8",
+      "#B8B8B8",
+      "#989898",
+      "#B8E8A8",
+      "#F8E8D8"
+    ],
+    "design_role_zh": "NeurIPS 2024递归自省智能体（RISE）第2页顶部全宽范式总览图，以极简几何Token流精准刻画“多轮在策略上下文拼接自改写训练（左）+ 测试时多数投票聚合推理（右）”的Style 7智能体自进化与Test-Time Scaling双阶段范式，视觉直觉极强且高度适配抽象复用。",
+    "key_elements_zh": "垂直分隔线划分左右双区：左侧RISE: Recursive Introspection圆角灰框内并列展示Turn 1与Turn 2（及省略号续展），呈现暖黄LLM主干、底部由x扩展至[x, y_1, f_1]的彩色Token拼接窗口、顶部输出响应y_1通过直角折线回流至下一轮上下文的递归自省环；右侧Inference区将多轮候选输出[y_1, y_2, ..., y_t]纵向堆叠，经Majority Vote汇聚为最终输出\\tilde{y}_t。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C382",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C382_p1_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C382_p1_fig1.png",
+    "venue_tag": "NeurIPS 2023",
+    "subbucket": "Preprint_已录用顶会arXiv版",
+    "visual_quality_score": 4,
+    "width_px": 637,
+    "height_px": 683,
+    "aspect_ratio": 0.93,
+    "dominant_hex_palette": [
+      "#F8E8E8",
+      "#888888",
+      "#D8D8D8",
+      "#B8B8B8",
+      "#F8C8C8",
+      "#C8E8F8"
+    ],
+    "design_role_zh": "LLM自主工具调用（Tool-Use Agent）领域极具影响力的Page 1极简排版Teaser范式，示范如何以洁净卡片流与行内语法高亮优雅呈现“文本生成—API调用—结果回填”过程",
+    "key_elements_zh": "4张等宽无边框浅灰示例卡片、4类颜色编码的行内工具调用胶囊高亮（QA/Calculator/MT/WikiSearch）、统一 [API(\"args\") -> output] 箭头返回语法、无缝嵌入自然语言上下文"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C285",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C285_p2_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C285_p2_fig1.png",
+    "venue_tag": "ICLR 2025",
+    "subbucket": "ICLR",
+    "visual_quality_score": 4,
+    "width_px": 1234,
+    "height_px": 410,
+    "aspect_ratio": 3.01,
+    "dominant_hex_palette": [
+      "#189858",
+      "#C8E8D8",
+      "#7838C8",
+      "#78C898",
+      "#38A868",
+      "#B8B8B8"
+    ],
+    "design_role_zh": "ICLR 2025（OpenAI）Agent 评测基准闭环总览图（Style 7 典型范式），在 2 秒内讲清离线多竞赛环境、Agent 自主开发调试以及本地自动化评分的交互闭环，极具参考复用价值。",
+    "key_elements_zh": "左侧竖排标题+三层叠放白底圆角卡片（直观暗示 75 个 Kaggle 竞赛集合）、三枚绿色要素模块（Description/Dataset/Leaderboard）、底部本地 Grader 与 Score 评分卡；右侧虚线框 Agent 沙盒内含 Thinking 思考动作清单与紫色 submission.csv 产物；黑色圆形序号 1/2 闭环流向。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C430",
+    "category": "08_agent_loops_and_memory",
+    "filename": "C430_p4_fig1.png",
+    "relative_path": "08_agent_loops_and_memory/C430_p4_fig1.png",
+    "venue_tag": "arXiv (Flagship Survey) 2025",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 4,
+    "width_px": 1441,
+    "height_px": 932,
+    "aspect_ratio": 1.55,
+    "dominant_hex_palette": [
+      "#E8D8D8",
+      "#C8C8C8",
+      "#A8A8A8",
+      "#68A898",
+      "#C8E8D8",
+      "#88B8A8"
+    ],
+    "design_role_zh": "AI智能体记忆统一三维分类全景综述标杆图（3D等轴测 Form×Function 底盘 + 垂直投影悬浮圆盘 + 外围代表系统生态卡片）",
+    "key_elements_zh": "中央3×3等轴测立体分类矩阵（形态×功能/长短期双维坐标）、带细腻垂直虚线投影定位的悬浮分层椭圆图标盘、三面环绕的11张圆角方法生态卡片（带代表工作标识）、优雅平滑的贝塞尔牵引线以及右下角双维度色块虚线图例框。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C426",
+    "category": "09_frontier_techreport_benchmarks",
+    "filename": "C426_p1_fig1.png",
+    "relative_path": "09_frontier_techreport_benchmarks/C426_p1_fig1.png",
+    "venue_tag": "arXiv (Flagship / Stanford-NVIDIA) 2026",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 5,
+    "width_px": 1332,
+    "height_px": 506,
+    "aspect_ratio": 2.63,
+    "dominant_hex_palette": [
+      "#989898",
+      "#B8B8B8",
+      "#D8D8D8",
+      "#98A8B8",
+      "#B8C8F8",
+      "#E8E8F8"
+    ],
+    "design_role_zh": "Style 8 前沿技术报告首页 Hero Teaser 标杆之作：上方跨领域主战绩三线表瞬间立住多学科 SOTA，下方单轴测试时策略奖励分布右移脊线图直观演绎“从慢到快逐步超越人类冠军”的发现过程。",
+    "key_elements_zh": "顶部 4 领域（数学、GPU 内核优化、算法竞赛、生物去噪）极简三线成绩总表；底部单轴 Slowest→Fastest 核密度分布演化带（叠加 π_{θ0}, π_{θ9}, π_{θ24}, π_{θ49} 策略波峰，峰内直接嵌入“mixed precision”“fusing all core operations”“deeper fusion”质性发现注释，并配黑色虚线人类纪录与蓝色虚线 TTT-Discover 破纪录里程碑竖线）。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C396",
+    "category": "09_frontier_techreport_benchmarks",
+    "filename": "C396_p1_fig1.png",
+    "relative_path": "09_frontier_techreport_benchmarks/C396_p1_fig1.png",
+    "venue_tag": "TechReport (Flagship / DeepSeek) 2026",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 5,
+    "width_px": 1399,
+    "height_px": 761,
+    "aspect_ratio": 1.84,
+    "dominant_hex_palette": [
+      "#C8C8C8",
+      "#A8A8A8",
+      "#6878F8",
+      "#B8C8F8",
+      "#888888",
+      "#98A8F8"
+    ],
+    "design_role_zh": "2026 旗舰大模型技术报告首页 Figure 1 标杆典范（Style 8 混合范式），在摘要下方以单图同步确立“7 项硬核基准能力领先”与“百万上下文 FLOPs/KV Cache 数量级压缩”双重核心叙事，极高复用价值。",
+    "key_elements_zh": "斜纹钴蓝焦点柱 + 三阶灰度竞品分组柱状图、底部双领域分组括弧（Knowledge & Reasoning / Agentic Capabilities）、百万上下文双行堆叠效率曲线（Single-Token FLOPs 与 Accumulated KV Cache）、半透明收益阴影区、垂直双向箭头配倍差胶囊标签（3.7x lower、9.8x lower、9.5x smaller、13.7x smaller）。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C397",
+    "category": "09_frontier_techreport_benchmarks",
+    "filename": "C397_p1_fig1.png",
+    "relative_path": "09_frontier_techreport_benchmarks/C397_p1_fig1.png",
+    "venue_tag": "TechReport (Flagship / MiniMax) 2025",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 4,
+    "width_px": 1453,
+    "height_px": 739,
+    "aspect_ratio": 1.97,
+    "dominant_hex_palette": [
+      "#F8C8F8",
+      "#F8D8A8",
+      "#F8B8B8",
+      "#F888D8",
+      "#D8D8D8",
+      "#B8B8B8"
+    ],
+    "design_role_zh": "标准 Style 8 前沿大模型技术报告首页英雄基准图，一图统合纯文本综合能力、多模态综合能力与百万级（1M）长上下文 RULER 退化曲线三大核心卖点，是工业界 flagship 技术报告的绝佳排版模板。",
+    "key_elements_zh": "左上 (a) 7 项核心文本基准分组柱状图、左下 (b) 7 项多模态基准分组柱状图（仅在红色本文柱顶直接标注精确数值）、右侧通高 (c) 8k–1M 长上下文 RULER 平均精度折线图（红色实线横跨 1M，竞品彩色虚线中途衰减或截断）及右置纵轴。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C398",
+    "category": "09_frontier_techreport_benchmarks",
+    "filename": "C398_p1_fig1.png",
+    "relative_path": "09_frontier_techreport_benchmarks/C398_p1_fig1.png",
+    "venue_tag": "TechReport (Flagship / Moonshot) 2026",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 4,
+    "width_px": 1323,
+    "height_px": 741,
+    "aspect_ratio": 1.79,
+    "dominant_hex_palette": [
+      "#D8D8D8",
+      "#B8B8B8",
+      "#0878F8",
+      "#989898",
+      "#D8E8F8",
+      "#2888F8"
+    ],
+    "design_role_zh": "展示前沿大模型技术报告首页主图的超高密度“分域降序横向排行榜矩阵”范式（Style 8 横向榜单变体），优雅解决 10+ 项异构评测指标（百分比与 Elo 混排）同屏呈现而不产生纵轴冲突的排版难题。",
+    "key_elements_zh": "顶线加粗领域分区标题与评测协议副标（Coding / General & Visual Agents）、2x3 微型横向降序条形计分卡阵列（共 12 项基准）、模型名与条形间对齐嵌入的微型厂商 Logo 圆标、蔚蓝单条高亮与条尾右对齐分数、底部精细脚注。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C400",
+    "category": "09_frontier_techreport_benchmarks",
+    "filename": "C400_p1_fig1.png",
+    "relative_path": "09_frontier_techreport_benchmarks/C400_p1_fig1.png",
+    "venue_tag": "TechReport (Flagship / Zhipu) 2026",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 4,
+    "width_px": 1191,
+    "height_px": 705,
+    "aspect_ratio": 1.69,
+    "dominant_hex_palette": [
+      "#C8C8D8",
+      "#1888F8",
+      "#B8B8B8",
+      "#D8E8F8",
+      "#989898",
+      "#88C8F8"
+    ],
+    "design_role_zh": "2026 前沿 Agentic 编码模型技术报告首页多基准对比标杆（Style 8 竖柱卡片变体），以“柱内嵌入厂商徽章 + 胶囊基准铭牌 + 工具增益双段堆叠柱”兼顾高可读性、异构量纲兼容与极佳视觉质感。",
+    "key_elements_zh": "顶部单行 5 模型图例、2x4 无轴竖向柱状卡片矩阵、柱顶直标精确数值（自然兼容百分比与 $4,432 美元金额）、柱体内端嵌入白底圆角厂商 Logo 徽章、HLE 双段堆叠柱（基础 vs w/ Tools）、底栏细框圆角胶囊基准名称标签。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C411",
+    "category": "09_frontier_techreport_benchmarks",
+    "filename": "C411_p1_fig1.png",
+    "relative_path": "09_frontier_techreport_benchmarks/C411_p1_fig1.png",
+    "venue_tag": "arXiv (Flagship / MIT-Stanford-Meta) 2026",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 4,
+    "width_px": 1221,
+    "height_px": 375,
+    "aspect_ratio": 3.26,
+    "dominant_hex_palette": [
+      "#184868",
+      "#C8C8C8",
+      "#F86848",
+      "#A8A8A8",
+      "#98E8E8",
+      "#F88878"
+    ],
+    "design_role_zh": "前沿技术报告首页双栏量化 Hero 标杆图（Style 8），左证搜索效率（4 次评估超越前人）、右证终态 SOTA 基准（TerminalBench-2 击败全部人工 Harness），适合作为定量主图模板。",
+    "key_elements_zh": "左图“Harness Optimizer Search Progress”阶梯状最优性能搜索曲线（右端直接标注各方法名称，省去臃肿图例盒，配水平浅灰参考基线）；右图“TerminalBench-2 Harness Performance”按通过率降序排列的深蓝-珊瑚红双色柱状图，柱顶直标精确数值，极简去顶右框坐标轴配浅水平网格线。"
+  },
+  {
+    "version": "v2",
+    "paper_id": "C429",
+    "category": "09_frontier_techreport_benchmarks",
+    "filename": "C429_p1_fig1.png",
+    "relative_path": "09_frontier_techreport_benchmarks/C429_p1_fig1.png",
+    "venue_tag": "arXiv (Flagship / Zhipu) 2026",
+    "subbucket": "Preprint_顶级实验室标杆技术报告",
+    "visual_quality_score": 4,
+    "width_px": 1226,
+    "height_px": 413,
+    "aspect_ratio": 2.97,
+    "dominant_hex_palette": [
+      "#4878D8",
+      "#D8D8D8",
+      "#B8B8B8",
+      "#88A8E8",
+      "#B8C8E8",
+      "#6888D8"
+    ],
+    "design_role_zh": "前沿大模型技术报告首页多基准分组柱状图标杆（零边框去纵轴直标数值 + 双大类括号分组 + 图例内嵌加速比亮点）",
+    "key_elements_zh": "10个前沿长上下文与推理基准的成对紧凑柱条、完全去除纵轴与网格线的柱顶直标数字、底部精致细横线划分 Long-Context 与 General & Reasoning 两大组，以及顶部居中图例直接嵌入“1.2× E2E Speedup”核心卖点。"
   }
 ]

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 205" width="464" height="205">
+  <!-- Stage 1 Container: Local Neighborhood Graph -->
+  <rect x="12" y="14" width="166" height="177" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="95" y="33" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">1. Neighborhood Graph</text>
+
+  <!-- Context Non-Target Edges (Dashed) -->
+  <line x1="45" y1="72" x2="47" y2="144" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <line x1="145" y1="72" x2="143" y2="144" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <line x1="47" y1="144" x2="143" y2="144" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="3,2"/>
+
+  <!-- Directed Message Arrows: u1..u4 -> v (95, 108) -->
+  <line x1="55" y1="79" x2="77" y2="95" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="82.5,99 74.5,97.5 78.5,91.5" fill="#E86F1A"/>
+
+  <line x1="135" y1="79" x2="113" y2="95" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="107.5,99 111.5,91.5 115.5,97.5" fill="#E86F1A"/>
+
+  <line x1="57" y1="136.5" x2="77" y2="121.5" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="82.5,117.3 78.5,124.8 74.5,118.8" fill="#E86F1A"/>
+
+  <line x1="133" y1="136.5" x2="113" y2="121.5" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="107.5,117.3 115.5,118.8 111.5,124.8" fill="#E86F1A"/>
+
+  <!-- Message Tag -->
+  <text x="95" y="65" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#E86F1A" text-anchor="middle">m(u → v)</text>
+
+  <!-- Neighbor Nodes with Crisp Subscripts -->
+  <circle cx="45" cy="72" r="12" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="42.5" y="75" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">u</text>
+  <text x="48.5" y="77.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#1E293B" text-anchor="middle">1</text>
+
+  <circle cx="145" cy="72" r="12" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="142.5" y="75" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">u</text>
+  <text x="148.5" y="77.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#1E293B" text-anchor="middle">2</text>
+
+  <circle cx="47" cy="144" r="12" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="44.5" y="147" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">u</text>
+  <text x="50.5" y="149.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#1E293B" text-anchor="middle">3</text>
+
+  <circle cx="143" cy="144" r="12" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="140.5" y="147" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">u</text>
+  <text x="146.5" y="149.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#1E293B" text-anchor="middle">4</text>
+
+  <!-- Center Target Node v -->
+  <circle cx="95" cy="108" r="15" fill="#E0ECFF" stroke="#2563EB" stroke-width="2.2"/>
+  <text x="95" y="112.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">v</text>
+
+  <text x="95" y="179" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">1-Hop Neighbors N(v)</text>
+
+  <!-- Arrow: Graph Messages -> Aggregate -->
+  <line x1="178" y1="64" x2="207" y2="64" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="214,64 206,60 206,68" fill="#E86F1A"/>
+
+  <!-- Stage 2: Permutation-Invariant Aggregate -->
+  <rect x="214" y="34" width="122" height="60" rx="9" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.8"/>
+  <text x="275" y="54" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">2. Aggregate</text>
+  <rect x="225" y="63" width="100" height="21" rx="5" fill="#FFFFFF" stroke="#E86F1A" stroke-width="1.2"/>
+  <text x="275" y="77" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Sum / Mean / Attn</text>
+
+  <!-- Arrow: Aggregate -> Update -->
+  <line x1="275" y1="94" x2="275" y2="112" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="275,119 271,111 279,111" fill="#E86F1A"/>
+  <text x="289" y="109" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#E86F1A" text-anchor="middle">m</text>
+  <text x="296.5" y="111.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#E86F1A" text-anchor="middle">v</text>
+
+  <!-- Residual Self-Feature Wire: Graph -> Update (Spacious 36px Gap) -->
+  <line x1="178" y1="148" x2="207" y2="148" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="214,148 206,144 206,152" fill="#2563EB"/>
+  <text x="193" y="139" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2563EB" text-anchor="middle">h</text>
+  <text x="199" y="141.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#2563EB" text-anchor="middle">v</text>
+
+  <!-- Stage 3: Node Update -->
+  <rect x="214" y="119" width="122" height="58" rx="9" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.8"/>
+  <text x="275" y="140" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">3. Node Update</text>
+  <text x="264" y="159" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#475569" text-anchor="end">MLP(h</text>
+  <text x="266.5" y="161.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" fill="#475569" text-anchor="middle">v</text>
+  <text x="269" y="159" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#475569" text-anchor="start">, m</text>
+  <text x="285.5" y="161.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" fill="#475569" text-anchor="middle">v</text>
+  <text x="288" y="159" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#475569" text-anchor="start">)</text>
+
+  <!-- Arrow: Update -> Updated Node Card -->
+  <line x1="336" y1="148" x2="353" y2="148" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="360,148 352,144 352,152" fill="#2563EB"/>
+
+  <!-- Stage 4: Updated Embedding Card -->
+  <rect x="360" y="34" width="90" height="143" rx="10" fill="#E0ECFF" stroke="#2563EB" stroke-width="2.0"/>
+  <text x="405" y="55" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">New State</text>
+
+  <!-- Updated Node Pulse Circle -->
+  <circle cx="405" cy="93" r="21" fill="none" stroke="#60A5FA" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <circle cx="405" cy="93" r="15" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+  <text x="405" y="97.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#2563EB" text-anchor="middle">v'</text>
+
+  <!-- Embedding Vector Bar -->
+  <rect x="375" y="128" width="13" height="13" rx="2.5" fill="#2563EB"/>
+  <rect x="390" y="128" width="13" height="13" rx="2.5" fill="#0F766E"/>
+  <rect x="405" y="128" width="13" height="13" rx="2.5" fill="#E86F1A"/>
+  <rect x="420" y="128" width="13" height="13" rx="2.5" fill="#7A63A8"/>
+
+  <text x="405" y="162" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Layer L + 1</text>
+</svg>

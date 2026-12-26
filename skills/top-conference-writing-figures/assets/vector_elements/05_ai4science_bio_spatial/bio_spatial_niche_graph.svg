@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 182" width="250" height="182">
+  <!-- Outer neutral tissue FOV card -->
+  <rect x="8" y="8" width="234" height="166" rx="10" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6"/>
+
+  <!-- Card Header -->
+  <text x="20" y="27" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="start">Spatial Niche Graph</text>
+  <rect x="155" y="14" width="77" height="18" rx="9" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.2"/>
+  <text x="193.5" y="26.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#E86F1A" text-anchor="middle">Boundary</text>
+
+  <!-- Subtle header divider -->
+  <line x1="18" y1="36" x2="232" y2="36" stroke="#E2E8F0" stroke-width="1.0"/>
+
+  <!-- Contiguous Segmented Tissue Domains tiling [20..230] x [44..134] -->
+  <!-- Domain A: Left Stroma Region (Teal) -->
+  <path d="M 20 44 L 118 44 C 122 66, 118 88, 114 106 C 110 118, 106 126, 102 134 L 20 134 Z" fill="#E6F6F2" stroke="none"/>
+
+  <!-- Domain C: Bottom-Right Margin Region (Lavender) -->
+  <path d="M 102 134 C 106 126, 110 118, 114 106 C 148 98, 190 98, 230 104 L 230 134 Z" fill="#F3EEFA" stroke="none"/>
+
+  <!-- Domain B: Target Highlighted Niche (Coral) -->
+  <path d="M 118 44 L 230 44 L 230 104 C 190 98, 148 98, 114 106 C 118 88, 122 66, 118 44 Z" fill="#FFF1E6" stroke="none"/>
+
+  <!-- Subtle outer tissue FOV border & Stroma-Margin seam -->
+  <rect x="20" y="44" width="210" height="90" fill="none" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 114 106 C 110 118, 106 126, 102 134" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <!-- Highlighted Niche Boundary: Soft coral-gold band + explicit crisp dashed coral interface -->
+  <path d="M 118 44 C 122 66, 118 88, 114 106 C 148 98, 190 98, 230 104" fill="none" stroke="#FED7AA" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 118.4 46.5 L 119.5 53.6 M 120.0 58.5 L 120.2 65.5 M 120.1 70.6 L 119.3 77.6 M 118.6 82.6 L 117.3 89.5 M 116.3 94.5 L 114.6 101.4 M 115.8 105.6 L 122.8 104.2 M 128.0 103.3 L 135.2 102.3 M 140.5 101.6 L 147.8 101.0 M 153.2 100.6 L 160.5 100.3 M 166.0 100.2 L 173.4 100.2 M 178.9 100.3 L 186.2 100.6 M 191.8 100.8 L 199.1 101.3 M 204.6 101.7 L 211.9 102.3 M 217.4 102.8 L 224.7 103.5" fill="none" stroke="#E86F1A" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Highlighted outer right/top niche rim accents -->
+  <path d="M 118 44 L 230 44 L 230 104" fill="none" stroke="#E86F1A" stroke-width="1.6" stroke-linejoin="round"/>
+
+  <!-- Intra-niche spatial kNN edges: Domain A (Stroma, Teal) -->
+  <line x1="38" y1="60" x2="70" y2="56" stroke="#0F766E" stroke-width="1.4"/>
+  <line x1="38" y1="60" x2="52" y2="90" stroke="#0F766E" stroke-width="1.4"/>
+  <line x1="70" y1="56" x2="96" y2="74" stroke="#0F766E" stroke-width="1.4"/>
+  <line x1="70" y1="56" x2="52" y2="90" stroke="#0F766E" stroke-width="1.4"/>
+  <line x1="52" y1="90" x2="96" y2="74" stroke="#0F766E" stroke-width="1.4"/>
+  <line x1="52" y1="90" x2="40" y2="118" stroke="#0F766E" stroke-width="1.4"/>
+  <line x1="52" y1="90" x2="82" y2="115" stroke="#0F766E" stroke-width="1.4"/>
+  <line x1="40" y1="118" x2="82" y2="115" stroke="#0F766E" stroke-width="1.4"/>
+  <line x1="96" y1="74" x2="82" y2="115" stroke="#0F766E" stroke-width="1.4"/>
+
+  <!-- Intra-niche spatial kNN edges: Domain B (Niche, Coral) -->
+  <line x1="142" y1="60" x2="176" y2="56" stroke="#E86F1A" stroke-width="1.4"/>
+  <line x1="142" y1="60" x2="156" y2="85" stroke="#E86F1A" stroke-width="1.4"/>
+  <line x1="176" y1="56" x2="210" y2="66" stroke="#E86F1A" stroke-width="1.4"/>
+  <line x1="176" y1="56" x2="156" y2="85" stroke="#E86F1A" stroke-width="1.4"/>
+  <line x1="156" y1="85" x2="196" y2="87" stroke="#E86F1A" stroke-width="1.4"/>
+  <line x1="210" y1="66" x2="196" y2="87" stroke="#E86F1A" stroke-width="1.4"/>
+
+  <!-- Intra-niche edges: Domain C (Margin, Lavender) -->
+  <line x1="136" y1="121" x2="174" y2="119" stroke="#7A63A8" stroke-width="1.4"/>
+  <line x1="174" y1="119" x2="212" y2="121" stroke="#7A63A8" stroke-width="1.4"/>
+
+  <!-- Cross-boundary ligand-receptor signaling edges (CCI, Primary Blue) -->
+  <line x1="96" y1="74" x2="142" y2="60" stroke="#2563EB" stroke-width="1.8"/>
+  <line x1="96" y1="74" x2="156" y2="85" stroke="#2563EB" stroke-width="1.8"/>
+  <line x1="82" y1="115" x2="136" y2="121" stroke="#2563EB" stroke-width="1.6"/>
+
+  <!-- Cell Nodes: Domain A (Stroma) -->
+  <circle cx="38" cy="60" r="5.4" fill="#E6F6F2" stroke="#0F766E" stroke-width="2.0"/>
+  <circle cx="70" cy="56" r="5.4" fill="#E6F6F2" stroke="#0F766E" stroke-width="2.0"/>
+  <circle cx="96" cy="74" r="5.8" fill="#E0ECFF" stroke="#2563EB" stroke-width="2.0"/>
+  <circle cx="52" cy="90" r="5.4" fill="#E6F6F2" stroke="#0F766E" stroke-width="2.0"/>
+  <circle cx="40" cy="118" r="5.4" fill="#E6F6F2" stroke="#0F766E" stroke-width="2.0"/>
+  <circle cx="82" cy="115" r="5.4" fill="#E6F6F2" stroke="#0F766E" stroke-width="2.0"/>
+
+  <!-- Cell Nodes: Domain B (Niche) -->
+  <circle cx="142" cy="60" r="5.6" fill="#FFF1E6" stroke="#E86F1A" stroke-width="2.0"/>
+  <circle cx="176" cy="56" r="5.4" fill="#FFF1E6" stroke="#E86F1A" stroke-width="2.0"/>
+  <circle cx="210" cy="66" r="5.4" fill="#FFF1E6" stroke="#E86F1A" stroke-width="2.0"/>
+  <circle cx="156" cy="85" r="5.6" fill="#FFF1E6" stroke="#E86F1A" stroke-width="2.0"/>
+  <circle cx="196" cy="87" r="5.4" fill="#FFF1E6" stroke="#E86F1A" stroke-width="2.0"/>
+
+  <!-- Cell Nodes: Domain C (Margin) -->
+  <circle cx="136" cy="121" r="5.2" fill="#F3EEFA" stroke="#7A63A8" stroke-width="2.0"/>
+  <circle cx="174" cy="119" r="5.2" fill="#F3EEFA" stroke="#7A63A8" stroke-width="2.0"/>
+  <circle cx="212" cy="121" r="5.2" fill="#F3EEFA" stroke="#7A63A8" stroke-width="2.0"/>
+
+  <!-- Bottom legend bar -->
+  <line x1="18" y1="143" x2="232" y2="143" stroke="#E2E8F0" stroke-width="1.0"/>
+  <circle cx="26" cy="157" r="4" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="34" y="160.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">Stroma</text>
+
+  <circle cx="88" cy="157" r="4" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.6"/>
+  <text x="96" y="160.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">Niche</text>
+
+  <circle cx="144" cy="157" r="4" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.6"/>
+  <text x="152" y="160.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">Margin</text>
+
+  <line x1="199" y1="157" x2="211" y2="157" stroke="#2563EB" stroke-width="2.0"/>
+  <text x="215" y="160.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#2563EB" font-weight="bold" text-anchor="start">CCI</text>
+</svg>

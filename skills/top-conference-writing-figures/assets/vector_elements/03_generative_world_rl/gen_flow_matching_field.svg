@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 202" width="430" height="202">
+  <!-- Main flat editorial card -->
+  <rect x="8" y="8" width="414" height="186" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+
+  <!-- Header & Legend -->
+  <text x="22" y="29" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="start">Flow Matching ODE</text>
+
+  <!-- Legend: Straight Flow -->
+  <line x1="186" y1="25" x2="206" y2="25" stroke="#2563EB" stroke-width="2.2"/>
+  <polygon points="211,25 204,21.5 204,28.5" fill="#2563EB"/>
+  <text x="216" y="29" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="start">Straight Flow</text>
+
+  <!-- Legend: Curved SDE -->
+  <line x1="296" y1="25" x2="318" y2="25" stroke="#7A63A8" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="324" y="29" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">Curved SDE</text>
+
+  <!-- Subtle plot inner surface -->
+  <rect x="20" y="38" width="390" height="118" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- ==================== BACKGROUND VELOCITY VECTOR FIELD ==================== -->
+  <!-- Column 1 -->
+  <line x1="114" y1="62" x2="128" y2="57" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="132,55.5 125.5,54.8 127.5,59.5" fill="#94A3B8"/>
+  <line x1="114" y1="86" x2="129" y2="83" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="133,82 126.8,80.6 127.8,85.4" fill="#94A3B8"/>
+  <line x1="114" y1="112" x2="129" y2="115" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="133,116 127.8,112.6 126.8,117.4" fill="#94A3B8"/>
+  <line x1="114" y1="134" x2="128" y2="139" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="132,140.5 127.5,136.5 125.5,141.2" fill="#94A3B8"/>
+
+  <!-- Column 2 -->
+  <line x1="158" y1="56" x2="173" y2="53" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="177,52.2 170.8,50.8 171.8,55.6" fill="#94A3B8"/>
+  <line x1="158" y1="80" x2="173" y2="77" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="177,76.2 170.8,74.8 171.8,79.6" fill="#94A3B8"/>
+  <line x1="158" y1="114" x2="173" y2="117" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="177,117.8 171.8,114.4 170.8,119.2" fill="#94A3B8"/>
+  <line x1="158" y1="138" x2="173" y2="141" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="177,141.8 171.8,138.4 170.8,143.2" fill="#94A3B8"/>
+
+  <!-- Column 3 (leave clean space around coral pill at y=94..114) -->
+  <line x1="204" y1="54" x2="219" y2="53" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="223,52.8 217,50.6 217.4,55.4" fill="#94A3B8"/>
+  <line x1="204" y1="140" x2="219" y2="141" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="223,141.2 217.4,138.6 217,143.4" fill="#94A3B8"/>
+
+  <!-- Column 4 -->
+  <line x1="250" y1="54" x2="265" y2="56" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="269,56.6 263.4,53.4 262.8,58.2" fill="#94A3B8"/>
+  <line x1="250" y1="140" x2="265" y2="138" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="269,137.4 262.8,135.8 263.4,140.6" fill="#94A3B8"/>
+
+  <!-- Column 5 -->
+  <line x1="294" y1="58" x2="309" y2="62" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="313,63 307.8,59.2 306.6,63.9" fill="#94A3B8"/>
+  <line x1="294" y1="80" x2="309" y2="78" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="313,77.4 306.8,75.8 307.5,80.6" fill="#94A3B8"/>
+  <line x1="294" y1="116" x2="309" y2="118" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="313,118.6 307.5,115.4 306.8,120.2" fill="#94A3B8"/>
+  <line x1="294" y1="136" x2="309" y2="132" stroke="#CBD5E1" stroke-width="1.3"/>
+  <polygon points="313,131 306.6,130.1 307.8,134.8" fill="#94A3B8"/>
+
+  <!-- ==================== LEFT PRIOR DENSITY p_0 (Gaussian) ==================== -->
+  <ellipse cx="64" cy="97" rx="34" ry="44" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.5"/>
+  <ellipse cx="64" cy="97" rx="23" ry="30" fill="#E6DCF7" stroke="#9B87C4" stroke-width="1.2"/>
+  <ellipse cx="64" cy="97" rx="12" ry="16" fill="#D8C9F2" stroke="#7A63A8" stroke-width="1.1"/>
+
+  <!-- ==================== RIGHT DATA DENSITY p_1 (Bimodal Target) ==================== -->
+  <!-- Upper Mode -->
+  <ellipse cx="364" cy="69" rx="32" ry="22" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.6"/>
+  <ellipse cx="364" cy="69" rx="19" ry="13" fill="#CCF0E8" stroke="#0F766E" stroke-width="1.1"/>
+  <!-- Lower Mode -->
+  <ellipse cx="364" cy="128" rx="32" ry="21" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.6"/>
+  <ellipse cx="364" cy="128" rx="19" ry="12" fill="#CCF0E8" stroke="#0F766E" stroke-width="1.1"/>
+
+  <!-- ==================== CONTRAST: CURVED STOCHASTIC SDE PATHS ==================== -->
+  <path d="M 72 78 C 122 42, 178 88, 232 54 C 276 36, 306 78, 352 63" fill="none" stroke="#7A63A8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <path d="M 70 116 C 122 152, 180 118, 238 144 C 282 158, 310 116, 352 130" fill="none" stroke="#7A63A8" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <!-- ==================== BOLD STRAIGHT-LINE OT FLOW TRAJECTORIES ==================== -->
+  <!-- Trajectory 1 (Upper) -->
+  <line x1="72" y1="78" x2="348" y2="63.3" stroke="#2563EB" stroke-width="2.1"/>
+  <polygon points="354,63 345.6,59.4 346.1,67.6" fill="#2563EB"/>
+  <polygon points="218,70.2 209.6,66.6 210.1,74.8" fill="#2563EB"/>
+
+  <!-- Trajectory 2 (Center-Upper highlighted with x_t and v_theta) -->
+  <line x1="68" y1="95" x2="352" y2="76.4" stroke="#2563EB" stroke-width="2.1"/>
+  <polygon points="358,76 349.6,72.4 350.2,80.6" fill="#2563EB"/>
+
+  <!-- Trajectory 3 (Lower) -->
+  <line x1="70" y1="116" x2="348" y2="129.7" stroke="#2563EB" stroke-width="2.1"/>
+  <polygon points="354,130 346.1,125.5 345.6,133.7" fill="#2563EB"/>
+  <polygon points="218,123.3 210.1,118.8 209.6,127" fill="#2563EB"/>
+
+  <!-- Sample Start Points x_0 -->
+  <circle cx="72" cy="78" r="3.6" fill="#7A63A8" stroke="#FFFFFF" stroke-width="1.3"/>
+  <circle cx="68" cy="95" r="3.6" fill="#7A63A8" stroke="#FFFFFF" stroke-width="1.3"/>
+  <circle cx="70" cy="116" r="3.6" fill="#7A63A8" stroke="#FFFFFF" stroke-width="1.3"/>
+
+  <!-- Sample End Points x_1 -->
+  <circle cx="358" cy="62.8" r="3.6" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.3"/>
+  <circle cx="362" cy="75.7" r="3.6" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.3"/>
+  <circle cx="358" cy="130.2" r="3.6" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.3"/>
+
+  <!-- Highlighted Intermediate State x_t & Velocity Vector v_theta -->
+  <line x1="206" y1="86" x2="248" y2="83.2" stroke="#E86F1A" stroke-width="2.6"/>
+  <polygon points="256,82.7 246.8,78.8 247.4,87.6" fill="#E86F1A"/>
+  <circle cx="206" cy="86" r="4.8" fill="#FFF1E6" stroke="#E86F1A" stroke-width="2"/>
+
+  <!-- Crisp callout pill for v_theta(x_t, t) (zero tspan, clean open whitespace) -->
+  <rect x="200" y="94" width="76" height="20" rx="6" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.4"/>
+  <text x="223" y="107" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="end">v</text>
+  <text x="223.5" y="109.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#1E293B" text-anchor="start">θ</text>
+  <text x="229" y="107" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="start">(x</text>
+  <text x="239" y="109.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#1E293B" text-anchor="start">t</text>
+  <text x="242.5" y="107" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="start">, t)</text>
+
+  <!-- ==================== BOTTOM TIMELINE & ODE FORMULA (zero tspan) ==================== -->
+  <!-- p_0 (t = 0) -->
+  <text x="47" y="177" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#7A63A8" text-anchor="end">p</text>
+  <text x="47.5" y="179.5" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#7A63A8" text-anchor="start">0</text>
+  <text x="54.5" y="177" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#7A63A8" text-anchor="start">(t = 0)</text>
+
+  <line x1="100" y1="173" x2="132" y2="173" stroke="#64748B" stroke-width="1.5"/>
+  <!-- Pill: dx / dt = v_theta(x_t, t) (centered at cx=215) -->
+  <rect x="132" y="162" width="166" height="22" rx="11" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="223" y="176.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="end">dx / dt = v</text>
+  <text x="223.5" y="179" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#1E293B" text-anchor="start">θ</text>
+  <text x="229" y="176.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="start">(x</text>
+  <text x="239" y="179" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#1E293B" text-anchor="start">t</text>
+  <text x="242.5" y="176.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="start">, t)</text>
+
+  <line x1="298" y1="173" x2="322" y2="173" stroke="#64748B" stroke-width="1.5"/>
+  <polygon points="328,173 321,169 321,177" fill="#64748B"/>
+
+  <!-- p_1 (t = 1) -->
+  <text x="347" y="177" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#0F766E" text-anchor="end">p</text>
+  <text x="347.5" y="179.5" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#0F766E" text-anchor="start">1</text>
+  <text x="354.5" y="177" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#0F766E" text-anchor="start">(t = 1)</text>
+</svg>

@@ -1,12 +1,14 @@
 ---
 name: top-journal-workload-bar
 description: >-
-  Calibrates target journal tier (Nature Methods vs. Nature Communications / Genome Biology vs.
-  Bioinformatics / NeurIPS D&B), audits experimental workload gaps, designs reviewer-proof control
-  matrices, and enforces zero-cost gatekeeping & stop-loss execution plans. Works across Antigravity
-  (AGY), Claude Code, and Codex. Use whenever planning paper experiments, diagnosing why a draft is
-  below target journal bar, deciding whether to run new GPU/LLM experiments, or designing Route 1 vs.
-  Route 2 submission strategies (期刊工作量标准、投稿档位评估、补实验规划、审稿人预审).
+  Calibrates target journal tier (Nature/Cell/Science vs. Nature Methods/Biotech/Med vs. Nature
+  Communications/Genome Biology vs. top ML/CV conferences), audits experimental workload gaps using
+  an empirically verified N = 212 top-journal corpus + N = 642 cross-track database, designs
+  reviewer-proof control matrices, and enforces zero-cost gatekeeping & stop-loss execution plans.
+  Works across Antigravity (AGY), Claude Code, and Codex. Use whenever planning paper experiments,
+  diagnosing why a draft is below target journal bar, deciding whether to run new GPU/LLM
+  experiments, or designing Route 1 vs. Route 2 vs. CNS-Main submission strategies (期刊工作量标准、
+  投稿档位评估、补实验规划、审稿人预审).
 ---
 
 # Journal Workload Standards & Experimental Gatekeeping (`top-journal-workload-bar`)
@@ -24,8 +26,12 @@ Objectively calibrate what separates *Nature Methods*, *Nature Communications* /
    - Always test the **zero-LLM / lightweight core signal** first on a clean diagnostic slice/cohort. Only unlock multi-day LLM or GPU batches once the underlying verifier/model clears predefined quantitative acceptance gates.
 3. **Small-Pilot Hard Brake + Forensic Audit**:
    - When adding a new agent module (e.g., black-box sandbox, evolving memory, adaptive scale matching), run a **3–6 sample pilot first**, perform a full AST/log forensic audit and raw-JSON check, and **hard-stop for review** before scaling to full cohorts or rewriting the manuscript.
-4. **Match Claims to Evidence Tier (Zero Overclaiming)**:
-   - Calibrate the target venue honestly using [references/journal_tier_matrix.md](./references/journal_tier_matrix.md) and the 6-tier evidence ladder in [references/experimental_evidence_ladder.md](./references/experimental_evidence_ladder.md). An airtight, zero-landmine *Nature Communications* / *Genome Biology* paper is vastly superior to an overclaimed *Nature Methods* draft that triggers desk rejection.
+4. **Match Claims to Evidence Tier (Zero Overclaiming — Empirically Calibrated `N = 212`)**:
+   - Calibrate the target venue honestly using [references/journal_tier_matrix.md](./references/journal_tier_matrix.md), the 6-tier evidence ladder in [references/experimental_evidence_ladder.md](./references/experimental_evidence_ladder.md), and the confound-corrected **`N = 212` empirical workload calibration** in [references/journal_tier_workload_calibrated.md](./references/journal_tier_workload_calibrated.md) (plus cross-track conference vs. journal pivot rules in [references/journal_vs_conference_translation.md](./references/journal_vs_conference_translation.md)).
+   - **Empirical Tier Separators (`N = 212`, excl. reviews)**:
+     - **T3 (*NC/GB*) $\to$ T2 (*Nat. Methods / Biotech*)**: Driven by **2.4× deeper ED+SI stress suites** (`method_paper` `6.0` $\to$ `14.5`), **5.0× scalability benchmarking** (`8.1%` $\to$ `40.6%`), and production-grade open code (`94.1%–97.4%`) — NOT extra main figures.
+     - **T2 $\to$ T1 (*Nature/Cell/Science*)**: Driven by **wet-lab / prospective clinical causal closure** (`21.6%` $\to$ `50.0%` comp / `62.2%` orig; `100%` for T1 AI agents!) OR **once-in-a-decade atlas/model scale** (`36M–100M` cells, `1.3B` tiles) — NOT adding extra algorithmic baselines.
+     - **Preprint (`T4/T5`) $\to$ Published (`T1–T3`)**: Peer review forces **orthogonal validation** (`47%–59%` $\to$ `78%–80%`), **statistical testing** (`32%–55%` $\to$ `76%–84%`), and **structured ED+SI stress plates** (`0.0–0.5` $\to$ `7.0–11.0`). An airtight, zero-landmine *Nature Communications* / *Genome Biology* paper is vastly superior to an overclaimed *Nature Methods* draft that triggers desk rejection.
 
 ---
 

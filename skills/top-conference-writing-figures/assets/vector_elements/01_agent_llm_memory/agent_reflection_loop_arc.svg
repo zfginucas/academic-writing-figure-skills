@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 162" width="340" height="162">
+  <!-- Top forward curve (Generate -> Evaluate) -->
+  <path d="M 57 56 C 57 18, 283 18, 283 48" fill="none" stroke="#2563EB" stroke-width="2.2"/>
+  <polygon points="283,55 278,46 288,46" fill="#2563EB"/>
+
+  <!-- Top curve pill label -->
+  <rect x="122" y="14" width="96" height="22" rx="11" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="170" y="28.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#2563EB" text-anchor="middle">Forward Trial</text>
+
+  <!-- Bottom self-reflection feedback arc (Evaluate -> Generate) -->
+  <path d="M 283 106 C 283 144, 57 144, 57 114" fill="none" stroke="#E86F1A" stroke-width="2.4"/>
+  <polygon points="57,107 52,116 62,116" fill="#E86F1A"/>
+
+  <!-- Bottom curve pill label -->
+  <rect x="110" y="125" width="120" height="23" rx="11.5" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.7"/>
+  <text x="170" y="140" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#C2410C" text-anchor="middle">Self-Reflection</text>
+
+  <!-- Left Node: Generate / Act -->
+  <rect x="16" y="56" width="82" height="50" rx="8" fill="#E0ECFF" stroke="#2563EB" stroke-width="2.0"/>
+  <text x="57" y="77" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Generate</text>
+  <text x="57" y="93" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Policy Draft</text>
+
+  <!-- Right Node: Evaluate / Critique -->
+  <rect x="242" y="56" width="82" height="50" rx="8" fill="#E6F6F2" stroke="#0F766E" stroke-width="2.0"/>
+  <text x="283" y="77" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Evaluate</text>
+  <text x="283" y="93" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Error Signal</text>
+
+  <!-- Center iteration counter badge -->
+  <rect x="122" y="65" width="96" height="32" rx="16" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="170" y="84.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#5B4490" text-anchor="middle">Iter k &#x2192; k+1</text>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 205" width="464" height="205">
+  <!-- Input Vector x -->
+  <rect x="16" y="56" width="28" height="86" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6"/>
+  <rect x="21" y="64" width="18" height="11" rx="2.5" fill="#CBD5E1" stroke="#64748B" stroke-width="0.9"/>
+  <rect x="21" y="79" width="18" height="11" rx="2.5" fill="#E0ECFF" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="21" y="94" width="18" height="11" rx="2.5" fill="#CBD5E1" stroke="#64748B" stroke-width="0.9"/>
+  <rect x="21" y="109" width="18" height="11" rx="2.5" fill="#E0ECFF" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="21" y="124" width="18" height="11" rx="2.5" fill="#CBD5E1" stroke="#64748B" stroke-width="0.9"/>
+  <text x="30" y="159" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Input x</text>
+  <text x="30" y="173" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">(dim d)</text>
+
+  <!-- Split Junction -->
+  <line x1="44" y1="99" x2="68" y2="99" stroke="#475569" stroke-width="1.8"/>
+  <circle cx="68" cy="99" r="3.5" fill="#475569"/>
+
+  <!-- Upper Branch Wire -> Frozen W0 -->
+  <path d="M 68 99 L 68 56 Q 68 46 78 46 L 103 46" fill="none" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="110,46 102,42 102,50" fill="#2563EB"/>
+
+  <!-- Frozen Pretrained Weight Box W0 -->
+  <rect x="110" y="16" width="194" height="60" rx="9" fill="#E0ECFF" stroke="#2563EB" stroke-width="2.0"/>
+  <!-- Crisp Snowflake Badge inside W0 -->
+  <circle cx="140" cy="46" r="15" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+  <line x1="140" y1="36" x2="140" y2="56" stroke="#2563EB" stroke-width="1.8"/>
+  <line x1="131.3" y1="41" x2="148.7" y2="51" stroke="#2563EB" stroke-width="1.8"/>
+  <line x1="131.3" y1="51" x2="148.7" y2="41" stroke="#2563EB" stroke-width="1.8"/>
+  <circle cx="140" cy="46" r="2.2" fill="#2563EB"/>
+
+  <text x="225" y="42" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Pretrained W</text>
+  <text x="266.5" y="45" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#1E293B" text-anchor="middle">0</text>
+  <text x="228" y="59" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#475569" text-anchor="middle">d × d  ·  Frozen</text>
+
+  <!-- Lower Branch Container: Trainable LoRA Bypass -->
+  <rect x="96" y="88" width="218" height="104" rx="10" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.6" stroke-dasharray="5,3"/>
+
+  <!-- Lower Branch Wire -> Matrix A -->
+  <path d="M 68 99 L 68 128 Q 68 138 78 138 L 106 138" fill="none" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="113,138 105,134 105,142" fill="#E86F1A"/>
+
+  <!-- Flame Badge at Top-Center Notch -->
+  <circle cx="205" cy="104" r="10" fill="#FFFFFF" stroke="#E86F1A" stroke-width="1.4"/>
+  <path d="M 205 97.5 C 208 100.5, 209.5 103.5, 208 107.2 C 207 109.2, 203 109.2, 202 107.2 C 200.5 103.5, 202.5 101, 205 97.5 Z" fill="#E86F1A"/>
+
+  <!-- Down-Projection Trapezoid A (d -> r) -->
+  <polygon points="113,110 175,125 175,151 113,166" fill="#FFFFFF" stroke="#E86F1A" stroke-width="1.8"/>
+  <text x="139" y="137" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">A</text>
+  <text x="139" y="151" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">d → r</text>
+
+  <!-- Arrow: A -> Bottleneck r -->
+  <line x1="175" y1="138" x2="188" y2="138" stroke="#E86F1A" stroke-width="1.6"/>
+  <polygon points="194,138 187,134.5 187,141.5" fill="#E86F1A"/>
+
+  <!-- Low-Rank Bottleneck Pill r -->
+  <rect x="194" y="124" width="22" height="28" rx="5" fill="#FED7AA" stroke="#E86F1A" stroke-width="1.6"/>
+  <text x="205" y="142" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">r</text>
+
+  <!-- Arrow: Bottleneck r -> B -->
+  <line x1="216" y1="138" x2="229" y2="138" stroke="#E86F1A" stroke-width="1.6"/>
+  <polygon points="235,138 228,134.5 228,141.5" fill="#E86F1A"/>
+
+  <!-- Up-Projection Trapezoid B (r -> d) -->
+  <polygon points="235,125 297,110 297,166 235,151" fill="#FFFFFF" stroke="#E86F1A" stroke-width="1.8"/>
+  <text x="271" y="137" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">B</text>
+  <text x="271" y="151" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">r → d</text>
+
+  <!-- LoRA Container Bottom Caption -->
+  <text x="205" y="183" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#9A3412" text-anchor="middle">Trainable LoRA  ΔW = B · A  (r &lt;&lt; d)</text>
+
+  <!-- Exit Wires to Merge (+) -->
+  <path d="M 304 46 L 364 46 Q 374 46 374 56 L 374 78" fill="none" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="374,85 370,77 378,77" fill="#2563EB"/>
+
+  <path d="M 297 138 L 364 138 Q 374 138 374 128 L 374 120" fill="none" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="374,113 370,121 378,121" fill="#E86F1A"/>
+
+  <!-- Symmetrically Centered Scaling Pill (alpha / r) -->
+  <rect x="326" y="128" width="32" height="20" rx="5" fill="#FFFFFF" stroke="#E86F1A" stroke-width="1.4"/>
+  <text x="342" y="141.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#E86F1A" text-anchor="middle">α/r</text>
+
+  <!-- Residual Sum Circle (+) -->
+  <circle cx="374" cy="99" r="14" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <line x1="367.5" y1="99" x2="380.5" y2="99" stroke="#1E293B" stroke-width="2.0"/>
+  <line x1="374" y1="92.5" x2="374" y2="105.5" stroke="#1E293B" stroke-width="2.0"/>
+
+  <!-- Arrow: Sum -> Output h -->
+  <line x1="388" y1="99" x2="405" y2="99" stroke="#0F766E" stroke-width="1.8"/>
+  <polygon points="412,99 404,95 404,103" fill="#0F766E"/>
+
+  <!-- Output Vector h -->
+  <rect x="412" y="56" width="28" height="86" rx="6" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <rect x="417" y="64" width="18" height="11" rx="2.5" fill="#99F6E4" stroke="#0F766E" stroke-width="0.9"/>
+  <rect x="417" y="79" width="18" height="11" rx="2.5" fill="#BFDBFE" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="417" y="94" width="18" height="11" rx="2.5" fill="#FED7AA" stroke="#E86F1A" stroke-width="0.9"/>
+  <rect x="417" y="109" width="18" height="11" rx="2.5" fill="#99F6E4" stroke="#0F766E" stroke-width="0.9"/>
+  <rect x="417" y="124" width="18" height="11" rx="2.5" fill="#BFDBFE" stroke="#2563EB" stroke-width="0.9"/>
+  <text x="426" y="159" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Output h</text>
+  <text x="410.5" y="173" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#475569" text-anchor="end">W</text>
+  <text x="413" y="175" font-family="Arial, Helvetica, sans-serif" font-size="6.8" fill="#475569" text-anchor="middle">0</text>
+  <text x="416" y="173" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#475569" text-anchor="start">x + ΔWx</text>
+</svg>

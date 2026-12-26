@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 196" width="440" height="196">
+  <!-- ==================== CARD 1: SINGLE-PAIR BRACKET ==================== -->
+  <rect x="10" y="12" width="120" height="172" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="70" y="31" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Single Pair</text>
+
+  <!-- Crisp 1.15pt Single Bracket -->
+  <polyline points="44,98 44,86 96,86 96,98" fill="none" stroke="#1E293B" stroke-width="1.15" stroke-linecap="square"/>
+  <text x="70" y="80" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="middle">***</text>
+
+  <!-- Group Reference Anchor Bars -->
+  <rect x="33" y="114" width="22" height="28" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.1"/>
+  <rect x="85" y="103" width="22" height="39" rx="3" fill="#E6EFF8" stroke="#4874A6" stroke-width="1.2"/>
+  <line x1="24" y1="142" x2="116" y2="142" stroke="#64748B" stroke-width="1.1"/>
+  <text x="44" y="155" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Ctrl</text>
+  <text x="96" y="155" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E4E79" text-anchor="middle">Ours</text>
+  <text x="54" y="172" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#64748B" text-anchor="end">P</text>
+  <text x="57" y="172" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#64748B" text-anchor="start">&lt; 0.001</text>
+
+  <!-- ==================== CARD 2: STEPPED MULTI-COMPARISON LADDER ==================== -->
+  <rect x="140" y="12" width="150" height="172" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="215" y="31" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Stepped Ladder</text>
+
+  <!-- Tier 3 (Top: **) -->
+  <polyline points="164,63 164,55 266,55 266,63" fill="none" stroke="#1E293B" stroke-width="1.1" stroke-linecap="square"/>
+  <text x="215" y="51" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1E293B" text-anchor="middle">**</text>
+
+  <!-- Tier 2 (Middle: *) -->
+  <polyline points="164,87 164,79 232,79 232,87" fill="none" stroke="#1E293B" stroke-width="1.1" stroke-linecap="square"/>
+  <text x="198" y="75" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1E293B" text-anchor="middle">*</text>
+
+  <!-- Tier 1 (Bottom: NS) -->
+  <polyline points="164,111 164,103 198,103 198,111" fill="none" stroke="#64748B" stroke-width="1.05" stroke-linecap="square"/>
+  <text x="181" y="99" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#64748B" text-anchor="middle">NS</text>
+
+  <!-- 4 Group Reference Anchor Bars -->
+  <rect x="155" y="122" width="18" height="20" rx="2.5" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.0"/>
+  <rect x="189" y="120" width="18" height="22" rx="2.5" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.1"/>
+  <rect x="223" y="111" width="18" height="31" rx="2.5" fill="#E6EFF8" stroke="#4874A6" stroke-width="1.1"/>
+  <rect x="257" y="102" width="18" height="40" rx="2.5" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.2"/>
+  <line x1="150" y1="142" x2="280" y2="142" stroke="#64748B" stroke-width="1.1"/>
+  <text x="164" y="155" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">G1</text>
+  <text x="198" y="155" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">G2</text>
+  <text x="232" y="155" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">G3</text>
+  <text x="266" y="155" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#0F766E" text-anchor="middle">G4</text>
+  <text x="215" y="172" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#64748B" text-anchor="middle">Pairwise Post-Hoc</text>
+
+  <!-- ==================== CARD 3: OMNIBUS SPAN + EXACT P-VALUE SLOT ==================== -->
+  <rect x="300" y="12" width="130" height="172" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="365" y="31" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Omnibus Span</text>
+
+  <!-- Highlighted Exact P-Value Slot (Separate text nodes for MuPDF italic fidelity) -->
+  <rect x="315" y="46" width="100" height="24" rx="5" fill="#E6EFF8" stroke="#4874A6" stroke-width="1.1"/>
+  <text x="344" y="61.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-style="italic" font-weight="bold" fill="#1E293B" text-anchor="end">P</text>
+  <text x="347" y="61.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#1E293B" text-anchor="start">= 1.2e-4</text>
+
+  <!-- Crisp 1.2pt Omnibus Bracket with Center Stem -->
+  <line x1="365" y1="70" x2="365" y2="84" stroke="#1E293B" stroke-width="1.15"/>
+  <polyline points="325,96 325,84 405,84 405,96" fill="none" stroke="#1E293B" stroke-width="1.2" stroke-linecap="square"/>
+  <line x1="365" y1="84" x2="365" y2="92" stroke="#1E293B" stroke-width="1.05"/>
+
+  <!-- 3 Group Reference Anchor Bars -->
+  <rect x="315" y="120" width="20" height="22" rx="2.5" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.1"/>
+  <rect x="355" y="110" width="20" height="32" rx="2.5" fill="#FDF1E6" stroke="#D48850" stroke-width="1.1"/>
+  <rect x="395" y="102" width="20" height="40" rx="2.5" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.2"/>
+  <line x1="310" y1="142" x2="420" y2="142" stroke="#64748B" stroke-width="1.1"/>
+  <text x="325" y="155" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Low</text>
+  <text x="365" y="155" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Mid</text>
+  <text x="405" y="155" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#0F766E" text-anchor="middle">High</text>
+  <text x="365" y="172" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#64748B" text-anchor="middle">Kruskal–Wallis</text>
+</svg>

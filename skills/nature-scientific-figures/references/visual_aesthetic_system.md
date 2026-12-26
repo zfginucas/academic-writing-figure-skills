@@ -25,7 +25,10 @@ Avoid saturated default Matplotlib primary colors (`tab:blue`, `red`, `lime`). U
 ## 2. Typography & Stroke Hierarchy
 
 - **Font**: `Arial` / `Helvetica` / `DejaVu Sans` (`pdf.fonttype = 42`, `ps.fonttype = 42`).
-- **Panel Letters (`a`, `b`, `c`, ...)**: Lowercase bold `11 pt` pure black (`#000000`), placed consistently top-left (`x=-0.06..-0.14`, `y=1.06..1.10` in axes coordinates) — exact *Nature* house style.
+- **Panel Letters (`a`, `b`, `c` vs. `A`, `B`, `C`)**: Venue-locked bold `11 pt` pure black (`#000000`), placed consistently top-left (`x=-0.06..-0.14`, `y=1.06..1.10` in axes coordinates) in strict row-major Z-order (`figure_kit.panel_label(ax, "a", venue="nature")`):
+  - *Nature*, *Nature Methods*, *Nature Biotechnology/Genetics/Medicine/Cell Biology/Neuroscience*, *Nature Communications*, *Nature Reviews*: **lowercase bold (`a, b, c`)**.
+  - *Cell*, *Cancer Cell*, *Developmental Cell*, *Science*, *Science Advances*, *Trends*: **UPPERCASE bold (`A, B, C`)**.
+  - See [journal_figure_styles_and_anatomy.md](./journal_figure_styles_and_anatomy.md) for empirically verified venue-family surface/accent hex tokens (`figure_kit.VENUE_PROFILES`, stripped of publisher crimson mastheads) and `≤ 9` panel-density limits.
 - **Panel Titles**: `7.5–8.2 pt` bold `#1E293B`, left-aligned (`loc="left"`), concise factual takeaway rather than generic `"Comparison of X"`.
 - **Axis Labels / Ticks / Annotations**: `7.2 pt` labels, `6.0–6.3 pt` ticks, `5.0–5.8 pt` inline value annotations.
 - **Spines**: Always hide top and right spines (`axes.spines.top = False`, `axes.spines.right = False`); thin `0.65 pt` axes lines; clean white backgrounds (`facecolor="white"`).
@@ -49,3 +52,7 @@ Before plotting, check that **no two adjacent figures repeat the same dominant c
 | Uncertainty calibration / selective prediction | Accuracy bar chart | **2D Risk–Coverage operating frontier** with dashed arrows from unguarded (100% cov) to guarded stars inside a shaded safe zone |
 | Scalability vs. GPU hardware limits | Runtime table | **Log–log scaling curve** with shaded `CUDA_OOM` cliff zone, annotated peak GPU VRAM (`GB`), and pure-CPU star marker |
 | Clinical sensitivity & donor longitudinal trends | Bar chart of means | **Horizontal equal-$K$ control bar + per-patient lollipop + real spatial overlays + donor REML trajectory & bootstrap forest plot** |
+| Multi-metric benchmark ranking (`> 8` methods) | Dense numerical main table | **Funkyheatmap / scIB monochrome-rank scorecard** with grouped metric category pills, 45° headers & Top-3 rank badges (`J086`, `J156`) |
+| Multiscale tissue-to-cell hierarchy | Disconnected side-by-side crops | **Translucent tapered zoom-cone cascade** (`figure_kit.draw_zoom_cone()`, `500 µm → 50 µm → 5 µm`) into single-cell feature cards (`J046`, `J140`) |
+| High-cardinality embedding (`> 18` classes) | 42-row 4 pt side legend | **Borderless UMAP with 1 corner axis glyph + peripheral radial leader callouts** or direct colored pill labels (`J002`, `J023`) |
+| Loss / algorithmic intuition | Equation wall or prose boxes | **Formula-free 2D visual loss micro-cards** or **Before/After stone-gray vs. accent paradigm split rails** (`J021`, `J066`, `J151`) |

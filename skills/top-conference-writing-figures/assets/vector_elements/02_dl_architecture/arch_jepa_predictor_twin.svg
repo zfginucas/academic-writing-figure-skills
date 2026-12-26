@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 486 215" width="486" height="215">
+  <!-- Left Card: Masked Input Signal -->
+  <rect x="12" y="42" width="76" height="132" rx="9" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6"/>
+  <text x="50" y="61" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">Input x</text>
+
+  <!-- 4x4 Patch Grid (Context = Blue, Target Mask = Lavender) -->
+  <rect x="23" y="70" width="12" height="12" rx="2" fill="#BFDBFE" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="37" y="70" width="12" height="12" rx="2" fill="#E0ECFF" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="51" y="70" width="12" height="12" rx="2" fill="#BFDBFE" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="65" y="70" width="12" height="12" rx="2" fill="#E0ECFF" stroke="#2563EB" stroke-width="0.9"/>
+
+  <rect x="23" y="84" width="12" height="12" rx="2" fill="#E0ECFF" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="37" y="84" width="12" height="12" rx="2" fill="#BFDBFE" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="51" y="84" width="12" height="12" rx="2" fill="#E0ECFF" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="65" y="84" width="12" height="12" rx="2" fill="#BFDBFE" stroke="#2563EB" stroke-width="0.9"/>
+
+  <rect x="23" y="98" width="12" height="12" rx="2" fill="#BFDBFE" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="37" y="98" width="12" height="12" rx="2" fill="#E0ECFF" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="51" y="98" width="12" height="12" rx="2" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.0" stroke-dasharray="2,1"/>
+  <rect x="65" y="98" width="12" height="12" rx="2" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.0" stroke-dasharray="2,1"/>
+
+  <rect x="23" y="112" width="12" height="12" rx="2" fill="#E0ECFF" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="37" y="112" width="12" height="12" rx="2" fill="#BFDBFE" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="51" y="112" width="12" height="12" rx="2" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.0" stroke-dasharray="2,1"/>
+  <rect x="65" y="112" width="12" height="12" rx="2" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.0" stroke-dasharray="2,1"/>
+
+  <!-- Mini Legend inside Input Card -->
+  <rect x="22" y="135" width="9" height="9" rx="2" fill="#BFDBFE" stroke="#2563EB" stroke-width="0.9"/>
+  <text x="35" y="143" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#475569" text-anchor="start">Context</text>
+  <rect x="22" y="151" width="9" height="9" rx="2" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.0" stroke-dasharray="2,1"/>
+  <text x="35" y="159" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#475569" text-anchor="start">Target</text>
+
+  <!-- Split Wires: Input -> Top & Bottom Branches -->
+  <path d="M 88 86 L 94 86 Q 99 86 99 76 L 99 62 Q 99 52 108 52 L 111 52" fill="none" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="118,52 110,48 110,56" fill="#2563EB"/>
+
+  <path d="M 88 128 L 94 128 Q 99 128 99 138 L 99 154 Q 99 164 108 164 L 111 164" fill="none" stroke="#7A63A8" stroke-width="1.8"/>
+  <polygon points="118,164 110,160 110,168" fill="#7A63A8"/>
+
+  <!-- Top Track Backdrop (Online Trainable Branch) -->
+  <rect x="108" y="14" width="234" height="76" rx="10" fill="#F0F6FF" stroke="#93C5FD" stroke-width="1.4"/>
+
+  <!-- Context Encoder -->
+  <rect x="118" y="26" width="94" height="52" rx="8" fill="#E0ECFF" stroke="#2563EB" stroke-width="2.0"/>
+  <text x="165" y="48" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">Context Enc.</text>
+  <text x="144" y="64" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="end">f</text>
+  <text x="147.5" y="66.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" fill="#475569" text-anchor="middle">θ</text>
+  <text x="153" y="64" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">(Online)</text>
+
+  <!-- Arrow: Context Enc -> Predictor -->
+  <line x1="212" y1="52" x2="233" y2="52" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="240,52 232,48 232,56" fill="#2563EB"/>
+  <text x="223" y="43" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#2563EB" text-anchor="middle">s</text>
+  <text x="228.5" y="45.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#2563EB" text-anchor="middle">x</text>
+
+  <!-- Predictor Box -->
+  <rect x="240" y="26" width="92" height="52" rx="8" fill="#FFF1E6" stroke="#E86F1A" stroke-width="2.0"/>
+  <text x="286" y="48" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">Predictor</text>
+  <text x="267" y="64" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="end">g</text>
+  <text x="271" y="66.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" fill="#475569" text-anchor="middle">φ</text>
+  <text x="277" y="64" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">(+ pos)</text>
+
+  <!-- Bottom Track Backdrop (Target EMA Branch) -->
+  <rect x="108" y="126" width="234" height="76" rx="10" fill="#F8F5FC" stroke="#C4B5FD" stroke-width="1.4"/>
+
+  <!-- Target Encoder -->
+  <rect x="118" y="138" width="94" height="52" rx="8" fill="#F3EEFA" stroke="#7A63A8" stroke-width="2.0"/>
+  <text x="165" y="160" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">Target Enc.</text>
+  <text x="148" y="176" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="end">f</text>
+  <text x="151.5" y="178.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" fill="#475569" text-anchor="middle">ξ</text>
+  <text x="157" y="176" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">(EMA)</text>
+
+  <!-- Dashed EMA Update Vertical Bridge between Encoders -->
+  <line x1="165" y1="78" x2="165" y2="131" stroke="#7A63A8" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <polygon points="165,138 161,130 169,130" fill="#7A63A8"/>
+  <rect x="122" y="98" width="86" height="20" rx="10" fill="#FFFFFF" stroke="#7A63A8" stroke-width="1.4"/>
+  <text x="165" y="111.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#5B4490" text-anchor="middle">EMA Update</text>
+
+  <!-- Arrow: Target Enc -> Stop-Grad -->
+  <line x1="212" y1="164" x2="233" y2="164" stroke="#7A63A8" stroke-width="1.8"/>
+  <polygon points="240,164 232,160 232,168" fill="#7A63A8"/>
+
+  <!-- Stop-Gradient Pill -->
+  <rect x="240" y="148" width="93" height="32" rx="16" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
+  <!-- Stop-Grad No-Entry Icon -->
+  <circle cx="257" cy="164" r="7" fill="none" stroke="#DC2626" stroke-width="1.8"/>
+  <line x1="252.2" y1="159.2" x2="261.8" y2="168.8" stroke="#DC2626" stroke-width="1.8"/>
+  <text x="298" y="168" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#B91C1C" text-anchor="middle">Stop-Grad</text>
+
+  <!-- Converging Wires to Latent Loss (Spacious 44px Corridor) -->
+  <path d="M 332 52 L 358 52 Q 368 52 368 62 L 368 81 Q 368 89 376 89 L 379 89" fill="none" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="386,89 378,85 378,93" fill="#E86F1A"/>
+  <text x="357" y="42" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#E86F1A" text-anchor="end">s</text>
+  <text x="358.5" y="44.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#E86F1A" text-anchor="start">pred</text>
+
+  <path d="M 333 164 L 358 164 Q 368 164 368 154 L 368 135 Q 368 127 376 127 L 379 127" fill="none" stroke="#7A63A8" stroke-width="1.8"/>
+  <polygon points="386,127 378,123 378,131" fill="#7A63A8"/>
+  <text x="359" y="179" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#7A63A8" text-anchor="end">s</text>
+  <text x="360.5" y="181.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#7A63A8" text-anchor="start">tgt</text>
+
+  <!-- Right Latent Loss Box (Generous 86px Width) -->
+  <rect x="386" y="62" width="86" height="92" rx="10" fill="#E6F6F2" stroke="#0F766E" stroke-width="2.0"/>
+  <text x="429" y="85" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">Latent</text>
+  <text x="429" y="101" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#0F766E" text-anchor="middle">L2 Loss</text>
+  <rect x="399" y="110" width="60" height="19" rx="4" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.1"/>
+  <text x="429" y="123" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">‖Δs‖²</text>
+  <text x="429" y="143" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">No Decoder</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 192" width="344" height="192">
+  <!-- Left Cell: Tumor Cell (Muted Rose) -->
+  <path d="M 14 26 Q 14 14, 26 14 L 84 14 C 122 48, 122 144, 84 178 L 26 178 Q 14 178, 14 166 Z" fill="#FCE8E9" stroke="#CC6668" stroke-width="2.0"/>
+  <!-- Inner Plasma Membrane Leaflet (Left) -->
+  <path d="M 78 16 C 114 49, 114 143, 78 176" fill="none" stroke="#E5A8AA" stroke-width="1.3"/>
+  <!-- Tumor Cell Nucleus -->
+  <ellipse cx="52" cy="134" rx="22" ry="16" fill="#F6CFD1" stroke="#CC6668" stroke-width="1.2"/>
+  <circle cx="48" cy="132" r="4" fill="#CC6668" fill-opacity="0.45"/>
+  <!-- Tumor Cell Labels -->
+  <text x="55" y="54" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Tumor Cell</text>
+  <text x="55" y="69" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#9B383B" text-anchor="middle">Sender</text>
+
+  <!-- Right Cell: Immune Cell (Bio Teal) -->
+  <path d="M 330 26 Q 330 14, 318 14 L 260 14 C 222 48, 222 144, 260 178 L 318 178 Q 330 178, 330 166 Z" fill="#E6F6F2" stroke="#0F766E" stroke-width="2.0"/>
+  <!-- Inner Plasma Membrane Leaflet (Right) -->
+  <path d="M 266 16 C 230 49, 230 143, 266 176" fill="none" stroke="#85CFC7" stroke-width="1.3"/>
+  <!-- Immune Cell Nucleus -->
+  <ellipse cx="292" cy="134" rx="22" ry="16" fill="#C4EAE0" stroke="#0F766E" stroke-width="1.2"/>
+  <circle cx="296" cy="132" r="4" fill="#0F766E" fill-opacity="0.45"/>
+  <!-- Immune Cell Labels -->
+  <text x="289" y="54" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Immune Cell</text>
+  <text x="289" y="69" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#0F766E" text-anchor="middle">Receiver</text>
+
+  <!-- Subtle Synaptic Cleft Highlight Band -->
+  <rect x="128" y="16" width="88" height="160" rx="8" fill="#F8FAFC" fill-opacity="0.65"/>
+
+  <!-- Top Interaction Arrow -->
+  <text x="172" y="34" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="middle">L&#8211;R Signaling</text>
+  <line x1="138" y1="45" x2="198" y2="45" stroke="#1E293B" stroke-width="2.0"/>
+  <polygon points="196,40 207,45 196,50" fill="#1E293B"/>
+
+  <!-- Round Ligand Dock Icon (Left: transmembrane anchor barrel + uniform stalk + round ligand) -->
+  <rect x="103" y="90" width="16" height="12" rx="4" fill="#B8662E"/>
+  <line x1="118" y1="96" x2="144" y2="96" stroke="#D48850" stroke-width="4.8" stroke-linecap="round"/>
+  <circle cx="154" cy="96" r="11.5" fill="#FDF1E6" stroke="#D48850" stroke-width="2.4"/>
+  <circle cx="154" cy="96" r="4.8" fill="#D48850"/>
+
+  <!-- Complementary Y-Shaped Receptor Icon (Right: transmembrane anchor barrel + uniform Y-fork) -->
+  <rect x="225" y="90" width="16" height="12" rx="4" fill="#2C5282"/>
+  <line x1="226" y1="96" x2="185" y2="96" stroke="#4874A6" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M 186 96 C 178 96, 174 86, 168 79" fill="none" stroke="#4874A6" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M 186 96 C 178 96, 174 106, 168 113" fill="none" stroke="#4874A6" stroke-width="4.8" stroke-linecap="round"/>
+  <!-- Subtle docking pocket inner curve accent -->
+  <path d="M 171 83 C 176 90, 176 102, 171 109" fill="none" stroke="#93C5FD" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Pointer Ticks & Ligand / Receptor Labels -->
+  <line x1="150" y1="112" x2="146" y2="128" stroke="#D48850" stroke-width="1.2"/>
+  <text x="144" y="140" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#A65E26" text-anchor="middle">Ligand</text>
+
+  <line x1="194" y1="112" x2="198" y2="128" stroke="#4874A6" stroke-width="1.2"/>
+  <text x="200" y="140" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#2C5282" text-anchor="middle">Receptor</text>
+
+  <!-- Explicit Dashed Synaptic Cleft Span Line with End Ticks -->
+  <line x1="130" y1="156" x2="130" y2="162" stroke="#94A3B8" stroke-width="1.3"/>
+  <line x1="214" y1="156" x2="214" y2="162" stroke="#94A3B8" stroke-width="1.3"/>
+  <path d="M 134 159 L 140 159 M 144 159 L 150 159 M 154 159 L 160 159 M 164 159 L 170 159 M 174 159 L 180 159 M 184 159 L 190 159 M 194 159 L 200 159 M 204 159 L 210 159" fill="none" stroke="#94A3B8" stroke-width="1.3" stroke-linecap="round"/>
+  <text x="172" y="174" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#475569" text-anchor="middle">Synaptic Cleft</text>
+</svg>

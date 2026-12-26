@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150">
+  <!-- Main policy core container -->
+  <rect x="16" y="22" width="188" height="114" rx="10" fill="#E0ECFF" stroke="#2563EB" stroke-width="2.2"/>
+
+  <!-- Top pill badge -->
+  <rect x="66" y="12" width="88" height="20" rx="10" fill="#2563EB"/>
+  <text x="110" y="25.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Policy Core</text>
+
+  <!-- Subtle neural badge (left) -->
+  <rect x="28" y="42" width="52" height="52" rx="9" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+  <!-- Hexagonal neural graph edges -->
+  <line x1="54" y1="68" x2="54" y2="52" stroke="#93C5FD" stroke-width="1.4"/>
+  <line x1="54" y1="68" x2="68" y2="60" stroke="#93C5FD" stroke-width="1.4"/>
+  <line x1="54" y1="68" x2="68" y2="76" stroke="#93C5FD" stroke-width="1.4"/>
+  <line x1="54" y1="68" x2="54" y2="84" stroke="#93C5FD" stroke-width="1.4"/>
+  <line x1="54" y1="68" x2="40" y2="76" stroke="#93C5FD" stroke-width="1.4"/>
+  <line x1="54" y1="68" x2="40" y2="60" stroke="#93C5FD" stroke-width="1.4"/>
+  <polygon points="54,52 68,60 68,76 54,84 40,76 40,60" fill="none" stroke="#BFDBFE" stroke-width="1.2"/>
+  <!-- Neural nodes -->
+  <circle cx="54" cy="52" r="3.4" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.4"/>
+  <circle cx="68" cy="60" r="3.4" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.4"/>
+  <circle cx="68" cy="76" r="3.4" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.4"/>
+  <circle cx="54" cy="84" r="3.4" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.4"/>
+  <circle cx="40" cy="76" r="3.4" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.4"/>
+  <circle cx="40" cy="60" r="3.4" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.4"/>
+  <circle cx="54" cy="68" r="5" fill="#2563EB"/>
+  <circle cx="54" cy="68" r="2" fill="#FFFFFF"/>
+
+  <!-- Main title and subtitle (right) -->
+  <text x="142" y="64" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="middle">LLM Core</text>
+  <text x="142" y="81" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#475569" text-anchor="middle">Reasoning Policy</text>
+
+  <!-- Internal Think -> Plan -> Act strip -->
+  <rect x="28" y="105" width="46" height="19" rx="5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.3"/>
+  <text x="51" y="118" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Think</text>
+
+  <line x1="74" y1="114.5" x2="82" y2="114.5" stroke="#2563EB" stroke-width="1.5"/>
+  <polygon points="86,114.5 80,111 80,118" fill="#2563EB"/>
+
+  <rect x="87" y="105" width="46" height="19" rx="5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.3"/>
+  <text x="110" y="118" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Plan</text>
+
+  <line x1="133" y1="114.5" x2="141" y2="114.5" stroke="#2563EB" stroke-width="1.5"/>
+  <polygon points="145,114.5 139,111 139,118" fill="#2563EB"/>
+
+  <rect x="146" y="105" width="46" height="19" rx="5" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.4"/>
+  <text x="169" y="118" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Act</text>
+
+  <!-- External connector ports -->
+  <circle cx="16" cy="79" r="4" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+  <circle cx="204" cy="79" r="4" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+  <circle cx="110" cy="136" r="4" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+</svg>

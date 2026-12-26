@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 152" width="225" height="152">
+  <!-- Cylinder body -->
+  <path d="M 20 30 L 20 120 A 56 14 0 0 0 132 120 L 132 30 Z" fill="#F3EEFA" stroke="#7A63A8" stroke-width="2.1"/>
+
+  <!-- Internal subtle memory strata curves (positioned cleanly outside text baselines) -->
+  <path d="M 20 50 A 56 10 0 0 0 132 50" fill="none" stroke="#C4B5E0" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <path d="M 20 96 A 56 10 0 0 0 132 96" fill="none" stroke="#C4B5E0" stroke-width="1.3" stroke-dasharray="4,3"/>
+
+  <!-- Cylinder top cap -->
+  <ellipse cx="76" cy="30" rx="56" ry="14" fill="#FAF7FF" stroke="#7A63A8" stroke-width="2.1"/>
+  <ellipse cx="76" cy="30" rx="37" ry="8" fill="none" stroke="#C4B5E0" stroke-width="1.2"/>
+
+  <!-- Cylinder text labels (clean separation from strata arcs at center y=60 and y=106) -->
+  <text x="76" y="76" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Episodic</text>
+  <text x="76" y="91" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">Memory</text>
+  <text x="76" y="121" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Long-Term DB</text>
+
+  <!-- Port connection dots on right cylinder wall -->
+  <circle cx="132" cy="54" r="3.5" fill="#FFFFFF" stroke="#E86F1A" stroke-width="1.7"/>
+  <circle cx="132" cy="94" r="3.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.7"/>
+
+  <!-- Write arrow (pointing into cylinder) -->
+  <line x1="162" y1="54" x2="143" y2="54" stroke="#E86F1A" stroke-width="1.9"/>
+  <polygon points="136,54 144,49.5 144,58.5" fill="#E86F1A"/>
+  <rect x="162" y="42" width="50" height="24" rx="6" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.6"/>
+  <text x="187" y="57.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="middle">Write</text>
+
+  <!-- Read arrow (pointing out of cylinder) -->
+  <line x1="136" y1="94" x2="155" y2="94" stroke="#2563EB" stroke-width="1.9"/>
+  <polygon points="162,94 154,89.5 154,98.5" fill="#2563EB"/>
+  <rect x="162" y="82" width="50" height="24" rx="6" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="187" y="97.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="middle">Read</text>
+
+  <!-- Footer port caption -->
+  <text x="187" y="124" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">R/W Port</text>
+</svg>

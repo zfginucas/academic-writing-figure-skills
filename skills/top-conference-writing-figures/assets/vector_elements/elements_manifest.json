@@ -1,0 +1,569 @@
+{
+  "version": "2.0.0",
+  "count": 56,
+  "v1_count": 12,
+  "v2_count": 44,
+  "derived_from": "430 top-conference & frontier tech-report papers (N=286 v1 + N=144 delta) + N=60 ICML/OT/SSL/Bio-ML visual audit",
+  "elements": [
+    {
+      "id": "CONF_SVG_01",
+      "filename": "icon_frozen_snowflake.svg",
+      "relative_path": "icon_frozen_snowflake.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 64 64",
+      "role": "Frozen pretrained backbone badge (blue)",
+      "version": "v1"
+    },
+    {
+      "id": "CONF_SVG_02",
+      "filename": "icon_trainable_fire.svg",
+      "relative_path": "icon_trainable_fire.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 64 64",
+      "role": "Trainable module / adapter badge (orange)",
+      "version": "v1"
+    },
+    {
+      "id": "CONF_SVG_03",
+      "filename": "block_encoder_trapezoid.svg",
+      "relative_path": "block_encoder_trapezoid.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 140 90",
+      "role": "Standard pastel Encoder trapezoid",
+      "version": "v1"
+    },
+    {
+      "id": "CONF_SVG_04",
+      "filename": "block_decoder_trapezoid.svg",
+      "relative_path": "block_decoder_trapezoid.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 140 90",
+      "role": "Standard pastel Decoder trapezoid",
+      "version": "v1"
+    },
+    {
+      "id": "CONF_SVG_05",
+      "filename": "block_transformer_stack.svg",
+      "relative_path": "block_transformer_stack.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 160 110",
+      "role": "Stacked x L Layers Transformer block",
+      "version": "v1"
+    },
+    {
+      "id": "CONF_SVG_06",
+      "filename": "block_3d_tensor_cube.svg",
+      "relative_path": "block_3d_tensor_cube.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 120 110",
+      "role": "Isometric H x W x C feature tensor cube",
+      "version": "v1"
+    },
+    {
+      "id": "CONF_SVG_07",
+      "filename": "badge_query_token.svg",
+      "relative_path": "badge_query_token.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 80 80",
+      "role": "Circular latent/object query token Q_k (UniAD / DETR / VGGT)",
+      "version": "v1"
+    },
+    {
+      "id": "CONF_SVG_08",
+      "filename": "badge_hexagon_spatial_grid.svg",
+      "relative_path": "badge_hexagon_spatial_grid.svg",
+      "family": "05_ai4science_bio_spatial",
+      "style": "Style5_Bio_Spatial_Scientific",
+      "viewBox": "0 0 140 120",
+      "role": "Spatial transcriptomics / cellular hexagonal spot cluster",
+      "version": "v1"
+    },
+    {
+      "id": "CONF_SVG_09",
+      "filename": "frame_dashed_stage_container.svg",
+      "relative_path": "frame_dashed_stage_container.svg",
+      "family": "06_layout_frames_callouts",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 260 150",
+      "role": "Dashed stage container with dark capsule title pill",
+      "version": "v1"
+    },
+    {
+      "id": "CONF_SVG_10",
+      "filename": "frame_zoom_inset_callout.svg",
+      "relative_path": "frame_zoom_inset_callout.svg",
+      "family": "06_layout_frames_callouts",
+      "style": "Style1_CV_Visual_Hero",
+      "viewBox": "0 0 280 150",
+      "role": "High-contrast Red/Blue ROI zoom-in callout template",
+      "version": "v1"
+    },
+    {
+      "id": "CONF_SVG_11",
+      "filename": "legend_architecture_box.svg",
+      "relative_path": "legend_architecture_box.svg",
+      "family": "06_layout_frames_callouts",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 210 135",
+      "role": "Bottom-right architecture Legend card (Frozen/Trainable/Forward/Loss)",
+      "version": "v1"
+    },
+    {
+      "id": "CONF_SVG_12",
+      "filename": "diagram_paradigm_shift_template.svg",
+      "relative_path": "diagram_paradigm_shift_template.svg",
+      "family": "06_layout_frames_callouts",
+      "style": "Style3_Paradigm_Contrast_Minimal",
+      "viewBox": "0 0 420 140",
+      "role": "Left-Prior (lavender) vs. Right-Ours (ice-blue) paradigm contrast",
+      "version": "v1"
+    },
+    {
+      "id": "CONF_SVG_13",
+      "filename": "agent_llm_brain_core.svg",
+      "relative_path": "01_agent_llm_memory/agent_llm_brain_core.svg",
+      "family": "01_agent_llm_memory",
+      "style": "Style8_Agent_Loop_Schematic",
+      "viewBox": "0 0 220 150",
+      "role": "Central LLM reasoning/policy core module with subtle neural badge",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_14",
+      "filename": "agent_memory_cylinder.svg",
+      "relative_path": "01_agent_llm_memory/agent_memory_cylinder.svg",
+      "family": "01_agent_llm_memory",
+      "style": "Style8_Agent_Loop_Schematic",
+      "viewBox": "0 0 225 152",
+      "role": "Episodic / Long-term memory database cylinder with read/write port",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_15",
+      "filename": "agent_working_context_stack.svg",
+      "relative_path": "01_agent_llm_memory/agent_working_context_stack.svg",
+      "family": "01_agent_llm_memory",
+      "style": "Style8_Agent_Loop_Schematic",
+      "viewBox": "0 0 244 156",
+      "role": "Short-term sliding context window token cards",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_16",
+      "filename": "agent_tool_call_terminal.svg",
+      "relative_path": "01_agent_llm_memory/agent_tool_call_terminal.svg",
+      "family": "01_agent_llm_memory",
+      "style": "Style8_Agent_Loop_Schematic",
+      "viewBox": "0 0 232 152",
+      "role": "Code execution / CLI / API sandbox box",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_17",
+      "filename": "agent_web_search_node.svg",
+      "relative_path": "01_agent_llm_memory/agent_web_search_node.svg",
+      "family": "01_agent_llm_memory",
+      "style": "Style8_Agent_Loop_Schematic",
+      "viewBox": "0 0 232 152",
+      "role": "Retrieval / Web Search / RAG corpus node",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_18",
+      "filename": "agent_verifier_shield.svg",
+      "relative_path": "01_agent_llm_memory/agent_verifier_shield.svg",
+      "family": "01_agent_llm_memory",
+      "style": "Style8_Agent_Loop_Schematic",
+      "viewBox": "0 0 256 160",
+      "role": "Label-free / Formal Verifier / Guardrail gate with check & cross",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_19",
+      "filename": "agent_reflection_loop_arc.svg",
+      "relative_path": "01_agent_llm_memory/agent_reflection_loop_arc.svg",
+      "family": "01_agent_llm_memory",
+      "style": "Style8_Agent_Loop_Schematic",
+      "viewBox": "0 0 340 162",
+      "role": "Curved self-reflection / evolutionary feedback loop arrow",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_20",
+      "filename": "agent_trajectory_tree.svg",
+      "relative_path": "01_agent_llm_memory/agent_trajectory_tree.svg",
+      "family": "01_agent_llm_memory",
+      "style": "Style8_Agent_Loop_Schematic",
+      "viewBox": "0 0 344 182",
+      "role": "MCTS / Best-of-N / Multi-branch rollout search tree",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_21",
+      "filename": "agent_multiagent_bus.svg",
+      "relative_path": "01_agent_llm_memory/agent_multiagent_bus.svg",
+      "family": "01_agent_llm_memory",
+      "style": "Style8_Agent_Loop_Schematic",
+      "viewBox": "0 0 404 192",
+      "role": "Coordinator-Worker multi-agent message bus template",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_22",
+      "filename": "agent_skill_library_cards.svg",
+      "relative_path": "01_agent_llm_memory/agent_skill_library_cards.svg",
+      "family": "01_agent_llm_memory",
+      "style": "Style8_Agent_Loop_Schematic",
+      "viewBox": "0 0 240 166",
+      "role": "Reusable skill/tool archive deck (Voyager / SkillOS style)",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_23",
+      "filename": "arch_moe_router_experts.svg",
+      "relative_path": "02_dl_architecture/arch_moe_router_experts.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 450 205",
+      "role": "Sparse Mixture-of-Experts router + top-k highlighted expert blocks",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_24",
+      "filename": "arch_attention_matrix_block.svg",
+      "relative_path": "02_dl_architecture/arch_attention_matrix_block.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 450 210",
+      "role": "Q/K/V sparse or causal attention mask matrix block",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_25",
+      "filename": "arch_cross_modal_bridge.svg",
+      "relative_path": "02_dl_architecture/arch_cross_modal_bridge.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 480 210",
+      "role": "Cross-attention / Q-Former / Multimodal projector bridge",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_26",
+      "filename": "arch_lora_adapter_bypass.svg",
+      "relative_path": "02_dl_architecture/arch_lora_adapter_bypass.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 464 205",
+      "role": "Frozen W + trainable low-rank A/B bypass adapter",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_27",
+      "filename": "arch_gnn_message_passing.svg",
+      "relative_path": "02_dl_architecture/arch_gnn_message_passing.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 464 205",
+      "role": "Node-edge graph neighborhood aggregation diagram",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_28",
+      "filename": "arch_jepa_predictor_twin.svg",
+      "relative_path": "02_dl_architecture/arch_jepa_predictor_twin.svg",
+      "family": "02_dl_architecture",
+      "style": "Style3_Paradigm_Contrast_Minimal",
+      "viewBox": "0 0 486 215",
+      "role": "Context Encoder + Predictor vs. EMA Target Encoder (stop-grad) JEPA template",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_29",
+      "filename": "arch_ssm_recurrent_block.svg",
+      "relative_path": "02_dl_architecture/arch_ssm_recurrent_block.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 468 205",
+      "role": "Selective State Space / Mamba linear-time recurrence block",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_30",
+      "filename": "arch_kv_cache_compression.svg",
+      "relative_path": "02_dl_architecture/arch_kv_cache_compression.svg",
+      "family": "02_dl_architecture",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 460 210",
+      "role": "Long-context KV cache eviction / block-sparse selection strip",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_31",
+      "filename": "gen_diffusion_denoise_strip.svg",
+      "relative_path": "03_generative_world_rl/gen_diffusion_denoise_strip.svg",
+      "family": "03_generative_world_rl",
+      "style": "Style1_CV_Visual_Hero",
+      "viewBox": "0 0 440 212",
+      "role": "x_T -> x_t -> x_0 forward noise & reverse denoising timeline",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_32",
+      "filename": "gen_flow_matching_field.svg",
+      "relative_path": "03_generative_world_rl/gen_flow_matching_field.svg",
+      "family": "03_generative_world_rl",
+      "style": "Style3_Paradigm_Contrast_Minimal",
+      "viewBox": "0 0 430 202",
+      "role": "Straight-line ODE velocity vector field from p_0 to p_1",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_33",
+      "filename": "rl_grpo_group_rollout.svg",
+      "relative_path": "03_generative_world_rl/rl_grpo_group_rollout.svg",
+      "family": "03_generative_world_rl",
+      "style": "Style9_Frontier_TechReport_Scaling",
+      "viewBox": "0 0 468 206",
+      "role": "Group-relative policy optimization (1 prompt -> G rollouts -> reward norm)",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_34",
+      "filename": "rl_on_policy_distillation.svg",
+      "relative_path": "03_generative_world_rl/rl_on_policy_distillation.svg",
+      "family": "03_generative_world_rl",
+      "style": "Style3_Paradigm_Contrast_Minimal",
+      "viewBox": "0 0 460 214",
+      "role": "Student rollout + Teacher logit/advantage feedback (OPSD/OPD)",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_35",
+      "filename": "wm_latent_imagination_rollout.svg",
+      "relative_path": "03_generative_world_rl/wm_latent_imagination_rollout.svg",
+      "family": "03_generative_world_rl",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 460 216",
+      "role": "World Model observation -> latent state z_t -> action a_t -> z_{t+1} rollout",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_36",
+      "filename": "vision_3d_camera_frustum.svg",
+      "relative_path": "03_generative_world_rl/vision_3d_camera_frustum.svg",
+      "family": "03_generative_world_rl",
+      "style": "Style1_CV_Visual_Hero",
+      "viewBox": "0 0 380 232",
+      "role": "Multi-view camera frustums projecting onto 3D point/Gaussian cloud",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_37",
+      "filename": "vision_patch_tokenizer_grid.svg",
+      "relative_path": "03_generative_world_rl/vision_patch_tokenizer_grid.svg",
+      "family": "03_generative_world_rl",
+      "style": "Style1_CV_Visual_Hero",
+      "viewBox": "0 0 444 202",
+      "role": "Image/WSI grid split into masked & visible patch tokens",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_38",
+      "filename": "math_latent_manifold_surface.svg",
+      "relative_path": "04_math_contrast_loss/math_latent_manifold_surface.svg",
+      "family": "04_math_contrast_loss",
+      "style": "Style3_Paradigm_Contrast_Minimal",
+      "viewBox": "0 0 240 160",
+      "role": "Smooth 2D curved Riemannian/latent manifold with geodesic path",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_39",
+      "filename": "math_contrastive_pull_push.svg",
+      "relative_path": "04_math_contrast_loss/math_contrastive_pull_push.svg",
+      "family": "04_math_contrast_loss",
+      "style": "Style3_Paradigm_Contrast_Minimal",
+      "viewBox": "0 0 240 160",
+      "role": "Anchor + positive attract (green) vs. negative repel (red) cluster",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_40",
+      "filename": "math_pareto_frontier_mini.svg",
+      "relative_path": "04_math_contrast_loss/math_pareto_frontier_mini.svg",
+      "family": "04_math_contrast_loss",
+      "style": "Style4_Quantitative_Scaling_Grid",
+      "viewBox": "0 0 240 160",
+      "role": "Mini Pareto frontier inset badge (Quality vs. Compute/Latency)",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_41",
+      "filename": "op_stop_gradient_badge.svg",
+      "relative_path": "04_math_contrast_loss/op_stop_gradient_badge.svg",
+      "family": "04_math_contrast_loss",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 240 160",
+      "role": "Compact stop-gradient / EMA update inline operator badge",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_42",
+      "filename": "op_concat_add_matmul_set.svg",
+      "relative_path": "04_math_contrast_loss/op_concat_add_matmul_set.svg",
+      "family": "04_math_contrast_loss",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 390 112",
+      "role": "Clean operator circles: concat (C), elementwise sum (+), Hadamard (x), norm",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_43",
+      "filename": "loss_objective_pill_set.svg",
+      "relative_path": "04_math_contrast_loss/loss_objective_pill_set.svg",
+      "family": "04_math_contrast_loss",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 420 166",
+      "role": "Color-coded loss pills (L_CE, L_KL, L_recon, L_align, L_RL)",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_44",
+      "filename": "bio_dna_sequence_ribbon.svg",
+      "relative_path": "05_ai4science_bio_spatial/bio_dna_sequence_ribbon.svg",
+      "family": "05_ai4science_bio_spatial",
+      "style": "Style5_Bio_Spatial_Scientific",
+      "viewBox": "0 0 240 152",
+      "role": "Stylized ACGT double-helix / nucleotide token strip",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_45",
+      "filename": "bio_protein_3d_ribbon_badge.svg",
+      "relative_path": "05_ai4science_bio_spatial/bio_protein_3d_ribbon_badge.svg",
+      "family": "05_ai4science_bio_spatial",
+      "style": "Style5_Bio_Spatial_Scientific",
+      "viewBox": "0 0 180 168",
+      "role": "Minimalist alpha-helix / beta-sheet protein structure icon",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_46",
+      "filename": "bio_cell_expression_matrix.svg",
+      "relative_path": "05_ai4science_bio_spatial/bio_cell_expression_matrix.svg",
+      "family": "05_ai4science_bio_spatial",
+      "style": "Style5_Bio_Spatial_Scientific",
+      "viewBox": "0 0 246 172",
+      "role": "Cells x Genes sparse count matrix heatmap mini-card",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_47",
+      "filename": "bio_wsi_patch_pyramid.svg",
+      "relative_path": "05_ai4science_bio_spatial/bio_wsi_patch_pyramid.svg",
+      "family": "05_ai4science_bio_spatial",
+      "style": "Style5_Bio_Spatial_Scientific",
+      "viewBox": "0 0 284 180",
+      "role": "Whole-slide pathology multi-magnification tile pyramid",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_48",
+      "filename": "bio_spatial_niche_graph.svg",
+      "relative_path": "05_ai4science_bio_spatial/bio_spatial_niche_graph.svg",
+      "family": "05_ai4science_bio_spatial",
+      "style": "Style5_Bio_Spatial_Scientific",
+      "viewBox": "0 0 250 182",
+      "role": "Multi-cell spatial tissue domain graph with boundary highlight",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_49",
+      "filename": "bio_perturbation_trajectory.svg",
+      "relative_path": "05_ai4science_bio_spatial/bio_perturbation_trajectory.svg",
+      "family": "05_ai4science_bio_spatial",
+      "style": "Style5_Bio_Spatial_Scientific",
+      "viewBox": "0 0 268 184",
+      "role": "Cell-state developmental / drug perturbation branching vector field",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_50",
+      "filename": "layout_3stage_horizontal_banner.svg",
+      "relative_path": "06_layout_frames_callouts/layout_3stage_horizontal_banner.svg",
+      "family": "06_layout_frames_callouts",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 460 180",
+      "role": "Full-width 3-stage pipeline canvas template with numbered stage headers",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_51",
+      "filename": "layout_dual_track_train_infer.svg",
+      "relative_path": "06_layout_frames_callouts/layout_dual_track_train_infer.svg",
+      "family": "06_layout_frames_callouts",
+      "style": "Style2_Modular_Pastel_Pipeline",
+      "viewBox": "0 0 460 200",
+      "role": "Top-Training / Bottom-Inference split container template",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_52",
+      "filename": "layout_ablation_callout_arrow.svg",
+      "relative_path": "06_layout_frames_callouts/layout_ablation_callout_arrow.svg",
+      "family": "06_layout_frames_callouts",
+      "style": "Style4_Quantitative_Scaling_Grid",
+      "viewBox": "0 0 240 150",
+      "role": "Clean quantitative gain delta badge (+12.4% / 3.2x faster)",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_53",
+      "filename": "layout_algorithm_card_frame.svg",
+      "relative_path": "06_layout_frames_callouts/layout_algorithm_card_frame.svg",
+      "family": "06_layout_frames_callouts",
+      "style": "Style3_Paradigm_Contrast_Minimal",
+      "viewBox": "0 0 360 192",
+      "role": "Minimalist pseudo-code / 3-step algorithm summary visual box",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_54",
+      "filename": "layout_checkmark_matrix_icons.svg",
+      "relative_path": "06_layout_frames_callouts/layout_checkmark_matrix_icons.svg",
+      "family": "06_layout_frames_callouts",
+      "style": "Style6_Tight_Budget_Compact",
+      "viewBox": "0 0 360 176",
+      "role": "Publication check/cross/partial circle glyphs for Table 1 paradigm matrices",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_55",
+      "filename": "layout_modality_icon_bar.svg",
+      "relative_path": "06_layout_frames_callouts/layout_modality_icon_bar.svg",
+      "family": "06_layout_frames_callouts",
+      "style": "Style1_CV_Visual_Hero",
+      "viewBox": "0 0 460 124",
+      "role": "Unified minimalist icons: Text, Image, Video, Audio, 3D, Code, Graph, Molecule",
+      "version": "v2"
+    },
+    {
+      "id": "CONF_SVG_56",
+      "filename": "layout_techreport_hero_header.svg",
+      "relative_path": "06_layout_frames_callouts/layout_techreport_hero_header.svg",
+      "family": "06_layout_frames_callouts",
+      "style": "Style9_Frontier_TechReport_Scaling",
+      "viewBox": "0 0 460 190",
+      "role": "Frontier tech-report benchmark hero banner (multi-metric highlight pills)",
+      "version": "v2"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 200" width="460" height="200">
+  <!-- TOP TRACK: TRAINING -->
+  <rect x="10" y="8" width="440" height="78" rx="10" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.8"/>
+  <!-- Training Left Badge -->
+  <rect x="20" y="18" width="80" height="58" rx="8" fill="#E86F1A"/>
+  <!-- Minimalist Flame Icon -->
+  <path d="M 60 27 C 63 31 66 34 66 38 C 66 41.5 63.3 44 60 44 C 56.7 44 54 41.5 54 38 C 54 35.5 55.5 33.5 57 32 C 56.8 34.5 58 35.8 59.5 34.8 C 59 32 59.5 29 60 27 Z" fill="#FFFFFF"/>
+  <text x="60" y="64" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Training</text>
+
+  <!-- Training Box 1: Batch -->
+  <rect x="114" y="18" width="78" height="40" rx="7" fill="#FFFFFF" stroke="#E86F1A" stroke-width="1.5"/>
+  <text x="153" y="42" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="middle">Batch (x, y)</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="192" y1="38" x2="205" y2="38" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="204,34 212,38 204,42" fill="#475569"/>
+
+  <!-- Training Box 2: Trainable Backbone -->
+  <rect x="213" y="16" width="102" height="44" rx="8" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="264" y="34" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Backbone θ</text>
+  <text x="264" y="50" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#2563EB" text-anchor="middle">Trainable Grad</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="315" y1="38" x2="328" y2="38" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="327,34 335,38 327,42" fill="#475569"/>
+
+  <!-- Training Box 3: Objective / Loss -->
+  <rect x="336" y="18" width="100" height="40" rx="7" fill="#FFFFFF" stroke="#E86F1A" stroke-width="1.5"/>
+  <text x="386" y="42" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#E86F1A" text-anchor="middle">Loss L(θ)</text>
+
+  <!-- Backward Gradient Feedback Path with Clean Pill Label (Zero Line-Text Overlap) -->
+  <path d="M 386 58 L 386 73 L 298 73 L 298 66" fill="none" stroke="#E86F1A" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polygon points="294.5,67 298,61 301.5,67" fill="#E86F1A"/>
+  <rect x="311" y="65" width="64" height="16" rx="8" fill="#FFFFFF" stroke="#E86F1A" stroke-width="1.2"/>
+  <text x="343" y="76.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#E86F1A" text-anchor="middle">∇θ Grad</text>
+
+  <!-- CENTRAL SPLIT DIVIDER & WEIGHT TRANSFER -->
+  <line x1="20" y1="102" x2="210" y2="102" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <line x1="318" y1="102" x2="440" y2="102" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <!-- Vertical Weight Transfer Connector -->
+  <line x1="264" y1="60" x2="264" y2="92" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <line x1="264" y1="112" x2="264" y2="127" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <polygon points="259.5,126 264,133 268.5,126" fill="#2563EB"/>
+  <rect x="214" y="92" width="100" height="20" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="264" y="105.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#2563EB" text-anchor="middle">Copy Weights θ</text>
+
+  <!-- BOTTOM TRACK: INFERENCE -->
+  <rect x="10" y="118" width="440" height="74" rx="10" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <!-- Inference Left Badge -->
+  <rect x="20" y="128" width="80" height="54" rx="8" fill="#0F766E"/>
+  <!-- Minimalist Forward Play Icon -->
+  <polygon points="55,136 55,150 67,143" fill="#FFFFFF"/>
+  <text x="60" y="170" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Inference</text>
+
+  <!-- Inference Box 1: Query -->
+  <rect x="114" y="135" width="78" height="40" rx="7" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="153" y="159" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="middle">Query x*</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="192" y1="155" x2="205" y2="155" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="204,151 212,155 204,159" fill="#475569"/>
+
+  <!-- Inference Box 2: Frozen Backbone -->
+  <rect x="213" y="133" width="102" height="44" rx="8" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="264" y="151" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Backbone θ</text>
+  <text x="264" y="167" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#0F766E" text-anchor="middle">Frozen · No Grad</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="315" y1="155" x2="328" y2="155" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="327,151 335,155 327,159" fill="#475569"/>
+
+  <!-- Inference Box 3: Output -->
+  <rect x="336" y="135" width="100" height="40" rx="7" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="386" y="159" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#0F766E" text-anchor="middle">Prediction</text>
+</svg>

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210" width="480" height="210">
+  <!-- Left Card: Vision Encoder -->
+  <rect x="14" y="22" width="96" height="166" rx="10" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="62" y="42" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Vision Enc.</text>
+
+  <!-- 3x3 Image Patch Grid inside Vision Encoder -->
+  <rect x="30" y="52" width="19" height="19" rx="3" fill="#99F6E4" stroke="#0F766E" stroke-width="1.1"/>
+  <rect x="52" y="52" width="19" height="19" rx="3" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.1"/>
+  <rect x="74" y="52" width="19" height="19" rx="3" fill="#BFDBFE" stroke="#0F766E" stroke-width="1.1"/>
+  <rect x="30" y="74" width="19" height="19" rx="3" fill="#FED7AA" stroke="#0F766E" stroke-width="1.1"/>
+  <rect x="52" y="74" width="19" height="19" rx="3" fill="#5EEAD4" stroke="#0F766E" stroke-width="1.1"/>
+  <rect x="74" y="74" width="19" height="19" rx="3" fill="#99F6E4" stroke="#0F766E" stroke-width="1.1"/>
+  <rect x="30" y="96" width="19" height="19" rx="3" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.1"/>
+  <rect x="52" y="96" width="19" height="19" rx="3" fill="#BFDBFE" stroke="#0F766E" stroke-width="1.1"/>
+  <rect x="74" y="96" width="19" height="19" rx="3" fill="#E9D5FF" stroke="#0F766E" stroke-width="1.1"/>
+
+  <text x="62" y="134" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Patch Tokens</text>
+
+  <!-- Frozen Snowflake Pill (Vision) -->
+  <rect x="26" y="148" width="72" height="24" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+  <line x1="39" y1="154" x2="39" y2="166" stroke="#2563EB" stroke-width="1.5"/>
+  <line x1="33.8" y1="157" x2="44.2" y2="163" stroke="#2563EB" stroke-width="1.5"/>
+  <line x1="33.8" y1="163" x2="44.2" y2="157" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="70" y="163.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#2563EB" text-anchor="middle">Frozen</text>
+
+  <!-- Center Dashed Container: Cross-Modal Bridge -->
+  <rect x="146" y="12" width="174" height="186" rx="10" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="233" y="31" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Cross-Modal Bridge</text>
+
+  <!-- Arrow: Vision -> Cross-Attn (K, V) -->
+  <line x1="110" y1="73" x2="151" y2="73" stroke="#0F766E" stroke-width="1.8"/>
+  <polygon points="158,73 150,69 150,77" fill="#0F766E"/>
+  <text x="128" y="64" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#0F766E" text-anchor="middle">K, V</text>
+
+  <!-- Cross-Attention Box -->
+  <rect x="158" y="44" width="96" height="58" rx="8" fill="#FFFFFF" stroke="#E86F1A" stroke-width="1.8"/>
+  <text x="206" y="64" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">Cross-Attn</text>
+  <text x="206" y="79" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Q-Former Layer</text>
+  <!-- Crossed interaction mini-motif -->
+  <line x1="180" y1="87" x2="200" y2="96" stroke="#E86F1A" stroke-width="1.2"/>
+  <line x1="200" y1="87" x2="180" y2="96" stroke="#2563EB" stroke-width="1.2"/>
+  <line x1="212" y1="87" x2="232" y2="96" stroke="#E86F1A" stroke-width="1.2"/>
+  <line x1="232" y1="87" x2="212" y2="96" stroke="#2563EB" stroke-width="1.2"/>
+
+  <!-- Short Arrow: Cross-Attn -> MLP Proj -->
+  <line x1="254" y1="73" x2="263" y2="73" stroke="#475569" stroke-width="1.6"/>
+  <polygon points="270,73 263,69.5 263,76.5" fill="#475569"/>
+
+  <!-- MLP Projector Box -->
+  <rect x="270" y="44" width="38" height="58" rx="7" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="289" y="69" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">MLP</text>
+  <text x="289" y="84" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#2563EB" text-anchor="middle">Proj</text>
+
+  <!-- Upward Arrows from Learnable Queries -> Cross-Attn -->
+  <line x1="172" y1="125" x2="172" y2="109" stroke="#2563EB" stroke-width="1.6"/>
+  <polygon points="172,102 168.5,109 175.5,109" fill="#2563EB"/>
+
+  <line x1="195" y1="125" x2="195" y2="109" stroke="#2563EB" stroke-width="1.6"/>
+  <polygon points="195,102 191.5,109 198.5,109" fill="#2563EB"/>
+
+  <line x1="218" y1="125" x2="218" y2="109" stroke="#2563EB" stroke-width="1.6"/>
+  <polygon points="218,102 214.5,109 221.5,109" fill="#2563EB"/>
+
+  <line x1="241" y1="125" x2="241" y2="109" stroke="#2563EB" stroke-width="1.6"/>
+  <polygon points="241,102 237.5,109 244.5,109" fill="#2563EB"/>
+
+  <text x="259" y="117" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#2563EB" text-anchor="start">Q</text>
+
+  <!-- 4 Learnable Query Token Circles with Crisp Subscripts -->
+  <circle cx="172" cy="135" r="10" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="169.5" y="137.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">q</text>
+  <text x="175" y="140" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#1E293B" text-anchor="middle">1</text>
+
+  <circle cx="195" cy="135" r="10" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="192.5" y="137.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">q</text>
+  <text x="198" y="140" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#1E293B" text-anchor="middle">2</text>
+
+  <circle cx="218" cy="135" r="10" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="215.5" y="137.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">q</text>
+  <text x="221" y="140" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#1E293B" text-anchor="middle">3</text>
+
+  <circle cx="241" cy="135" r="10" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="238.5" y="137.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">q</text>
+  <text x="244" y="140" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#1E293B" text-anchor="middle">4</text>
+
+  <text x="233" y="160" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Learnable Queries</text>
+
+  <!-- Trainable Pill with Flame Icon -->
+  <rect x="187" y="167" width="92" height="22" rx="11" fill="#FFFFFF" stroke="#E86F1A" stroke-width="1.4"/>
+  <path d="M 202 172 C 205 175, 206.5 178, 205 181.5 C 204 183.5, 200 183.5, 199 181.5 C 197.5 178, 199.5 175.5, 202 172 Z" fill="#E86F1A"/>
+  <text x="240" y="181.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#E86F1A" text-anchor="middle">Trainable</text>
+
+  <!-- Arrow: Bridge -> LLM Decoder (Spacious 48px Gap) -->
+  <line x1="308" y1="73" x2="361" y2="73" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="368,73 360,69 360,77" fill="#2563EB"/>
+  <text x="344" y="64" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#2563EB" text-anchor="middle">Soft</text>
+  <text x="344" y="88" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Tokens</text>
+
+  <!-- Right Card: LLM Decoder -->
+  <rect x="368" y="22" width="98" height="166" rx="10" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.8"/>
+  <text x="417" y="42" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">LLM Decoder</text>
+
+  <!-- Visual + Text Token Concat Row -->
+  <rect x="377" y="54" width="11" height="16" rx="2.5" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.2"/>
+  <rect x="391" y="54" width="11" height="16" rx="2.5" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="412" y="66" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#475569" text-anchor="middle">+</text>
+  <rect x="421" y="54" width="11" height="16" rx="2.5" fill="#FFFFFF" stroke="#7A63A8" stroke-width="1.2"/>
+  <rect x="435" y="54" width="11" height="16" rx="2.5" fill="#FFFFFF" stroke="#7A63A8" stroke-width="1.2"/>
+  <rect x="449" y="54" width="11" height="16" rx="2.5" fill="#FFFFFF" stroke="#7A63A8" stroke-width="1.2"/>
+
+  <!-- Stacked Transformer Blocks inside LLM -->
+  <rect x="386" y="82" width="66" height="18" rx="5" fill="#FFFFFF" stroke="#9B87C4" stroke-width="1.3"/>
+  <rect x="382" y="92" width="66" height="18" rx="5" fill="#FAF7FF" stroke="#7A63A8" stroke-width="1.4"/>
+  <rect x="378" y="102" width="66" height="22" rx="5" fill="#FFFFFF" stroke="#7A63A8" stroke-width="1.6"/>
+  <text x="411" y="117" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">L × Blocks</text>
+
+  <text x="417" y="138" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Vis + Text</text>
+
+  <!-- Frozen Snowflake Pill (LLM) -->
+  <rect x="381" y="148" width="72" height="24" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+  <line x1="394" y1="154" x2="394" y2="166" stroke="#2563EB" stroke-width="1.5"/>
+  <line x1="388.8" y1="157" x2="399.2" y2="163" stroke="#2563EB" stroke-width="1.5"/>
+  <line x1="388.8" y1="163" x2="399.2" y2="157" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="425" y="163.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#2563EB" text-anchor="middle">Frozen</text>
+</svg>

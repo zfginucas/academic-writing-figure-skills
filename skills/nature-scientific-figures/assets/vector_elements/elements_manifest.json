@@ -1,0 +1,115 @@
+{
+  "version": "1.0.0",
+  "count": 12,
+  "derived_from": "212 top-tier journal papers & 262 visually audited figure plates",
+  "elements": [
+    {
+      "id": "JNL_SVG_01",
+      "filename": "jnl_tissue_slice_roi_frame.svg",
+      "relative_path": "jnl_tissue_slice_roi_frame.svg",
+      "family": "01_journal_spatial_bio",
+      "style": "Nature_Editorial_Journal",
+      "viewBox": "0 0 380 184",
+      "role": "Nature-style tissue section frame with dashed ROI box & crisp um scale bar"
+    },
+    {
+      "id": "JNL_SVG_02",
+      "filename": "jnl_multiomics_stack_layers.svg",
+      "relative_path": "jnl_multiomics_stack_layers.svg",
+      "family": "01_journal_spatial_bio",
+      "style": "Nature_Editorial_Journal",
+      "viewBox": "0 0 380 232",
+      "role": "Registered multi-modal stack (H&E + Spatial RNA + Proteomics + Clinical)"
+    },
+    {
+      "id": "JNL_SVG_03",
+      "filename": "jnl_cohort_funnel_diagram.svg",
+      "relative_path": "jnl_cohort_funnel_diagram.svg",
+      "family": "01_journal_spatial_bio",
+      "style": "Nature_Editorial_Journal",
+      "viewBox": "0 0 380 228",
+      "role": "Clinical / multi-cohort discovery -> validation -> external test funnel"
+    },
+    {
+      "id": "JNL_SVG_04",
+      "filename": "jnl_cell_lineage_bifurcation.svg",
+      "relative_path": "jnl_cell_lineage_bifurcation.svg",
+      "family": "01_journal_spatial_bio",
+      "style": "Nature_Editorial_Journal",
+      "viewBox": "0 0 384 206",
+      "role": "Smooth developmental lineage bifurcation / fate-decision schematic"
+    },
+    {
+      "id": "JNL_SVG_05",
+      "filename": "jnl_ligand_receptor_interface.svg",
+      "relative_path": "jnl_ligand_receptor_interface.svg",
+      "family": "01_journal_spatial_bio",
+      "style": "Nature_Editorial_Journal",
+      "viewBox": "0 0 344 192",
+      "role": "Tumor-immune boundary / cell-cell communication receptor-ligand vector anchor"
+    },
+    {
+      "id": "JNL_SVG_06",
+      "filename": "jnl_perturbation_screen_plate.svg",
+      "relative_path": "jnl_perturbation_screen_plate.svg",
+      "family": "01_journal_spatial_bio",
+      "style": "Nature_Editorial_Journal",
+      "viewBox": "0 0 384 192",
+      "role": "Clean CRISPR / drug perturbation screen schematic plate"
+    },
+    {
+      "id": "JNL_SVG_07",
+      "filename": "jnl_cell_graphical_abstract_grid.svg",
+      "relative_path": "jnl_cell_graphical_abstract_grid.svg",
+      "family": "02_journal_editorial_stats",
+      "style": "Nature_Editorial_Journal",
+      "viewBox": "0 0 360 360",
+      "role": "Cell Press Graphical Abstract 3-column left-to-right story grid (531x531 ratio)"
+    },
+    {
+      "id": "JNL_SVG_08",
+      "filename": "jnl_nature_6panel_gridspec.svg",
+      "relative_path": "jnl_nature_6panel_gridspec.svg",
+      "family": "02_journal_editorial_stats",
+      "style": "Nature_Editorial_Journal",
+      "viewBox": "0 0 320 360",
+      "role": "Nature Methods 6-panel balanced editorial figure skeleton (a-f)"
+    },
+    {
+      "id": "JNL_SVG_09",
+      "filename": "jnl_significance_bracket_set.svg",
+      "relative_path": "jnl_significance_bracket_set.svg",
+      "family": "02_journal_editorial_stats",
+      "style": "Nature_Editorial_Journal",
+      "viewBox": "0 0 440 196",
+      "role": "Crisp statistical significance brackets (*, **, ***, NS, exact P-value)"
+    },
+    {
+      "id": "JNL_SVG_10",
+      "filename": "jnl_legend_colorbar_dock.svg",
+      "relative_path": "jnl_legend_colorbar_dock.svg",
+      "family": "02_journal_editorial_stats",
+      "style": "Nature_Editorial_Journal",
+      "viewBox": "0 0 280 185",
+      "role": "Compact editorial colorbar + dot-size/color dual legend dock"
+    },
+    {
+      "id": "JNL_SVG_11",
+      "filename": "jnl_benchmark_scorecard_header.svg",
+      "relative_path": "jnl_benchmark_scorecard_header.svg",
+      "family": "02_journal_editorial_stats",
+      "style": "Nature_Editorial_Journal",
+      "viewBox": "0 0 460 205",
+      "role": "Multi-metric ranked dot/bar benchmark scorecard column header template"
+    },
+    {
+      "id": "JNL_SVG_12",
+      "filename": "jnl_orthogonal_validation_badge.svg",
+      "relative_path": "jnl_orthogonal_validation_badge.svg",
+      "family": "02_journal_editorial_stats",
+      "style": "Nature_Editorial_Journal",
+      "viewBox": "0 0 450 176",
+      "role": "Visual anchor showing independent wet-lab / protein / H&E orthogonal proof"
+    }
+  ]
+}

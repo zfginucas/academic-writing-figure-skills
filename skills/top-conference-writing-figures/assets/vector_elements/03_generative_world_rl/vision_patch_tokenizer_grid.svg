@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 202" width="444" height="202">
+  <!-- Outer subtle frame -->
+  <rect x="6" y="6" width="432" height="190" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- ==================== 1. LEFT: 4x4 UNIFORM IMAGE / WSI PATCH GRID ==================== -->
+  <text x="74" y="26" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">Image / WSI Grid</text>
+
+  <!-- Uniform 4x4 grid outer frame: 2 + 26 + 2 + 26 + 2 + 26 + 2 + 26 + 2 = 114x114 -->
+  <rect x="17" y="35" width="114" height="114" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.8"/>
+
+  <!-- Row 0 (y = 37): Visible #1 (Teal), Masked #2, Masked #3, Visible #4 (Blue) -->
+  <rect x="19" y="37" width="26" height="26" rx="3" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <circle cx="29" cy="48" r="5.5" fill="#0F766E" fill-opacity="0.6"/>
+  <circle cx="37" cy="55" r="3.5" fill="#2DD4BF"/>
+
+  <rect x="47" y="37" width="26" height="26" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="52" y1="58" x2="68" y2="42" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="52" y1="48" x2="58" y2="42" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="62" y1="58" x2="68" y2="52" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <rect x="75" y="37" width="26" height="26" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="80" y1="58" x2="96" y2="42" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="80" y1="48" x2="86" y2="42" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="90" y1="58" x2="96" y2="52" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <rect x="103" y="37" width="26" height="26" rx="3" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.8"/>
+  <circle cx="116" cy="50" r="6" fill="#2563EB" fill-opacity="0.55"/>
+  <circle cx="113" cy="47" r="2.2" fill="#FFFFFF"/>
+
+  <!-- Row 1 (y = 65): Masked #5, Visible #6 (Coral), Masked #7, Masked #8 -->
+  <rect x="19" y="65" width="26" height="26" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="24" y1="86" x2="40" y2="70" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="24" y1="76" x2="30" y2="70" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="34" y1="86" x2="40" y2="80" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <rect x="47" y="65" width="26" height="26" rx="3" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="52,85 60,71 68,85" fill="#E86F1A" fill-opacity="0.65"/>
+  <circle cx="60" cy="75" r="2.8" fill="#FDBA74"/>
+
+  <rect x="75" y="65" width="26" height="26" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="80" y1="86" x2="96" y2="70" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="80" y1="76" x2="86" y2="70" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="90" y1="86" x2="96" y2="80" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <rect x="103" y="65" width="26" height="26" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="108" y1="86" x2="124" y2="70" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="108" y1="76" x2="114" y2="70" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="118" y1="86" x2="124" y2="80" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <!-- Row 2 (y = 93): Masked #9, Masked #10, Visible #11 (Lavender), Masked #12 -->
+  <rect x="19" y="93" width="26" height="26" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="24" y1="114" x2="40" y2="98" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="24" y1="104" x2="30" y2="98" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="34" y1="114" x2="40" y2="108" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <rect x="47" y="93" width="26" height="26" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="52" y1="114" x2="68" y2="98" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="52" y1="104" x2="58" y2="98" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="62" y1="114" x2="68" y2="108" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <rect x="75" y="93" width="26" height="26" rx="3" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.8"/>
+  <ellipse cx="88" cy="106" rx="7" ry="4.5" transform="rotate(-25 88 106)" fill="#7A63A8" fill-opacity="0.65"/>
+  <circle cx="93" cy="112" r="2.8" fill="#B79CED"/>
+
+  <rect x="103" y="93" width="26" height="26" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="108" y1="114" x2="124" y2="98" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="108" y1="104" x2="114" y2="98" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="118" y1="114" x2="124" y2="108" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <!-- Row 3 (y = 121): Masked #13, Masked #14, Masked #15, Visible #16 (Teal) -> exact 1:1 with tokens 1,4,6,11,16! -->
+  <rect x="19" y="121" width="26" height="26" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="24" y1="142" x2="40" y2="126" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="24" y1="132" x2="30" y2="126" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="34" y1="142" x2="40" y2="136" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <rect x="47" y="121" width="26" height="26" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="52" y1="142" x2="68" y2="126" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="52" y1="132" x2="58" y2="126" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="62" y1="142" x2="68" y2="136" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <rect x="75" y="121" width="26" height="26" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="80" y1="142" x2="96" y2="126" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="80" y1="132" x2="86" y2="126" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="90" y1="142" x2="96" y2="136" stroke="#94A3B8" stroke-width="1.2"/>
+
+  <rect x="103" y="121" width="26" height="26" rx="3" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <circle cx="116" cy="134" r="5.5" fill="#0F766E" fill-opacity="0.65"/>
+
+  <!-- Grid Swatch Legend -->
+  <rect x="17" y="162" width="12" height="12" rx="2.5" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="34" y="172" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="start">Visible</text>
+
+  <rect x="77" y="162" width="12" height="12" rx="2.5" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.3"/>
+  <line x1="79" y1="172" x2="87" y2="164" stroke="#64748B" stroke-width="1.2"/>
+  <text x="94" y="172" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">Masked</text>
+
+  <!-- ==================== 2. MIDDLE: PATCH EMBEDDING BLOCK ==================== -->
+  <line x1="133" y1="92" x2="146" y2="92" stroke="#2563EB" stroke-width="1.9"/>
+  <polygon points="152,92 144.5,88 144.5,96" fill="#2563EB"/>
+
+  <rect x="153" y="62" width="68" height="60" rx="8" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.9"/>
+  <text x="187" y="84" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Patch</text>
+  <text x="187" y="99" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Embed</text>
+  <text x="187" y="114" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#2563EB" text-anchor="middle">Linear + PE</text>
+
+  <line x1="221" y1="92" x2="235" y2="92" stroke="#2563EB" stroke-width="1.9"/>
+  <polygon points="241,92 233.5,88 233.5,96" fill="#2563EB"/>
+
+  <!-- ==================== 3. RIGHT: TOKEN SEQUENCE PANEL ==================== -->
+  <rect x="242" y="18" width="186" height="166" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="335" y="36" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">Patch Token Sequence</text>
+
+  <!-- Token 0: [CLS] -->
+  <rect x="253" y="48" width="22" height="34" rx="5" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.7"/>
+  <text x="264" y="68.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#E86F1A" text-anchor="middle">C</text>
+  <circle cx="264" cy="95" r="7.5" fill="#FFFFFF" stroke="#E86F1A" stroke-width="1.3"/>
+  <text x="264" y="98.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#1E293B" text-anchor="middle">0</text>
+
+  <!-- Token 1: Patch 1 (Teal) -->
+  <rect x="281" y="48" width="22" height="34" rx="5" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.7"/>
+  <line x1="286" y1="57" x2="298" y2="57" stroke="#0F766E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="286" y1="65" x2="295" y2="65" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="286" y1="73" x2="298" y2="73" stroke="#0F766E" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="292" cy="95" r="7.5" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.3"/>
+  <text x="292" y="98.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#1E293B" text-anchor="middle">1</text>
+
+  <!-- Token 2: Patch 4 (Blue) -->
+  <rect x="309" y="48" width="22" height="34" rx="5" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.7"/>
+  <line x1="314" y1="57" x2="326" y2="57" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+  <line x1="314" y1="65" x2="326" y2="65" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+  <line x1="314" y1="73" x2="323" y2="73" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="320" cy="95" r="7.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.3"/>
+  <text x="320" y="98.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#1E293B" text-anchor="middle">4</text>
+
+  <!-- Token 3: Patch 6 (Coral) -->
+  <rect x="337" y="48" width="22" height="34" rx="5" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.7"/>
+  <line x1="342" y1="57" x2="354" y2="57" stroke="#E86F1A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="342" y1="65" x2="351" y2="65" stroke="#FDBA74" stroke-width="2" stroke-linecap="round"/>
+  <line x1="342" y1="73" x2="354" y2="73" stroke="#E86F1A" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="348" cy="95" r="7.5" fill="#FFFFFF" stroke="#E86F1A" stroke-width="1.3"/>
+  <text x="348" y="98.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#1E293B" text-anchor="middle">6</text>
+
+  <!-- Token 4: Patch 11 (Lavender) -->
+  <rect x="365" y="48" width="22" height="34" rx="5" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.7"/>
+  <line x1="370" y1="57" x2="382" y2="57" stroke="#7A63A8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="370" y1="65" x2="382" y2="65" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round"/>
+  <line x1="370" y1="73" x2="379" y2="73" stroke="#7A63A8" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="376" cy="95" r="7.5" fill="#FFFFFF" stroke="#7A63A8" stroke-width="1.3"/>
+  <text x="376" y="98.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#1E293B" text-anchor="middle">11</text>
+
+  <!-- Token 5: Patch 16 (Teal) -->
+  <rect x="393" y="48" width="22" height="34" rx="5" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.7"/>
+  <line x1="398" y1="57" x2="410" y2="57" stroke="#0F766E" stroke-width="2" stroke-linecap="round"/>
+  <line x1="398" y1="65" x2="407" y2="65" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="398" y1="73" x2="410" y2="73" stroke="#0F766E" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="404" cy="95" r="7.5" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.3"/>
+  <text x="404" y="98.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#1E293B" text-anchor="middle">16</text>
+
+  <text x="335" y="116" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#2563EB" text-anchor="middle">Visible Tokens + Pos. Index</text>
+
+  <!-- Subtle Divider -->
+  <line x1="254" y1="125" x2="416" y2="125" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="3,2"/>
+
+  <!-- Row 2: Masked / [M] Slots -->
+  <rect x="253" y="135" width="22" height="24" rx="5" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="264" y="150.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#64748B" text-anchor="middle">M</text>
+
+  <rect x="281" y="135" width="22" height="24" rx="5" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="292" y="150.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#64748B" text-anchor="middle">M</text>
+
+  <rect x="309" y="135" width="22" height="24" rx="5" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="320" y="150.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#64748B" text-anchor="middle">M</text>
+
+  <rect x="337" y="135" width="22" height="24" rx="5" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="348" y="150.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#64748B" text-anchor="middle">M</text>
+
+  <circle cx="370" cy="147" r="1.6" fill="#94A3B8"/>
+  <circle cx="377" cy="147" r="1.6" fill="#94A3B8"/>
+  <circle cx="384" cy="147" r="1.6" fill="#94A3B8"/>
+
+  <rect x="393" y="135" width="22" height="24" rx="5" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="404" y="150.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#64748B" text-anchor="middle">M</text>
+
+  <text x="335" y="175" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#64748B" text-anchor="middle">Masked Patches (Dropped / [M])</text>
+</svg>

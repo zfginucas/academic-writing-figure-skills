@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 166" width="240" height="166">
+  <!-- Back Card #3 (Lavender) -->
+  <rect x="44" y="12" width="182" height="104" rx="9" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.6"/>
+  <text x="182" y="25.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#7A63A8" text-anchor="middle">#3 · Plan</text>
+
+  <!-- Middle Card #2 (Teal) -->
+  <rect x="30" y="31" width="182" height="104" rx="9" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <text x="164" y="44.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#0F766E" text-anchor="middle">#2 · Search</text>
+
+  <!-- Front Hero Card #1 (Primary Cobalt) -->
+  <rect x="14" y="50" width="184" height="104" rx="9" fill="#E0ECFF" stroke="#2563EB" stroke-width="2.2"/>
+
+  <!-- Top pill row inside front card -->
+  <rect x="24" y="60" width="54" height="18" rx="9" fill="#2563EB"/>
+  <text x="51" y="72.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">SKILL</text>
+
+  <rect x="128" y="60" width="60" height="18" rx="9" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.2"/>
+  <circle cx="139" cy="69" r="3" fill="#0F766E"/>
+  <text x="164" y="72.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#0F766E" text-anchor="middle">Reuse</text>
+
+  <!-- Main Title & Subtitle -->
+  <text x="106" y="96" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Skill Library</text>
+  <text x="106" y="111" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Indexed · Composable</text>
+
+  <!-- Code / Procedure signature strip -->
+  <rect x="24" y="119" width="164" height="25" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <text x="106" y="135" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#2563EB" text-anchor="middle">def solve_skill(s): ...</text>
+</svg>

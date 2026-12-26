@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 205" width="450" height="205">
+  <!-- Input Token Embedding Strip -->
+  <rect x="16" y="58" width="32" height="84" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6"/>
+  <rect x="22" y="66" width="20" height="13" rx="3" fill="#CBD5E1" stroke="#64748B" stroke-width="1.0"/>
+  <rect x="22" y="84" width="20" height="13" rx="3" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.0"/>
+  <rect x="22" y="102" width="20" height="13" rx="3" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.0"/>
+  <rect x="22" y="120" width="20" height="13" rx="3" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.0"/>
+  <text x="32" y="159" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Token x</text>
+
+  <!-- Arrow: Token -> Router -->
+  <line x1="48" y1="100" x2="69" y2="100" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="76,100 68,96 68,104" fill="#475569"/>
+
+  <!-- Router / Sparse Top-k Gate Box -->
+  <rect x="76" y="36" width="96" height="128" rx="9" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.8"/>
+  <text x="124" y="55" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Router G(x)</text>
+  <text x="124" y="69" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Softmax Top-2</text>
+
+  <!-- Gating Probability Mini-Bars inside Router -->
+  <text x="86" y="91" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1E293B" text-anchor="start">E1</text>
+  <rect x="103" y="81" width="56" height="12" rx="3" fill="#2563EB"/>
+
+  <text x="86" y="110" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#64748B" text-anchor="start">E2</text>
+  <rect x="103" y="100" width="13" height="12" rx="3" fill="#CBD5E1"/>
+
+  <text x="86" y="129" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1E293B" text-anchor="start">E3</text>
+  <rect x="103" y="119" width="38" height="12" rx="3" fill="#2563EB"/>
+
+  <text x="86" y="148" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#64748B" text-anchor="start">E4</text>
+  <rect x="103" y="138" width="9" height="12" rx="3" fill="#CBD5E1"/>
+
+  <!-- Top-k Cut Threshold Line -->
+  <line x1="126" y1="77" x2="126" y2="155" stroke="#E86F1A" stroke-width="1.4" stroke-dasharray="3,2"/>
+
+  <!-- Routing Wires: Inactive (Dashed Muted) -->
+  <path d="M 172 106 C 198 106, 202 93, 234 93" fill="none" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <path d="M 172 144 C 198 144, 204 169, 234 169" fill="none" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="4,3"/>
+
+  <!-- Routing Wires: Active Top-2 (Bold Blue) -->
+  <path d="M 172 87 C 198 87, 202 55, 229 55" fill="none" stroke="#2563EB" stroke-width="2.0"/>
+  <polygon points="236,55 228,51 228,59" fill="#2563EB"/>
+
+  <path d="M 172 125 C 198 125, 202 131, 229 131" fill="none" stroke="#2563EB" stroke-width="2.0"/>
+  <polygon points="236,131 228,127 228,135" fill="#2563EB"/>
+
+  <!-- Centered Gating Weight Badges -->
+  <rect x="182" y="42" width="32" height="16" rx="4" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="198" y="54" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">0.62</text>
+
+  <rect x="182" y="136" width="32" height="16" rx="4" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="198" y="148" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">0.28</text>
+
+  <!-- Expert Bank Dashed Container -->
+  <rect x="224" y="12" width="122" height="180" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="285" y="29" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">FFN Experts (k=2)</text>
+
+  <!-- Expert 1 (Active) -->
+  <rect x="236" y="40" width="98" height="30" rx="7" fill="#E0ECFF" stroke="#2563EB" stroke-width="2.0"/>
+  <circle cx="246" cy="49" r="2.2" fill="#2563EB"/>
+  <circle cx="246" cy="55" r="2.2" fill="#2563EB"/>
+  <circle cx="246" cy="61" r="2.2" fill="#2563EB"/>
+  <circle cx="324" cy="49" r="2.2" fill="#2563EB"/>
+  <circle cx="324" cy="55" r="2.2" fill="#2563EB"/>
+  <circle cx="324" cy="61" r="2.2" fill="#2563EB"/>
+  <text x="285" y="59" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">Expert 1</text>
+
+  <!-- Expert 2 (Inactive) -->
+  <rect x="236" y="78" width="98" height="30" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3" stroke-dasharray="4,2"/>
+  <text x="285" y="97" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#94A3B8" text-anchor="middle">Expert 2</text>
+
+  <!-- Expert 3 (Active) -->
+  <rect x="236" y="116" width="98" height="30" rx="7" fill="#E0ECFF" stroke="#2563EB" stroke-width="2.0"/>
+  <circle cx="246" cy="125" r="2.2" fill="#2563EB"/>
+  <circle cx="246" cy="131" r="2.2" fill="#2563EB"/>
+  <circle cx="246" cy="137" r="2.2" fill="#2563EB"/>
+  <circle cx="324" cy="125" r="2.2" fill="#2563EB"/>
+  <circle cx="324" cy="131" r="2.2" fill="#2563EB"/>
+  <circle cx="324" cy="137" r="2.2" fill="#2563EB"/>
+  <text x="285" y="135" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">Expert 3</text>
+
+  <!-- Expert 4 (Inactive) -->
+  <rect x="236" y="154" width="98" height="30" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3" stroke-dasharray="4,2"/>
+  <text x="285" y="173" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#94A3B8" text-anchor="middle">Expert 4</text>
+
+  <!-- Merge Wires from Active Experts to Weighted Sum -->
+  <path d="M 334 55 L 368 55 Q 378 55 378 65 L 378 80" fill="none" stroke="#2563EB" stroke-width="2.0"/>
+  <polygon points="378,87 374,79 382,79" fill="#2563EB"/>
+
+  <path d="M 334 131 L 368 131 Q 378 131 378 121 L 378 120" fill="none" stroke="#2563EB" stroke-width="2.0"/>
+  <polygon points="378,113 374,121 382,121" fill="#2563EB"/>
+
+  <!-- Weighted Sum Circle (+) -->
+  <circle cx="378" cy="100" r="13" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.8"/>
+  <line x1="372" y1="100" x2="384" y2="100" stroke="#1E293B" stroke-width="2.0"/>
+  <line x1="378" y1="94" x2="378" y2="106" stroke="#1E293B" stroke-width="2.0"/>
+
+  <!-- Arrow: Sum -> Output -->
+  <line x1="391" y1="100" x2="401" y2="100" stroke="#0F766E" stroke-width="1.8"/>
+  <polygon points="408,100 400,96 400,104" fill="#0F766E"/>
+
+  <!-- Output Token Strip -->
+  <rect x="408" y="58" width="28" height="84" rx="6" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <rect x="413" y="66" width="18" height="13" rx="3" fill="#99F6E4" stroke="#0F766E" stroke-width="0.9"/>
+  <rect x="413" y="84" width="18" height="13" rx="3" fill="#BFDBFE" stroke="#2563EB" stroke-width="0.9"/>
+  <rect x="413" y="102" width="18" height="13" rx="3" fill="#99F6E4" stroke="#0F766E" stroke-width="0.9"/>
+  <rect x="413" y="120" width="18" height="13" rx="3" fill="#FED7AA" stroke="#E86F1A" stroke-width="0.9"/>
+  <text x="422" y="159" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Out y</text>
+</svg>

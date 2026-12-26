@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "derived_from": "408 top-conference PDFs (348 metadata-audited across 9 venues + 60 page-by-page visually audited ICML/OT/SSL/Bio-ML papers)",
+  "version": "3.0.0",
+  "derived_from": "430 curated top-conference & frontier tech-report PDFs (286 v1 overlap + 144 deep-audited 2024-2026 delta) + 60 page-by-page visually audited ICML/OT/SSL/Bio-ML papers",
   "venue_geometry": {
     "NeurIPS": {
       "columns": 1,
@@ -302,6 +302,83 @@
         "fire_orange": "#EA580C",
         "frozen_blue": "#2563EB",
         "train_loss_red": "#DC2626"
+      }
+    },
+    "style8_agent_loop_schematic": {
+      "name_zh": "智能体闭环、记忆与自演化流派 (Agent-Loop-Schematic)",
+      "target_venues": [
+        "ICLR",
+        "NeurIPS",
+        "ICML",
+        "ACL/EMNLP/COLM",
+        "AAAI/WWW",
+        "UIST/RSS",
+        "Frontier Agent Reports"
+      ],
+      "reference_papers": [
+        "Darwin Gödel Machine (ICLR26)",
+        "SEAL (MIT 2025)",
+        "Search-R1 (COLM25)",
+        "ADAS (ICLR25)",
+        "FLARE (EMNLP23)",
+        "HippoRAG (NeurIPS24)",
+        "Hyperagents (Meta 2026)",
+        "The AI Scientist (Sakana 2024)",
+        "AlphaEvolve (DeepMind 2025)"
+      ],
+      "colors": {
+        "canvas_neutral": "#F8F9FA",
+        "container_slate_bg": "#E6EBF0",
+        "border_slate": "#475569",
+        "policy_gold_fill": "#E8D47A",
+        "policy_lavender_fill": "#D8D8F8",
+        "param_coral_pill": "#F89B84",
+        "verifier_emerald": "#189858",
+        "verifier_mint_fill": "#A8D898",
+        "verifier_sage_fill": "#DCEFD3",
+        "tool_cobalt": "#3878E8",
+        "tool_sky_fill": "#B8D8E8",
+        "reflection_apricot_fill": "#FBE2D0",
+        "reflection_amber": "#F7CB73",
+        "alert_crimson": "#DC2626",
+        "ancestor_gray": "#CBD5E1",
+        "ink": "#1E293B"
+      }
+    },
+    "style9_frontier_techreport_scaling": {
+      "name_zh": "前沿大模型技术报告与缩放基准流派 (Frontier-TechReport-Scaling)",
+      "target_venues": [
+        "Frontier Lab TechReports",
+        "ICLR",
+        "NeurIPS",
+        "ICML",
+        "COLM"
+      ],
+      "reference_papers": [
+        "DeepSeek-V4 (DeepSeek 2026)",
+        "TTT-Discover (Stanford-NVIDIA 2026)",
+        "Kimi K3 (Moonshot 2026)",
+        "GLM-5 (Zhipu 2026)",
+        "MiniMax-01 (MiniMax 2025)",
+        "Meta-Harness (MIT-Stanford-Meta 2026)",
+        "IndexCache (Zhipu 2026)",
+        "Scaling Laws (OpenAI 2020)"
+      ],
+      "colors": {
+        "spotlight_cobalt": "#4F6EF7",
+        "spotlight_azure": "#1890FF",
+        "spotlight_vermilion": "#EC3B32",
+        "spotlight_coral": "#F25C44",
+        "tool_stack_sky": "#98C8F8",
+        "competitor_gray_ramp": [
+          "#64748B",
+          "#94A3B8",
+          "#CBD5E1",
+          "#E2E8F0"
+        ],
+        "savings_wedge_tint": "#DBEAFE",
+        "grid_hairline": "#E2E8F0",
+        "ink": "#1E293B"
       }
     }
   }

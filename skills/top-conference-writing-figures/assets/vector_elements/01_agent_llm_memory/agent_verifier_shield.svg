@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 160" width="256" height="160">
+  <!-- Incoming proposal arrow -->
+  <text x="36" y="64" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#475569" text-anchor="middle">Proposal</text>
+  <line x1="12" y1="76" x2="56" y2="76" stroke="#2563EB" stroke-width="2.0"/>
+  <polygon points="63,76 55,71.5 55,80.5" fill="#2563EB"/>
+
+  <!-- Center Verifier Shield -->
+  <path d="M 108 18 L 148 32 L 148 73 C 148 103 128 121 108 131 C 88 121 68 103 68 73 L 68 32 Z" fill="#E0ECFF" stroke="#2563EB" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M 108 25 L 141 37 L 141 72 C 141 97 124 113 108 122 C 92 113 75 97 75 72 L 75 37 Z" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" stroke-linejoin="round"/>
+
+  <text x="108" y="68" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Verifier</text>
+  <text x="108" y="84" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Guardrail</text>
+  <rect x="94" y="93" width="28" height="3.5" rx="1.7" fill="#2563EB"/>
+
+  <!-- Upper Pass Branch -->
+  <polyline points="148,60 160,48 172,48" fill="none" stroke="#0F766E" stroke-width="1.9"/>
+  <polygon points="178,48 170,43.5 170,52.5" fill="#0F766E"/>
+
+  <rect x="179" y="32" width="65" height="32" rx="8" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <circle cx="195" cy="48" r="8.5" fill="#0F766E"/>
+  <polyline points="190.8,48.2 193.8,51.2 199.6,44.8" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="223" y="51.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#0F766E" text-anchor="middle">Pass</text>
+
+  <!-- Lower Reject Branch -->
+  <polyline points="148,92 160,104 172,104" fill="none" stroke="#E86F1A" stroke-width="1.9"/>
+  <polygon points="178,104 170,99.5 170,108.5" fill="#E86F1A"/>
+
+  <rect x="179" y="88" width="65" height="32" rx="8" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.8"/>
+  <circle cx="195" cy="104" r="8.5" fill="#E86F1A"/>
+  <line x1="191.5" y1="100.5" x2="198.5" y2="107.5" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round"/>
+  <line x1="198.5" y1="100.5" x2="191.5" y2="107.5" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round"/>
+  <text x="224" y="107.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#C2410C" text-anchor="middle">Reject</text>
+
+  <!-- Bottom caption -->
+  <text x="108" y="148" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Formal / Label-Free Gate</text>
+</svg>

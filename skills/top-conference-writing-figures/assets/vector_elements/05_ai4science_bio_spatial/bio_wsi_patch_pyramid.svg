@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 180" width="284" height="180">
+  <!-- Soft frustum zoom cones behind planes (zero grid overlap) -->
+  <path d="M 96 82.7 L 123 82.7 L 186 114 L 42 114 Z" fill="#FFF7F0" stroke="none"/>
+  <path d="M 90 36 L 108 36 L 166 64 L 58 64 Z" fill="#EEF5FF" stroke="none"/>
+
+  <!-- Bottom Plane (40x High-Res Cellular Patches, closed path Z) -->
+  <path d="M 42 114 L 186 114 L 156 148 L 12 148 Z" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- 6x3 isometric patch grid on 40x plane -->
+  <line x1="32" y1="125.3" x2="176" y2="125.3" stroke="#7CC4B8" stroke-width="1.0"/>
+  <line x1="22" y1="136.7" x2="166" y2="136.7" stroke="#7CC4B8" stroke-width="1.0"/>
+  <line x1="66" y1="114" x2="36" y2="148" stroke="#7CC4B8" stroke-width="1.0"/>
+  <line x1="90" y1="114" x2="60" y2="148" stroke="#7CC4B8" stroke-width="1.0"/>
+  <line x1="114" y1="114" x2="84" y2="148" stroke="#7CC4B8" stroke-width="1.0"/>
+  <line x1="138" y1="114" x2="108" y2="148" stroke="#7CC4B8" stroke-width="1.0"/>
+  <line x1="162" y1="114" x2="132" y2="148" stroke="#7CC4B8" stroke-width="1.0"/>
+  <!-- Highlighted cellular patch + nuclei dots inside 40x plane (closed path Z) -->
+  <path d="M 80 125.3 L 104 125.3 L 94 136.7 L 70 136.7 Z" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="84" cy="129.8" r="2.1" fill="#7A63A8" stroke="none"/>
+  <circle cx="91.5" cy="132.0" r="1.9" fill="#E86F1A" stroke="none"/>
+  <circle cx="79.5" cy="133.6" r="1.7" fill="#0F766E" stroke="none"/>
+  <circle cx="113" cy="129.0" r="1.8" fill="#0F766E" stroke="none"/>
+  <circle cx="121" cy="132.2" r="2.0" fill="#7A63A8" stroke="none"/>
+  <circle cx="60" cy="131.0" r="1.8" fill="#0F766E" stroke="none"/>
+  <circle cx="136" cy="120.0" r="1.7" fill="#7A63A8" stroke="none"/>
+
+  <!-- Explicit dashed projection rays from 20x ROI front corners to 40x top corners -->
+  <path d="M 93.8 84.0 L 86.3 88.3 M 83.0 90.2 L 75.5 94.6 M 72.2 96.5 L 64.7 100.9 M 61.4 102.7 L 53.9 107.1 M 50.6 109.0 L 43.1 113.4 M 125.5 84.0 L 134.3 88.3 M 138.1 90.2 L 146.9 94.6 M 150.7 96.5 L 159.5 100.9 M 163.3 102.7 L 172.1 107.1 M 175.9 109.0 L 184.7 113.4" fill="none" stroke="#E86F1A" stroke-width="1.3" stroke-linecap="round"/>
+
+  <!-- Middle Plane (20x Mid-Res Region Tiles, closed path Z) -->
+  <path d="M 58 64 L 166 64 L 142 92 L 34 92 Z" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- 4x3 grid on 20x plane -->
+  <line x1="50" y1="73.3" x2="158" y2="73.3" stroke="#93C5FD" stroke-width="1.0"/>
+  <line x1="42" y1="82.7" x2="150" y2="82.7" stroke="#93C5FD" stroke-width="1.0"/>
+  <line x1="85" y1="64" x2="61" y2="92" stroke="#93C5FD" stroke-width="1.0"/>
+  <line x1="112" y1="64" x2="88" y2="92" stroke="#93C5FD" stroke-width="1.0"/>
+  <line x1="139" y1="64" x2="115" y2="92" stroke="#93C5FD" stroke-width="1.0"/>
+  <!-- Highlighted ROI tile on 20x plane (closed path Z) -->
+  <path d="M 104 73.3 L 131 73.3 L 123 82.7 L 96 82.7 Z" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.6" stroke-linejoin="round"/>
+
+  <!-- Explicit dashed projection rays from 5x ROI front corners to 20x top corners -->
+  <path d="M 88.7 37.1 L 83.0 42.2 M 80.4 44.4 L 74.6 49.4 M 72.1 51.7 L 66.3 56.7 M 63.8 59.0 L 58.6 63.4 M 110.3 37.1 L 118.4 41.0 M 121.9 42.7 L 130.0 46.6 M 133.5 48.3 L 141.6 52.2 M 145.1 53.9 L 153.2 57.8 M 156.7 59.5 L 164.8 63.4" fill="none" stroke="#2563EB" stroke-width="1.3" stroke-linecap="round"/>
+
+  <!-- Top Plane (5x Whole-Slide Tissue Thumbnail, closed path Z) -->
+  <path d="M 76 18 L 142 18 L 124 40 L 58 40 Z" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Stylized H&E tissue island silhouette inside 5x slide -->
+  <path d="M 75 34 C 73 25, 86 21, 103 22 C 119 23, 127 28, 120 35 C 113 38, 86 38, 75 34 Z" fill="#E3D7F4" stroke="#7A63A8" stroke-width="1.1"/>
+  <!-- Highlighted ROI box on 5x slide (closed path Z) -->
+  <path d="M 96 27 L 114 27 L 108 36 L 90 36 Z" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/>
+
+  <!-- Right-side magnification level explicit dashed leaders & pills -->
+  <path d="M 140 29 L 146 29 M 150 29 L 156 29 M 160 29 L 166 29 M 170 29 L 176 29 M 180 29 L 186 29 M 190 29 L 196 29" fill="none" stroke="#7A63A8" stroke-width="1.3" stroke-linecap="round"/>
+  <rect x="200" y="18" width="74" height="22" rx="7" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.5"/>
+  <text x="237" y="32.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="middle">5× WSI</text>
+
+  <path d="M 160 78 L 166 78 M 170 78 L 176 78 M 180 78 L 186 78 M 190 78 L 196 78" fill="none" stroke="#2563EB" stroke-width="1.3" stroke-linecap="round"/>
+  <rect x="200" y="67" width="74" height="22" rx="7" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="237" y="81.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="middle">20× Tiles</text>
+
+  <path d="M 176 131 L 182 131 M 186 131 L 192 131 M 195 131 L 198 131" fill="none" stroke="#0F766E" stroke-width="1.3" stroke-linecap="round"/>
+  <rect x="200" y="120" width="74" height="22" rx="7" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="237" y="134.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="middle">40× Patch</text>
+
+  <!-- Concise bottom caption -->
+  <text x="142" y="168" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="middle">WSI Multi-Scale Pyramid</text>
+</svg>

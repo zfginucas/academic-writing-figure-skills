@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 216" width="460" height="216">
+  <!-- Outer subtle frame -->
+  <rect x="6" y="6" width="448" height="204" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- ==================== 1. REAL OBSERVATION o_t ==================== -->
+  <rect x="14" y="76" width="56" height="56" rx="8" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.9"/>
+  <rect x="19" y="81" width="46" height="46" rx="4" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1"/>
+  <rect x="19" y="81" width="46" height="24" rx="3" fill="#E0ECFF"/>
+  <polygon points="19,127 32,105 52,105 65,127" fill="#CCF0E8"/>
+  <line x1="25" y1="116" x2="59" y2="116" stroke="#0F766E" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="42" y1="105" x2="42" y2="127" stroke="#0F766E" stroke-width="1" stroke-opacity="0.5"/>
+  <circle cx="42" cy="112" r="5" fill="#E86F1A"/>
+
+  <!-- Obs o_t (zero tspan) -->
+  <text x="55" y="148" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="end">Obs  o</text>
+  <text x="55.5" y="150.5" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1E293B" text-anchor="start">t</text>
+  <text x="42" y="163" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Real World</text>
+
+  <!-- Arrow o_t -> Encoder -->
+  <line x1="70" y1="104" x2="82" y2="104" stroke="#0F766E" stroke-width="1.8"/>
+  <polygon points="88,104 80.5,100 80.5,108" fill="#0F766E"/>
+
+  <!-- ==================== 2. ENCODER TRAPEZOID ==================== -->
+  <polygon points="88,78 134,88 134,120 88,130" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.9" stroke-linejoin="round"/>
+  <text x="110" y="108" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Enc</text>
+  <text x="111.5" y="148" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#475569" text-anchor="end">E</text>
+  <text x="112" y="150.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#475569" text-anchor="start">θ</text>
+
+  <!-- Arrow Encoder -> z_t -->
+  <line x1="134" y1="104" x2="158" y2="104" stroke="#2563EB" stroke-width="1.9"/>
+  <polygon points="164,104 156.5,100 156.5,108" fill="#2563EB"/>
+
+  <!-- ==================== 3. LATENT IMAGINATION CONTAINER ==================== -->
+  <rect x="152" y="24" width="294" height="176" rx="10" fill="#F8FAFC" stroke="#7A63A8" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <!-- Header Pill -->
+  <rect x="210" y="13" width="178" height="22" rx="11" fill="#7A63A8"/>
+  <text x="299" y="27.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Latent Imagination Rollout</text>
+
+  <!-- ==================== LATENT STATE z_t ==================== -->
+  <rect x="166" y="80" width="48" height="48" rx="8" fill="#E0ECFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="191" y="100" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="end">z</text>
+  <text x="191.5" y="102.5" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#1E293B" text-anchor="start">t</text>
+  <rect x="174" y="111" width="7" height="9" rx="1.5" fill="#2563EB"/>
+  <rect x="183" y="111" width="7" height="9" rx="1.5" fill="#93C5FD"/>
+  <rect x="192" y="111" width="7" height="9" rx="1.5" fill="#0F766E"/>
+  <rect x="201" y="111" width="7" height="9" rx="1.5" fill="#60A5FA"/>
+
+  <!-- Arrow z_t -> f_phi 1 -->
+  <line x1="214" y1="104" x2="225" y2="104" stroke="#7A63A8" stroke-width="1.8"/>
+  <polygon points="231,104 224,100.2 224,107.8" fill="#7A63A8"/>
+
+  <!-- Dynamics Transition 1 (f_phi) -->
+  <rect x="232" y="89" width="30" height="30" rx="7" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.8"/>
+  <text x="246.5" y="107.5" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="end">f</text>
+  <text x="247" y="110" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1E293B" text-anchor="start">φ</text>
+
+  <!-- Arrow f_phi 1 -> z_{t+1} -->
+  <line x1="262" y1="104" x2="273" y2="104" stroke="#7A63A8" stroke-width="1.8"/>
+  <polygon points="279,104 272,100.2 272,107.8" fill="#7A63A8"/>
+
+  <!-- ==================== LATENT STATE z_{t+1} ==================== -->
+  <rect x="280" y="80" width="48" height="48" rx="8" fill="#E0ECFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="301" y="100" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E293B" text-anchor="end">z</text>
+  <text x="301.5" y="102.5" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1E293B" text-anchor="start">t+1</text>
+  <rect x="288" y="111" width="7" height="9" rx="1.5" fill="#93C5FD"/>
+  <rect x="297" y="111" width="7" height="9" rx="1.5" fill="#2563EB"/>
+  <rect x="306" y="111" width="7" height="9" rx="1.5" fill="#60A5FA"/>
+  <rect x="315" y="111" width="7" height="9" rx="1.5" fill="#0F766E"/>
+
+  <!-- Arrow z_{t+1} -> f_phi 2 -->
+  <line x1="328" y1="104" x2="339" y2="104" stroke="#7A63A8" stroke-width="1.8"/>
+  <polygon points="345,104 338,100.2 338,107.8" fill="#7A63A8"/>
+
+  <!-- Dynamics Transition 2 (f_phi) -->
+  <rect x="346" y="89" width="30" height="30" rx="7" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.8"/>
+  <text x="360.5" y="107.5" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="end">f</text>
+  <text x="361" y="110" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1E293B" text-anchor="start">φ</text>
+
+  <!-- Arrow f_phi 2 -> z_{t+2} -->
+  <line x1="376" y1="104" x2="387" y2="104" stroke="#7A63A8" stroke-width="1.8"/>
+  <polygon points="393,104 386,100.2 386,107.8" fill="#7A63A8"/>
+
+  <!-- ==================== LATENT STATE z_{t+2} ==================== -->
+  <rect x="394" y="80" width="44" height="48" rx="8" fill="#E0ECFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="413" y="100" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="end">z</text>
+  <text x="413.5" y="102.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#1E293B" text-anchor="start">t+2</text>
+  <rect x="401" y="111" width="6" height="9" rx="1.5" fill="#0F766E"/>
+  <rect x="409" y="111" width="6" height="9" rx="1.5" fill="#60A5FA"/>
+  <rect x="417" y="111" width="6" height="9" rx="1.5" fill="#2563EB"/>
+  <rect x="425" y="111" width="6" height="9" rx="1.5" fill="#93C5FD"/>
+
+  <!-- ==================== REWARD / VALUE PREDICTIONS ABOVE ==================== -->
+  <!-- Above z_{t+1} -->
+  <line x1="304" y1="80" x2="304" y2="69" stroke="#0F766E" stroke-width="1.6"/>
+  <polygon points="304,63 300.2,70 307.8,70" fill="#0F766E"/>
+  <rect x="281" y="43" width="46" height="20" rx="10" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="301" y="56.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="end">r̂</text>
+  <text x="301.5" y="59" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#1E293B" text-anchor="start">t+1</text>
+
+  <!-- Above z_{t+2} -->
+  <line x1="416" y1="80" x2="416" y2="69" stroke="#0F766E" stroke-width="1.6"/>
+  <polygon points="416,63 412.2,70 419.8,70" fill="#0F766E"/>
+  <rect x="393" y="43" width="46" height="20" rx="10" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="413" y="56.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="end">r̂</text>
+  <text x="413.5" y="59" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#1E293B" text-anchor="start">t+2</text>
+
+  <text x="218" y="56.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#0F766E" text-anchor="middle">Pred. Reward</text>
+
+  <!-- ==================== ACTION INPUTS BELOW (a_t, a_{t+1}) ==================== -->
+  <!-- Action a_t -->
+  <rect x="227" y="154" width="40" height="24" rx="12" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.7"/>
+  <text x="248" y="169" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="end">a</text>
+  <text x="248.5" y="171.5" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1E293B" text-anchor="start">t</text>
+  <line x1="247" y1="154" x2="247" y2="125" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="247,119 243,126.5 251,126.5" fill="#E86F1A"/>
+
+  <!-- Policy dashed arc z_t -> a_t -->
+  <path d="M 190 128 Q 190 166 221 166" fill="none" stroke="#E86F1A" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="227,166 220,162.5 220,169.5" fill="#E86F1A"/>
+  <text x="184" y="158" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#E86F1A" text-anchor="end">π</text>
+
+  <!-- Action a_{t+1} -->
+  <rect x="339" y="154" width="44" height="24" rx="12" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.7"/>
+  <text x="358" y="169" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="end">a</text>
+  <text x="358.5" y="171.5" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="bold" fill="#1E293B" text-anchor="start">t+1</text>
+  <line x1="361" y1="154" x2="361" y2="125" stroke="#E86F1A" stroke-width="1.8"/>
+  <polygon points="361,119 357,126.5 365,126.5" fill="#E86F1A"/>
+
+  <!-- Policy dashed arc z_{t+1} -> a_{t+1} -->
+  <path d="M 304 128 Q 304 166 333 166" fill="none" stroke="#E86F1A" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="339,166 332,162.5 332,169.5" fill="#E86F1A"/>
+  <text x="298" y="158" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#E86F1A" text-anchor="end">π</text>
+
+  <!-- Compact footer legend: World Dynamics  z_{t+1} = f_φ(z_t, a_t) (zero tspan, centered at cx=299) -->
+  <text x="309" y="193" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="end">World Dynamics  z</text>
+  <text x="309.5" y="195.5" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#475569" text-anchor="start">t+1</text>
+  <text x="322.5" y="193" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">= f</text>
+  <text x="334" y="195.5" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#475569" text-anchor="start">φ</text>
+  <text x="339.5" y="193" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">(z</text>
+  <text x="348" y="195.5" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#475569" text-anchor="start">t</text>
+  <text x="351.5" y="193" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">, a</text>
+  <text x="362" y="195.5" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#475569" text-anchor="start">t</text>
+  <text x="365.5" y="193" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">)</text>
+</svg>

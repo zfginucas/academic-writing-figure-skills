@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 152" width="232" height="152">
+  <!-- Outer terminal sandbox card -->
+  <rect x="12" y="12" width="208" height="128" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="2.0"/>
+
+  <!-- Dark flat editorial title bar -->
+  <path d="M 12 22 A 10 10 0 0 1 22 12 L 210 12 A 10 10 0 0 1 220 22 L 220 38 L 12 38 Z" fill="#1E293B"/>
+  <circle cx="26" cy="25" r="3.6" fill="#E86F1A"/>
+  <circle cx="38" cy="25" r="3.6" fill="#FBBF24"/>
+  <circle cx="50" cy="25" r="3.6" fill="#0F766E"/>
+  <text x="134" y="29" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Tool / Code Sandbox</text>
+
+  <!-- Command invocation line -->
+  <text x="24" y="58" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#2563EB" text-anchor="start">&gt;</text>
+  <text x="36" y="58" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1E293B" text-anchor="start">exec_tool(args)</text>
+
+  <!-- Execution pipeline badges -->
+  <rect x="24" y="68" width="68" height="20" rx="5" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.3"/>
+  <text x="58" y="81.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">CLI / API</text>
+
+  <line x1="92" y1="78" x2="106" y2="78" stroke="#64748B" stroke-width="1.6"/>
+  <polygon points="112,78 105,74 105,82" fill="#64748B"/>
+
+  <rect x="114" y="68" width="94" height="20" rx="5" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.3"/>
+  <text x="161" y="81.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#0F766E" text-anchor="middle">Exit 0 · JSON</text>
+
+  <!-- Structured observation box -->
+  <rect x="24" y="96" width="184" height="33" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="29" y="101" width="3.5" height="23" rx="1.7" fill="#0F766E"/>
+  <text x="39" y="109.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="start">obs: { status: &quot;ok&quot;, data: ... }</text>
+  <text x="39" y="122.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#0F766E" text-anchor="start">Return &#x2192; Agent State</text>
+</svg>

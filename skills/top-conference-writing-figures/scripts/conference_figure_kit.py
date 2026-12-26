@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
-"""Reusable Top-Tier Conference Figure & Diagram Kit (NeurIPS / ICML / ICLR / CVPR / ICCV / ECCV / MICCAI / AAAI / KDD).
+"""Reusable Top-Tier Conference Figure & Diagram Kit (NeurIPS / ICML / ICLR / CVPR / ICCV / ECCV / MICCAI / AAAI / KDD / ACL / COLM).
 
-Empirically calibrated from 348 accepted & award-winning conference PDFs (2022-2026).
+Empirically calibrated from 430 curated conference & frontier tech-report PDFs (286 v1 + 144 2024-2026 delta)
+plus 60 page-by-page visually audited ICML/OT/SSL/Bio-ML papers.
 
 Provides:
-  - Exact 1:1 column widths (inches) for all 9 flagship conferences (single-col & double-col spanning)
-  - 6 named conference visual style palettes loaded from assets/palettes/conference_palettes.json
+  - Exact 1:1 column widths (inches) for flagship conferences (single-col & double-col spanning)
+  - 9 named conference visual style palettes loaded from assets/palettes/conference_palettes.json (v3.0.0)
   - Standardized 300 DPI Matplotlib rcParams with TrueType vector font embedding (pdf.fonttype=42)
-  - Modular pastel architecture primitives: rounded module boxes, vertical dashed stage dividers,
-    Snowflake (frozen) / Fire (trainable) status badges, and explicit Legend boxes
-  - CV/Medical visual primitives: red/blue Zoom-in ROI inset callouts with leader lines
-  - Quantitative plot primitives: Small Multiples grids with single shared bottom legend,
-    28%-Curve + 70%-Grouped-Bar hybrids (with top numeric labels), and log-scale Pareto frontiers
+  - Style 2 modular pastel architecture primitives, Style 1 zoom insets, Style 4 scaling/Pareto helpers
+  - Style 7 zero-text-box geometric & statistical helpers (hyperspheres, OT couplings, dumbbells, aligned bars, CI forests)
+  - Style 8 Agent-Loop-Schematic primitives (role-coded nodes & inner/outer reflection arcs)
+  - Style 9 Frontier-TechReport-Scaling helper (one brand spotlight + stepped cool-gray competitor hero bars)
+  - Machine-readable 56-SVG vector element catalog loader
   - Dual vector PDF + 300 DPI PNG export helper
 """
 from __future__ import annotations
@@ -703,7 +704,161 @@ def plot_ci_forest(
 
 
 # ---------------------------------------------------------------------------
-# 6. Dual Vector PDF + 300 DPI PNG Export
+# 6. Style 8 & Style 9 Primitives + 56-SVG Vector Catalog Loader
+#    (Distilled from N = 144 2024-2026 Delta Audit & Frontier Lab TechReports)
+# ---------------------------------------------------------------------------
+def draw_agent_loop_node(
+    ax: plt.Axes,
+    x: float,
+    y: float,
+    w: float,
+    h: float,
+    label: str,
+    role: str = "policy",  # 'policy', 'verifier', 'tool', 'reflection', 'memory'
+    subtitle: str | None = None,
+    fontsize: float = 7.6,
+) -> FancyBboxPatch:
+    """Draw a Style 8 Agent-Loop-Schematic semantic node (clean slate border, zero drop shadows)."""
+    pal = STYLE_PALETTES.get("style8_agent_loop_schematic", {})
+    role_map = {
+        "policy":     (pal.get("policy_gold_fill", "#E8D47A"), "#9A7D1E"),
+        "verifier":   (pal.get("verifier_sage_fill", "#DCEFD3"), pal.get("verifier_emerald", "#189858")),
+        "tool":       (pal.get("tool_sky_fill", "#B8D8E8"), pal.get("tool_cobalt", "#3878E8")),
+        "reflection": (pal.get("reflection_apricot_fill", "#FBE2D0"), "#C26D2D"),
+        "memory":     (pal.get("container_slate_bg", "#E6EBF0"), pal.get("border_slate", "#475569")),
+    }
+    fc, ec = role_map.get(role, ("#F8F9FA", "#475569"))
+    box = FancyBboxPatch(
+        (x, y), w, h,
+        boxstyle="round,pad=0.01,rounding_size=0.028",
+        facecolor=fc, edgecolor=ec, linewidth=1.1, zorder=3,
+    )
+    ax.add_patch(box)
+    ink = pal.get("ink", "#1E293B")
+    if subtitle:
+        ax.text(x + w / 2, y + h * 0.63, label, ha="center", va="center",
+                fontsize=fontsize, fontweight="bold", color=ink, zorder=4)
+        ax.text(x + w / 2, y + h * 0.28, subtitle, ha="center", va="center",
+                fontsize=max(6.4, fontsize - 1.2), color="#475569", zorder=4)
+    else:
+        ax.text(x + w / 2, y + h / 2, label, ha="center", va="center",
+                fontsize=fontsize, fontweight="bold", color=ink, zorder=4)
+    return box
+
+
+def draw_reflection_arc(
+    ax: plt.Axes,
+    start: tuple[float, float],
+    end: tuple[float, float],
+    label: str | None = None,
+    outer: bool = True,
+    rad: float = 0.32,
+    color: str = "#475569",
+    fontsize: float = 6.8,
+) -> FancyArrowPatch:
+    """Draw a Style 8 curved inner-execution (solid) or outer-reflection/evolution (dashed) feedback arc."""
+    arr = FancyArrowPatch(
+        start, end,
+        connectionstyle=f"arc3,rad={rad}",
+        arrowstyle="-|>,head_length=4.5,head_width=2.6",
+        linestyle="--" if outer else "-",
+        linewidth=1.15,
+        color=color,
+        zorder=4,
+    )
+    ax.add_patch(arr)
+    if label:
+        mx = 0.5 * (start[0] + end[0])
+        my = 0.5 * (start[1] + end[1])
+        dx, dy = end[0] - start[0], end[1] - start[1]
+        # Perpendicular offset matching arc3 curvature direction
+        nx, ny = dy * rad * 0.52, -dx * rad * 0.52
+        ax.text(
+            mx + nx, my + ny, label,
+            ha="center", va="center", fontsize=fontsize, fontweight="bold", color=color,
+            bbox=dict(boxstyle="round,pad=0.18", facecolor="#FFFFFF", edgecolor=color, linewidth=0.7),
+            zorder=6,
+        )
+    return arr
+
+
+def plot_techreport_hero_bars(
+    ax: plt.Axes,
+    benchmarks: Sequence[str],
+    scores_by_model: dict[str, Sequence[float]],
+    ours_model: str,
+    spotlight_color: str | None = None,
+    hatch_ours: bool = True,
+    value_fmt: str = "{:.1f}",
+    ylabel: str = "Score (%)",
+) -> None:
+    """Plot a Style 9 Frontier-TechReport-Scaling grouped hero bar chart (1 spotlight accent + cool-gray field)."""
+    pal = STYLE_PALETTES.get("style9_frontier_techreport_scaling", {})
+    spot = spotlight_color or pal.get("spotlight_cobalt", "#4F6EF7")
+    grays = pal.get("competitor_gray_ramp", ["#64748B", "#94A3B8", "#CBD5E1", "#E2E8F0"])
+    models = list(scores_by_model.keys())
+    n_bench = len(benchmarks)
+    n_mod = len(models)
+    xs = np.arange(n_bench, dtype=float)
+    total_w = 0.78
+    bw = total_w / max(1, n_mod)
+
+    g_idx = 0
+    for m_i, m_name in enumerate(models):
+        vals = np.asarray(scores_by_model[m_name], dtype=float)
+        offs = xs - total_w / 2.0 + (m_i + 0.5) * bw
+        is_ours = (m_name == ours_model)
+        if is_ours:
+            bars = ax.bar(
+                offs, vals, width=bw * 0.90, color=spot,
+                edgecolor="#FFFFFF" if hatch_ours else "none",
+                hatch="///" if hatch_ours else None,
+                linewidth=0.4 if hatch_ours else 0.0,
+                label=m_name, zorder=4,
+            )
+            for b, v in zip(bars, vals):
+                ax.annotate(
+                    value_fmt.format(v),
+                    xy=(b.get_x() + b.get_width() / 2.0, v),
+                    xytext=(0, 2.2), textcoords="offset points",
+                    ha="center", va="bottom", fontsize=6.8, fontweight="bold", color=spot,
+                )
+        else:
+            col = grays[g_idx % len(grays)]
+            g_idx += 1
+            ax.bar(offs, vals, width=bw * 0.90, color=col, edgecolor="none", label=m_name, zorder=3)
+
+    ax.set_xticks(xs)
+    ax.set_xticklabels(benchmarks)
+    ax.set_ylabel(ylabel)
+    ax.set_ylim(0, max(float(np.max(v)) for v in scores_by_model.values()) * 1.16)
+    ax.grid(axis="y", alpha=0.55, zorder=0)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, 1.14), ncol=min(4, n_mod), frameon=False)
+
+
+def load_vector_element_catalog(family: str | None = None, style: str | None = None) -> list[dict[str, Any]]:
+    """Load the 56 live conference SVG primitives with resolved absolute file paths."""
+    svg_dir = pathlib.Path(__file__).resolve().parent.parent / "assets" / "vector_elements"
+    man_path = svg_dir / "elements_manifest.json"
+    if not man_path.exists():
+        return []
+    elements = json.loads(man_path.read_text(encoding="utf-8")).get("elements", [])
+    out: list[dict[str, Any]] = []
+    for el in elements:
+        if family and el.get("family") != family:
+            continue
+        if style and style.lower() not in str(el.get("style", "")).lower():
+            continue
+        rec = dict(el)
+        rec["abs_path"] = str(svg_dir / el["relative_path"])
+        out.append(rec)
+    return out
+
+
+# ---------------------------------------------------------------------------
+# 7. Dual Vector PDF + 300 DPI PNG Export
 # ---------------------------------------------------------------------------
 def save_conference_fig(fig: plt.Figure, out_stem: str | pathlib.Path, dpi: int = 300) -> tuple[pathlib.Path, pathlib.Path]:
     """Save both vector PDF (TrueType embedded) and 300 DPI PNG for mandatory visual QA."""

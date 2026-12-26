@@ -2,10 +2,13 @@
 name: nature-paper-writing
 description: >-
   Drafts, refactors, red-team audits, and compiles top-tier academic manuscripts and Supplementary
-  Information (Nature Methods, Nature Communications, Genome Biology, Cell Systems). Works across
-  Antigravity (AGY), Claude Code, and Codex. Use whenever writing a scientific paper, rewriting a
-  Results narrative, removing reviewer landmines, unifying terminology, building LaTeX/SI PDFs,
-  or verifying numeric parity against raw experimental JSONs (论文写作、顶刊精修、拆雷定稿、LaTeX排版).
+  Information (Nature, Cell, Science, Nature Methods, Nature Biotechnology, Nature Medicine, Nature
+  Communications, Genome Biology). Grounded in an empirical audit of N = 212 top-tier journal papers
+  and N = 642 cross-track journal-vs-conference comparisons. Works across Antigravity (AGY), Claude
+  Code, and Codex. Use whenever writing a scientific paper, rewriting a Results narrative, calibrating
+  venue-specific titles/abstracts/limitations, translating conference drafts to journals, removing
+  reviewer landmines, unifying terminology, building LaTeX/SI PDFs, or verifying numeric parity
+  against raw experimental JSONs (论文写作、顶刊精修、拆雷定稿、LaTeX排版、会议转期刊).
 ---
 
 # Top-Tier Scientific Paper Writing & Anti-Landmine Auditing (`nature-paper-writing`)
@@ -36,6 +39,10 @@ Turn raw experimental logs, JSON benchmarks, and method code into a cohesive, re
    - Freeze all experimental JSONs before editing prose. Never quote numbers from memory or chat summaries; dump exact numbers directly from raw JSONs via Python.
    - Run the red-team audit in [references/anti_landmine_checklist.md](./references/anti_landmine_checklist.md) to identify and neutralize any inflated superlatives, metric circularity, unequal controls, or missing caveats.
 2. **Narrative Architecture & Outline**:
+   - Calibrate target venue budgets, title colon rules, abstract move counts, and Limitations placement against [references/journal_empirical_benchmarks.md](./references/journal_empirical_benchmarks.md) (`N = 212` empirical audit across *Nature*, *Cell*, *Science*, *Nature Methods*, *Nature Communications*, and *Genome Biology*):
+     - **Title Colon Gradient**: Strip `Acronym:` colons before submitting to *Nature* (`0/28` research articles), *Science* (`0/8`), *Nature Biotechnology* (`0/10`), or *Nature Medicine* (`1/8`); keep `Acronym: subtitle` for *Genome Biology* (`81.8%`) and *Nature Methods* toolboxes (`42.4%`).
+     - **Venue Budgets & Page-1 Law**: Never place a Page-1 teaser figure in a published journal draft (`0.0%` across `T1–T3` journals); keep main tables to `0–1` (`70.8%` of journals have `0` main tables); compress *Cell* Summaries to `~150` words (`152.0` median) with a dedicated `Limitations of the study` section (`80.0%` dedicated), whereas *Nature*/*Nat. Methods*/*NC*/*GB* fold limitations into the final 1–2 paragraphs of Discussion (`56.8%–63.6%`).
+     - **Cross-Track Pivots**: When upgrading a NeurIPS/ICLR/CVPR/MICCAI paper to a top journal (or compressing a journal draft for a conference), follow the 5-gate translation checklists in [references/journal_vs_conference_translation.md](./references/journal_vs_conference_translation.md) (`N = 212` vs. `N = 430`).
    - Map all evidence onto a 4-pillar arc following [references/narrative_and_storytelling.md](./references/narrative_and_storytelling.md):
      - **Pillar 1 (Paradigm & Problem)**: Why static baselines / unanchored agents fail, and the core algorithmic mechanism.
      - **Pillar 2 (Controlled Head-to-Head & Orthogonal Proof)**: Controlled same-model / cross-harness / peer-agent gains + independent non-circular physical modality validation.
@@ -62,5 +69,6 @@ Turn raw experimental logs, JSON benchmarks, and method code into a cohesive, re
 - [ ] Every superlative (`#1 across all`, `doubles`, `always outperforms`) has been verified against raw JSONs and softened/qualified wherever an exception exists.
 - [ ] Non-spatial controls, historical cross-model baselines, and shared-GPU VRAM conditions are explicitly labeled in tables and footnotes.
 - [ ] Methods is complete and self-contained (~2,500–4,000 words for *Nature Communications* / *Genome Biology*) including statistical tests, multiple-testing corrections, hardware specs, and software versions.
+- [ ] Title colon usage, Abstract word count (`~205w` Nature/NC; `~150w` Cell; `~230w` GB), Main Table count (`0–1`), and Limitations placement match the empirical venue playbook in [references/journal_empirical_benchmarks.md](./references/journal_empirical_benchmarks.md).
 - [ ] `audit_manuscript_consistency.py` passes **100%** of checks (`failed = 0`).
 - [ ] Both Main PDF and SI PDF have been visually inspected page-by-page with 0 layout defects.

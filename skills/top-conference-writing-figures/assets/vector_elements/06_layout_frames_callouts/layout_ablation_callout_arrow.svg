@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="240" height="150">
+  <!-- Left Mini Quantitative Bar Comparison Frame -->
+  <rect x="10" y="12" width="102" height="126" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6"/>
+  <text x="61" y="29" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#475569" text-anchor="middle">Ablation Delta</text>
+  <!-- Dashed Reference Levels Drawn Behind Bars -->
+  <line x1="49" y1="74" x2="98" y2="74" stroke="#7A63A8" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <line x1="83" y1="42" x2="98" y2="42" stroke="#0F766E" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <!-- Chart Baseline -->
+  <line x1="20" y1="112" x2="102" y2="112" stroke="#64748B" stroke-width="1.4"/>
+  <!-- Baseline Bar -->
+  <rect x="27" y="74" width="22" height="38" rx="3" fill="#F3EEFA" stroke="#7A63A8" stroke-width="1.6"/>
+  <text x="38" y="126" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">Base</text>
+  <!-- Ours Bar (Cleanly Over Reference Line) -->
+  <rect x="61" y="42" width="22" height="70" rx="3" fill="#E0ECFF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="72" y="126" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#2563EB" text-anchor="middle">Ours</text>
+  <!-- Vertical Gain Arrow inside Chart -->
+  <line x1="94" y1="73" x2="94" y2="49" stroke="#0F766E" stroke-width="1.8"/>
+  <polygon points="90.5,50 94,43 97.5,50" fill="#0F766E"/>
+
+  <!-- Forked Callout Pointer Connectors -->
+  <line x1="112" y1="58" x2="121" y2="58" stroke="#2563EB" stroke-width="1.8"/>
+  <circle cx="112" cy="58" r="3" fill="#2563EB"/>
+  <path d="M 121 58 L 121 44 L 126 44" fill="none" stroke="#0F766E" stroke-width="1.6"/>
+  <polygon points="125,40.5 131,44 125,47.5" fill="#0F766E"/>
+  <path d="M 121 58 L 121 106 L 126 106" fill="none" stroke="#E86F1A" stroke-width="1.6"/>
+  <polygon points="125,102.5 131,106 125,109.5" fill="#E86F1A"/>
+
+  <!-- Top Metric Badge: +12.4% Accuracy Gain -->
+  <rect x="132" y="18" width="98" height="52" rx="8" fill="#E6F6F2" stroke="#0F766E" stroke-width="1.8"/>
+  <polygon points="145,41 150,32 155,41" fill="#0F766E"/>
+  <text x="187" y="42" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#0F766E" text-anchor="middle">+12.4%</text>
+  <text x="181" y="59" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Accuracy Gain</text>
+
+  <!-- Bottom Metric Badge: 3.2x Faster -->
+  <rect x="132" y="80" width="98" height="52" rx="8" fill="#FFF1E6" stroke="#E86F1A" stroke-width="1.8"/>
+  <!-- Fast Double-Chevron Icon Optically Paired with 3.2x -->
+  <polyline points="154,95 159,100 154,105" fill="none" stroke="#E86F1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="160,95 165,100 160,105" fill="none" stroke="#E86F1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="190" y="104" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#E86F1A" text-anchor="middle">3.2×</text>
+  <text x="181" y="121" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1E293B" text-anchor="middle">Faster Infer</text>
+</svg>
