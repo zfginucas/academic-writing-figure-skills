@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 110" width="120" height="110">
+  <path d="M18,34 L78,34 L78,94 L18,94 Z" fill="#DCE9F8" stroke="#4A7BB7" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M18,34 L42,14 L102,14 L78,34 Z" fill="#EDF4FC" stroke="#4A7BB7" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M78,34 L102,14 L102,74 L78,94 Z" fill="#BDD4EE" stroke="#4A7BB7" stroke-width="2" stroke-linejoin="round"/>
+  <text x="48" y="68" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1E293B" text-anchor="middle">H × W × C</text>
+</svg>

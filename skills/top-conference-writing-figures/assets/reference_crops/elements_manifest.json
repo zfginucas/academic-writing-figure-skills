@@ -1,0 +1,522 @@
+[
+  {
+    "category": "01_teasers",
+    "filename": "CVPR2025_VGGT_FullWidthTeaser.png",
+    "relative_path": "analysis/figure_elements_library/01_teasers/CVPR2025_VGGT_FullWidthTeaser.png",
+    "venue_tag": "CVPR 2025 Best Paper",
+    "page": 1,
+    "width_px": 1534,
+    "height_px": 453,
+    "aspect_ratio": 3.39,
+    "dominant_hex_palette": [
+      "#615B56",
+      "#CECEC1",
+      "#3A3D39",
+      "#1F2124",
+      "#49534A",
+      "#FFEC6C"
+    ],
+    "design_role_zh": "双栏全宽首页 Teaser（多任务统一输入输出）",
+    "key_elements_zh": "左右简洁数据流箭头、中间扁平圆角模型盒、右侧多模态 3D 输出缩略阵列、无多余边框"
+  },
+  {
+    "category": "01_teasers",
+    "filename": "CVPR2026_D4RT_RightColCompactTeaser.png",
+    "relative_path": "analysis/figure_elements_library/01_teasers/CVPR2026_D4RT_RightColCompactTeaser.png",
+    "venue_tag": "CVPR 2026 Best Paper",
+    "page": 1,
+    "width_px": 751,
+    "height_px": 494,
+    "aspect_ratio": 1.52,
+    "dominant_hex_palette": [
+      "#FFF9E7",
+      "#5983D1",
+      "#485566",
+      "#BFB3AC",
+      "#8AA4CB",
+      "#826C6D"
+    ],
+    "design_role_zh": "双栏右半栏紧凑 Teaser（与 Abstract 并排省版面）",
+    "key_elements_zh": "极简 Encoder-Decoder 圆角双框 + 扇形输出卡片 + 行内小图标对应 Caption 符号"
+  },
+  {
+    "category": "01_teasers",
+    "filename": "ICCV2025_BrickGPT_MultiRowTeaser.png",
+    "relative_path": "analysis/figure_elements_library/01_teasers/ICCV2025_BrickGPT_MultiRowTeaser.png",
+    "venue_tag": "ICCV 2025 Marr Prize",
+    "page": 1,
+    "width_px": 1542,
+    "height_px": 607,
+    "aspect_ratio": 2.54,
+    "dominant_hex_palette": [
+      "#A4A54C",
+      "#A6A492",
+      "#7C6452",
+      "#B6AD78",
+      "#3F383F",
+      "#898670"
+    ],
+    "design_role_zh": "多行结构化 Teaser（浅灰容器+流程+结果图库+实物对照）",
+    "key_elements_zh": "浅灰无边界底衬、顶部细线标题条、虚拟渲染与真实照片对照，背景极度克制以突出主体色彩"
+  },
+  {
+    "category": "01_teasers",
+    "filename": "CVPR2024_MipSplatting_HybridPhysicsZoomTeaser.png",
+    "relative_path": "analysis/figure_elements_library/01_teasers/CVPR2024_MipSplatting_HybridPhysicsZoomTeaser.png",
+    "venue_tag": "CVPR 2024 Best Student",
+    "page": 1,
+    "width_px": 1540,
+    "height_px": 765,
+    "aspect_ratio": 2.01,
+    "dominant_hex_palette": [
+      "#A5AEB4",
+      "#6C705E",
+      "#969789",
+      "#404432",
+      "#1E2319",
+      "#535947"
+    ],
+    "design_role_zh": "2×2 原理+局部放大混合 Teaser（经典 Zoom-in Inset 标杆）",
+    "key_elements_zh": "上半区柔和粉蓝/粉橙几何投影原理图，下半区红/蓝高对比局部放大方框与指向伪影的精简箭头"
+  },
+  {
+    "category": "01_teasers",
+    "filename": "ICLR2026_DepthAnything3_CompositeHeroRadarTeaser.png",
+    "relative_path": "analysis/figure_elements_library/01_teasers/ICLR2026_DepthAnything3_CompositeHeroRadarTeaser.png",
+    "venue_tag": "ICLR 2026 Oral (bibo)",
+    "page": 1,
+    "width_px": 1212,
+    "height_px": 776,
+    "aspect_ratio": 1.56,
+    "dominant_hex_palette": [
+      "#A1B1BC",
+      "#747079",
+      "#F4CC94",
+      "#E1955A",
+      "#BDE3F3",
+      "#F8E2B2"
+    ],
+    "design_role_zh": "视觉 Hero + 水平柱状图 + 极坐标雷达图三合一首页 Teaser",
+    "key_elements_zh": "2025-2026 最新顶配范式：单图同时给出定性震撼效果与多基准定量领先证据，渐变胶囊标题盒"
+  },
+  {
+    "category": "01_teasers",
+    "filename": "NeurIPS2024_VAR_GalleryTeaser.png",
+    "relative_path": "analysis/figure_elements_library/01_teasers/NeurIPS2024_VAR_GalleryTeaser.png",
+    "venue_tag": "NeurIPS 2024 Best Paper",
+    "page": 1,
+    "width_px": 1238,
+    "height_px": 613,
+    "aspect_ratio": 2.02,
+    "dominant_hex_palette": [
+      "#4F7EAF",
+      "#7E9DB4",
+      "#A2BBC3",
+      "#3C3935",
+      "#252622",
+      "#D28574"
+    ],
+    "design_role_zh": "单栏顶置高密度视觉画廊 Teaser",
+    "key_elements_zh": "紧密无隙拼图网格（不同分辨率分层排布），紧贴作者与代码链接下方，位于 Abstract 之上"
+  },
+  {
+    "category": "02_paradigm_comparison",
+    "filename": "NeurIPS2023_DPO_ParadigmShift.png",
+    "relative_path": "analysis/figure_elements_library/02_paradigm_comparison/NeurIPS2023_DPO_ParadigmShift.png",
+    "venue_tag": "NeurIPS 2023 Runner-Up",
+    "page": 2,
+    "width_px": 1241,
+    "height_px": 455,
+    "aspect_ratio": 2.73,
+    "dominant_hex_palette": [
+      "#F3E4E6",
+      "#E2F2F3",
+      "#ABBABA",
+      "#D0C3BE",
+      "#B7A7A2",
+      "#D1DFE0"
+    ],
+    "design_role_zh": "经典左右范式对比图（旧范式复杂两阶段 vs 新范式一步简化）",
+    "key_elements_zh": "浅紫灰(RLHF)与清冷冰蓝(DPO)双圆角大卡片对比、极简文本标签+色块步骤条、一图看懂贡献"
+  },
+  {
+    "category": "02_paradigm_comparison",
+    "filename": "ICLR2025_AlphaEdit_ProblemMechanismAndRadar.png",
+    "relative_path": "analysis/figure_elements_library/02_paradigm_comparison/ICLR2025_AlphaEdit_ProblemMechanismAndRadar.png",
+    "venue_tag": "ICLR 2025 Outstanding",
+    "page": 2,
+    "width_px": 1230,
+    "height_px": 835,
+    "aspect_ratio": 1.47,
+    "dominant_hex_palette": [
+      "#6E68B4",
+      "#918FA2",
+      "#B6D8D7",
+      "#AF98A7",
+      "#AEB0BD",
+      "#DCEEEC"
+    ],
+    "design_role_zh": "双栏 minipage 并排组合（左侧几何/分布机理 + 右侧雷达性能图）",
+    "key_elements_zh": "公式+零空间投影示意+降维散点偏移+具体失败文本案例+(Fig 2)半圆/极坐标雷达图紧凑联排"
+  },
+  {
+    "category": "02_paradigm_comparison",
+    "filename": "ICLR2026_BioXBridge_3WayParadigm.png",
+    "relative_path": "analysis/figure_elements_library/02_paradigm_comparison/ICLR2026_BioXBridge_3WayParadigm.png",
+    "venue_tag": "ICLR 2026 Oral BioMed (bibo)",
+    "page": 2,
+    "width_px": 1238,
+    "height_px": 333,
+    "aspect_ratio": 3.72,
+    "dominant_hex_palette": [
+      "#F6DBFF",
+      "#DAF0FF",
+      "#B8ACB6",
+      "#A59BA1",
+      "#888D93",
+      "#E3D5EB"
+    ],
+    "design_role_zh": "三列横向跨模态范式对比（a 传统翻译 / b 蒸馏 / c 本文桥接）",
+    "key_elements_zh": "莫兰迪紫/粉/绿层堆叠网络块、冻结锁/雪花语义、红色虚线表示损失回传，横向阅读极流畅"
+  },
+  {
+    "category": "03_system_architectures",
+    "filename": "CVPR2023_UniAD_ModularPipeline.png",
+    "relative_path": "analysis/figure_elements_library/03_system_architectures/CVPR2023_UniAD_ModularPipeline.png",
+    "venue_tag": "CVPR 2023 Best Paper",
+    "page": 3,
+    "width_px": 1542,
+    "height_px": 484,
+    "aspect_ratio": 3.19,
+    "dominant_hex_palette": [
+      "#8E9AA0",
+      "#9FC3BD",
+      "#6A787F",
+      "#BF7E88",
+      "#D2E0E0",
+      "#9BABAE"
+    ],
+    "design_role_zh": "复杂多模块端到端架构图终极教科书（UniAD）",
+    "key_elements_zh": "垂直虚线划分四阶段(Backbone|Perception|Prediction|Planning)、低饱和语义色模块、圆形 Query 徽章"
+  },
+  {
+    "category": "03_system_architectures",
+    "filename": "ICCV2023_ControlNet_MinimalBlock.png",
+    "relative_path": "analysis/figure_elements_library/03_system_architectures/ICCV2023_ControlNet_MinimalBlock.png",
+    "venue_tag": "ICCV 2023 Marr Prize",
+    "page": 3,
+    "width_px": 746,
+    "height_px": 649,
+    "aspect_ratio": 1.15,
+    "dominant_hex_palette": [
+      "#DBEDF2",
+      "#A9C5CC"
+    ],
+    "design_role_zh": "极简双栏单列核心模块对照图（Locked vs Trainable + Zero Conv）",
+    "key_elements_zh": "纯白+淡蓝+淡绿三色极简方框、清晰数学变量 x/y/c 与圆圈加号、零视觉噪声"
+  },
+  {
+    "category": "03_system_architectures",
+    "filename": "AAAI2026_ReconVLA_ArchWithLegendBox.png",
+    "relative_path": "analysis/figure_elements_library/03_system_architectures/AAAI2026_ReconVLA_ArchWithLegendBox.png",
+    "venue_tag": "AAAI 2026 Outstanding",
+    "page": 3,
+    "width_px": 1569,
+    "height_px": 867,
+    "aspect_ratio": 1.81,
+    "dominant_hex_palette": [
+      "#D6E4EB",
+      "#B1C0BC",
+      "#F2E8DC",
+      "#FBF4EB"
+    ],
+    "design_role_zh": "带显式图例框的现代架构图（雪花冻结/火焰可训/Token色标）",
+    "key_elements_zh": "虚线区隔双子系统 + 右下角独立图例盒统一定义火焰(Trainable)/雪花(Frozen)/各类 Token 色块"
+  },
+  {
+    "category": "03_system_architectures",
+    "filename": "Bibo_HEXST_SpatialTranscriptomicsArch.png",
+    "relative_path": "analysis/figure_elements_library/03_system_architectures/Bibo_HEXST_SpatialTranscriptomicsArch.png",
+    "venue_tag": "Spatial Transcriptomics 2026 (bibo)",
+    "page": 3,
+    "width_px": 1514,
+    "height_px": 765,
+    "aspect_ratio": 1.98,
+    "dominant_hex_palette": [
+      "#8A799E",
+      "#75648F",
+      "#9F8BAC"
+    ],
+    "design_role_zh": "空间转录组+病理切片全宽方法框架图（本课题组高度相关）",
+    "key_elements_zh": "WSI病理图→六边形Spot切块→多阶段分层Transformer→右侧局部放大Attention子图与基因对齐分支"
+  },
+  {
+    "category": "03_system_architectures",
+    "filename": "AAAI2024_GxVAEs_BioJointVAE.png",
+    "relative_path": "analysis/figure_elements_library/03_system_architectures/AAAI2024_GxVAEs_BioJointVAE.png",
+    "venue_tag": "AAAI 2024 Outstanding",
+    "page": 3,
+    "width_px": 1570,
+    "height_px": 1049,
+    "aspect_ratio": 1.5,
+    "dominant_hex_palette": [
+      "#D6E6E4",
+      "#BAAFAD",
+      "#D7C6C4"
+    ],
+    "design_role_zh": "生物基因表达谱+联合 VAE 多阶段系统框图（实/虚线区分训练与推理）",
+    "key_elements_zh": "用细灰框分区 (a)(b)(c)(d)，浅蓝/浅灰梯形编解码器，右下角箭头图例清晰区分 Training vs Test phase"
+  },
+  {
+    "category": "03_system_architectures",
+    "filename": "MICCAI2023_M3D_NCA_CompactMedicalArch.png",
+    "relative_path": "analysis/figure_elements_library/03_system_architectures/MICCAI2023_M3D_NCA_CompactMedicalArch.png",
+    "venue_tag": "MICCAI 2023 Impact Best",
+    "page": 3,
+    "width_px": 919,
+    "height_px": 812,
+    "aspect_ratio": 1.13,
+    "dominant_hex_palette": [
+      "#F1EAFF",
+      "#D3CEDC",
+      "#B6ABCC",
+      "#918C95",
+      "#C3BCD0",
+      "#1C1B19"
+    ],
+    "design_role_zh": "紧凑 LNCS 8页制医学 3D 分割架构图（实图+微结构放大+训练策略）",
+    "key_elements_zh": "上层真实 CT 切片多尺度金字塔流程 + 下层并排放置局部网络单元展开图与 Batch Duplication 示意图"
+  },
+  {
+    "category": "03_system_architectures",
+    "filename": "KDD2024_CAT_TensorArch.png",
+    "relative_path": "analysis/figure_elements_library/03_system_architectures/KDD2024_CAT_TensorArch.png",
+    "venue_tag": "KDD 2024 Best Paper",
+    "page": 3,
+    "width_px": 1574,
+    "height_px": 630,
+    "aspect_ratio": 2.5,
+    "dominant_hex_palette": [
+      "#E7B49E",
+      "#716C69",
+      "#7F8B96",
+      "#FCE7A0",
+      "#BDA394",
+      "#D2C8C5"
+    ],
+    "design_role_zh": "含 3D 张量分解图标的清晰数学模型架构图",
+    "key_elements_zh": "淡蓝编码器→绿色潜向量→虚线内 1st/2nd order 3D 张量核心切片，数学符号与图形一一对应"
+  },
+  {
+    "category": "04_scaling_and_quantitative_plots",
+    "filename": "NeurIPS2025_1000LayerRL_SmallMultiples.png",
+    "relative_path": "analysis/figure_elements_library/04_scaling_and_quantitative_plots/NeurIPS2025_1000LayerRL_SmallMultiples.png",
+    "venue_tag": "NeurIPS 2025 Best Paper",
+    "page": 2,
+    "width_px": 1217,
+    "height_px": 710,
+    "aspect_ratio": 1.71,
+    "dominant_hex_palette": [
+      "#B4C3CE",
+      "#557EA8",
+      "#1A467F",
+      "#79A4C7",
+      "#BED5E4",
+      "#D8E6F1"
+    ],
+    "design_role_zh": "2×5 小倍图网格（Small Multiples）+ 底部共享图例 + 渐变色阶",
+    "key_elements_zh": "去顶右边框(despine)、同源色阶梯度映射深度(4→64)、半透明置信区间带、全局唯一底置图例省空间"
+  },
+  {
+    "category": "04_scaling_and_quantitative_plots",
+    "filename": "ICML2026_FlexibilityTrap_CurvePlusGroupedBars.png",
+    "relative_path": "analysis/figure_elements_library/04_scaling_and_quantitative_plots/ICML2026_FlexibilityTrap_CurvePlusGroupedBars.png",
+    "venue_tag": "ICML 2026 Outstanding",
+    "page": 2,
+    "width_px": 1519,
+    "height_px": 561,
+    "aspect_ratio": 2.71,
+    "dominant_hex_palette": [
+      "#FD8010",
+      "#999EA3",
+      "#2873BF",
+      "#B3C5D9",
+      "#757F88",
+      "#E57816"
+    ],
+    "design_role_zh": "双栏跨列黄金组合：左折线趋势(28%) + 右多基准柱状图(70%)",
+    "key_elements_zh": "柱顶精确标数值、本文方法使用高辨识暖橙红(JustGRPO)对比冷色系基线、网格虚线极淡"
+  },
+  {
+    "category": "04_scaling_and_quantitative_plots",
+    "filename": "ICLR2026_AgentGymRL_BarsPlusPareto.png",
+    "relative_path": "analysis/figure_elements_library/04_scaling_and_quantitative_plots/ICLR2026_AgentGymRL_BarsPlusPareto.png",
+    "venue_tag": "ICLR 2026 Oral (bibo)",
+    "page": 2,
+    "width_px": 1237,
+    "height_px": 580,
+    "aspect_ratio": 2.13,
+    "dominant_hex_palette": [
+      "#B1B6BD",
+      "#C1C6D4",
+      "#9EA2C9",
+      "#948FAE",
+      "#FBF3E1",
+      "#DEB89E"
+    ],
+    "design_role_zh": "多任务分组柱状图 + 对数参数量 Pareto 前沿散点图联排",
+    "key_elements_zh": "左图精细模型分组柱对比，右图用星标+虚线前沿包络线凸显“以小博大”的开源模型性价比"
+  },
+  {
+    "category": "05_ai4science_bio_spatial",
+    "filename": "NeurIPS2026_MOVEBENCH_NatureComposite.png",
+    "relative_path": "analysis/figure_elements_library/05_ai4science_bio_spatial/NeurIPS2026_MOVEBENCH_NatureComposite.png",
+    "venue_tag": "NeurIPS 2026 Best (Datasets)",
+    "page": 2,
+    "width_px": 1239,
+    "height_px": 1418,
+    "aspect_ratio": 0.87,
+    "dominant_hex_palette": [
+      "#9399A6",
+      "#DFEEEC",
+      "#C29AAA",
+      "#BDDDD2",
+      "#D2BBAD",
+      "#77567A"
+    ],
+    "design_role_zh": "Nature 级 6 面板复合图 A-F（地图+环境变量栈+比例尺放大+点域图）",
+    "key_elements_zh": "粗黑无衬线大写面板标号 A-F、跨尺度比例尺标条、配色统一贯穿地图/物种小图/极坐标与对数范围图"
+  },
+  {
+    "category": "05_ai4science_bio_spatial",
+    "filename": "CVPR2024_BioCLIP_TaxonomyRibbon.png",
+    "relative_path": "analysis/figure_elements_library/05_ai4science_bio_spatial/CVPR2024_BioCLIP_TaxonomyRibbon.png",
+    "venue_tag": "CVPR 2024 Best Student",
+    "page": 2,
+    "width_px": 1541,
+    "height_px": 469,
+    "aspect_ratio": 3.29,
+    "dominant_hex_palette": [
+      "#5B8842",
+      "#577037",
+      "#34461B",
+      "#7AA36C",
+      "#DEA664",
+      "#BFBDB2"
+    ],
+    "design_role_zh": "生物学分类层级色带 + 对比矩阵 + 实物物种双联图",
+    "key_elements_zh": "用 7 级柔和色块色带直白编码 Kingdom→Species 层级结构，直观解释层级对比目标"
+  },
+  {
+    "category": "05_ai4science_bio_spatial",
+    "filename": "Bibo_HESCAPE_CompactBioContrastiveTeaser.png",
+    "relative_path": "analysis/figure_elements_library/05_ai4science_bio_spatial/Bibo_HESCAPE_CompactBioContrastiveTeaser.png",
+    "venue_tag": "Spatial Bio Benchmark 2025 (bibo)",
+    "page": 1,
+    "width_px": 750,
+    "height_px": 683,
+    "aspect_ratio": 1.1,
+    "dominant_hex_palette": [
+      "#9BBEF8",
+      "#586877",
+      "#F6CD8F",
+      "#3D3D51",
+      "#B69DA1",
+      "#9F417C"
+    ],
+    "design_role_zh": "右半栏紧凑生物跨模态基准示意图（空间组学+组织学）",
+    "key_elements_zh": "暖琥珀(基因表达) vs 冷蓝色(组织形态)双色编码模型列表 + 对比矩阵 + 下游双任务图标"
+  },
+  {
+    "category": "06_math_theory_and_algorithms",
+    "filename": "ICLR2026_PolyhedralTheory_4PanelVisual.png",
+    "relative_path": "analysis/figure_elements_library/06_math_theory_and_algorithms/ICLR2026_PolyhedralTheory_4PanelVisual.png",
+    "venue_tag": "ICLR 2026 Oral Theory (bibo)",
+    "page": 2,
+    "width_px": 1240,
+    "height_px": 605,
+    "aspect_ratio": 2.05,
+    "dominant_hex_palette": [
+      "#626DF9",
+      "#FF6792",
+      "#D4587B",
+      "#FF9C8A",
+      "#848E9C",
+      "#71C5CA"
+    ],
+    "design_role_zh": "纯数学理论可视化四连板（3D曲面→2D剖分→拓扑图→分布直方图）",
+    "key_elements_zh": "把抽象理论逐级具象化为 4 步递进小图，配色克制统一，配合下方双栏理论/实证对照结论"
+  },
+  {
+    "category": "06_math_theory_and_algorithms",
+    "filename": "ICML2023_WatermarkLLMs_AlgorithmBox.png",
+    "relative_path": "analysis/figure_elements_library/06_math_theory_and_algorithms/ICML2023_WatermarkLLMs_AlgorithmBox.png",
+    "venue_tag": "ICML 2023 Outstanding",
+    "page": 2,
+    "width_px": 734,
+    "height_px": 626,
+    "aspect_ratio": 1.17,
+    "dominant_hex_palette": [],
+    "design_role_zh": "ICML 单列标准伪代码算法框（Algorithm 1）",
+    "key_elements_zh": "三线表风格顶底横线、加粗关键字 Input/for/end for、精炼 4 行逻辑步骤，极易速读"
+  },
+  {
+    "category": "06_math_theory_and_algorithms",
+    "filename": "ECCV2026_HeatKernel_3StageManifoldStrip.png",
+    "relative_path": "analysis/figure_elements_library/06_math_theory_and_algorithms/ECCV2026_HeatKernel_3StageManifoldStrip.png",
+    "venue_tag": "ECCV 2026 Best Paper",
+    "page": 1,
+    "width_px": 1085,
+    "height_px": 357,
+    "aspect_ratio": 3.04,
+    "dominant_hex_palette": [
+      "#575053",
+      "#424449",
+      "#323034",
+      "#1B1E26",
+      "#5E6167",
+      "#899BB0"
+    ],
+    "design_role_zh": "三阶段几何流形→可微渲染→实物成品横幅图",
+    "key_elements_zh": "白底去框三联排，Caption 用斜体 Left / Right 快速导航三阶段，高级感极强"
+  },
+  {
+    "category": "07_master_tables",
+    "filename": "NeurIPS2022_EDM_DesignSpaceTable1.png",
+    "relative_path": "analysis/figure_elements_library/07_master_tables/NeurIPS2022_EDM_DesignSpaceTable1.png",
+    "venue_tag": "NeurIPS 2022 Outstanding",
+    "page": 3,
+    "width_px": 1239,
+    "height_px": 921,
+    "aspect_ratio": 1.35,
+    "dominant_hex_palette": [],
+    "design_role_zh": "设计空间统一解耦神表（EDM Table 1 — booktabs 标杆）",
+    "key_elements_zh": "零竖线 booktabs、粗体横向子模块分组、Ours 列淡淡灰底高亮、紧凑表底脚注说明"
+  },
+  {
+    "category": "07_master_tables",
+    "filename": "MICCAI2025_RadSeg_ParadigmCheckTable1.png",
+    "relative_path": "analysis/figure_elements_library/07_master_tables/MICCAI2025_RadSeg_ParadigmCheckTable1.png",
+    "venue_tag": "MICCAI 2025 Runner-Up",
+    "page": 3,
+    "width_px": 1086,
+    "height_px": 461,
+    "aspect_ratio": 2.36,
+    "dominant_hex_palette": [],
+    "design_role_zh": "紧凑范式对比打勾表（✓ 差异矩阵 + Ours 灰底高亮）",
+    "key_elements_zh": "在 8 页极限篇幅内用 6 行小表一秒交代与所有前人范式的核心能力差异"
+  },
+  {
+    "category": "07_master_tables",
+    "filename": "KDD2024_CAT_NotationTable1.png",
+    "relative_path": "analysis/figure_elements_library/07_master_tables/KDD2024_CAT_NotationTable1.png",
+    "venue_tag": "KDD 2024 Best Paper",
+    "page": 3,
+    "width_px": 690,
+    "height_px": 606,
+    "aspect_ratio": 1.14,
+    "dominant_hex_palette": [],
+    "design_role_zh": "规范数学符号速查表（Summary of Notations）",
+    "key_elements_zh": "针对多公式方法论文，用紧凑双列符号表大幅降低审稿人阅读心智负担"
+  }
+]

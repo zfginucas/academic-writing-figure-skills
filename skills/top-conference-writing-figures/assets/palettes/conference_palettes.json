@@ -1,0 +1,271 @@
+{
+  "version": "1.0.0",
+  "derived_from": "348 top-conference PDFs (50 award winners across 9 venues + 298 bibo papers incl. 224 ICLR 2026 Orals)",
+  "venue_geometry": {
+    "NeurIPS": {
+      "columns": 1,
+      "paper": "US Letter",
+      "single_col_in": 5.5,
+      "full_width_in": 5.5,
+      "body_pt": 10.0,
+      "main_page_limit": "9 pages + refs + checklist"
+    },
+    "ICLR": {
+      "columns": 1,
+      "paper": "US Letter",
+      "single_col_in": 5.5,
+      "full_width_in": 5.5,
+      "body_pt": 10.0,
+      "main_page_limit": "9-10 pages + refs + appendix"
+    },
+    "ICML": {
+      "columns": 2,
+      "paper": "US Letter",
+      "single_col_in": 3.25,
+      "full_width_in": 6.75,
+      "body_pt": 10.0,
+      "main_page_limit": "8 pages (9 camera-ready) + refs + impact"
+    },
+    "CVPR": {
+      "columns": 2,
+      "paper": "US Letter",
+      "single_col_in": 3.25,
+      "full_width_in": 6.875,
+      "body_pt": 10.0,
+      "main_page_limit": "8 pages + refs"
+    },
+    "ICCV": {
+      "columns": 2,
+      "paper": "US Letter",
+      "single_col_in": 3.25,
+      "full_width_in": 6.875,
+      "body_pt": 10.0,
+      "main_page_limit": "8 pages + refs"
+    },
+    "ECCV": {
+      "columns": 1,
+      "paper": "A4 (LNCS)",
+      "single_col_in": 4.8,
+      "full_width_in": 4.8,
+      "body_pt": 10.0,
+      "main_page_limit": "14 pages + refs"
+    },
+    "MICCAI": {
+      "columns": 1,
+      "paper": "A4 (LNCS)",
+      "single_col_in": 4.8,
+      "full_width_in": 4.8,
+      "body_pt": 10.0,
+      "main_page_limit": "8 pages + 2 pages refs"
+    },
+    "AAAI": {
+      "columns": 2,
+      "paper": "US Letter",
+      "single_col_in": 3.3,
+      "full_width_in": 6.975,
+      "body_pt": 10.0,
+      "main_page_limit": "7 pages + refs + checklist"
+    },
+    "KDD": {
+      "columns": 2,
+      "paper": "US Letter",
+      "single_col_in": 3.33,
+      "full_width_in": 7.0,
+      "body_pt": 9.0,
+      "main_page_limit": "8 pages review (12 total camera-ready)"
+    }
+  },
+  "styles": {
+    "style1_cv_visual_hero": {
+      "name_zh": "视觉冲击与局部放大流派 (CV-Visual-Hero)",
+      "target_venues": [
+        "CVPR",
+        "ICCV",
+        "ECCV",
+        "ICLR (Vision/3D)"
+      ],
+      "reference_papers": [
+        "VGGT (CVPR25 Best)",
+        "D4RT (CVPR26 Best)",
+        "BrickGPT (ICCV25 Marr)",
+        "Mip-Splatting (CVPR24 Student)",
+        "Depth Anything 3 (ICLR26 Oral)"
+      ],
+      "colors": {
+        "container_bg": "#F4F5F7",
+        "header_bar": "#E5E7EB",
+        "border": "#CBD5E1",
+        "ink": "#1E293B",
+        "zoom_red": "#DC2626",
+        "zoom_blue": "#2563EB",
+        "zoom_amber": "#D97706",
+        "accent_teal": "#0D9488",
+        "hero_pill_start": "#93C5FD",
+        "hero_pill_end": "#64748B"
+      }
+    },
+    "style2_modular_pastel_pipeline": {
+      "name_zh": "低饱和语义模块化架构流派 (Modular-Pastel-Pipeline)",
+      "target_venues": [
+        "CVPR",
+        "NeurIPS",
+        "ICLR",
+        "AAAI",
+        "KDD"
+      ],
+      "reference_papers": [
+        "UniAD (CVPR23 Best)",
+        "ControlNet (ICCV23 Marr)",
+        "ReconVLA (AAAI26 Outst.)",
+        "GxVAEs (AAAI24 Outst.)",
+        "CAT (KDD24 Best)",
+        "BioX-Bridge (ICLR26 Oral)"
+      ],
+      "colors": {
+        "module_blue_fill": "#DCE9F8",
+        "module_blue_edge": "#4A7BB7",
+        "module_lavender_fill": "#EAE3F7",
+        "module_lavender_edge": "#7A63A8",
+        "module_mint_fill": "#DCF2E9",
+        "module_mint_edge": "#3D9978",
+        "module_peach_fill": "#FDE8D7",
+        "module_peach_edge": "#D97B3E",
+        "module_rose_fill": "#FCE2E4",
+        "module_rose_edge": "#C95B67",
+        "stage_divider": "#94A3B8",
+        "frozen_blue": "#3B82F6",
+        "trainable_fire": "#EA580C",
+        "loss_arrow_red": "#DC2626",
+        "ink": "#1E293B"
+      }
+    },
+    "style3_paradigm_contrast_minimal": {
+      "name_zh": "双栏机理对照与数学直觉流派 (Paradigm-Contrast-Minimal)",
+      "target_venues": [
+        "NeurIPS",
+        "ICLR",
+        "ICML"
+      ],
+      "reference_papers": [
+        "DPO (NeurIPS23 RU)",
+        "AlphaEdit (ICLR25 Outst.)",
+        "Polyhedral Theory (ICLR26 Oral)",
+        "WatermarkLLMs (ICML23 Outst.)"
+      ],
+      "colors": {
+        "prior_panel_bg": "#F3ECF8",
+        "prior_accent": "#C95B67",
+        "ours_panel_bg": "#E4F1FA",
+        "ours_accent": "#2B6CB0",
+        "neutral_box": "#F8FAFC",
+        "math_purple": "#6D5BD0",
+        "math_teal": "#2C9AA0",
+        "math_coral": "#E06D53",
+        "ink": "#1E293B"
+      }
+    },
+    "style4_quantitative_scaling_grid": {
+      "name_zh": "高密度定量规律与前沿曲线流派 (Quantitative-Scaling-Grid)",
+      "target_venues": [
+        "NeurIPS",
+        "ICML",
+        "ICLR",
+        "KDD"
+      ],
+      "reference_papers": [
+        "1000-Layer RL (NeurIPS25 Best)",
+        "Flexibility Trap (ICML26 Outst.)",
+        "AgentGym-RL (ICLR26 Oral)",
+        "SCOPE (KDD26 Student)",
+        "EDM Table 1 (NeurIPS22 Outst.)"
+      ],
+      "colors": {
+        "ours_highlight": "#E86F1A",
+        "ours_alt_navy": "#1D4A82",
+        "baseline_cycle": [
+          "#3E74AA",
+          "#6B96C2",
+          "#9FB9D3",
+          "#7B95AF",
+          "#A8B5C2",
+          "#C5CED8"
+        ],
+        "depth_ramp": [
+          "#C6DBEF",
+          "#80B1D3",
+          "#4292C6",
+          "#2171B5",
+          "#084594"
+        ],
+        "pareto_envelope": "#475569",
+        "grid_hairline": "#E2E8F0",
+        "table_ours_tint": "#F1F5F9",
+        "ink": "#1E293B"
+      }
+    },
+    "style5_bio_spatial_scientific": {
+      "name_zh": "AI4Science / 空间组学 / 医学影像交叉流派 (Bio-Spatial-Scientific)",
+      "target_venues": [
+        "MICCAI",
+        "CVPR (Bio/Med)",
+        "NeurIPS (Datasets/AI4Sci)",
+        "AAAI (Bio)",
+        "ICLR (BioMed)"
+      ],
+      "reference_papers": [
+        "HEXST (Spatial 2026)",
+        "HESCAPE (Spatial Bio 2025)",
+        "BioCLIP (CVPR24 Student)",
+        "MOVEBENCH (NeurIPS26 Best)",
+        "M3D-NCA (MICCAI23 Impact)",
+        "RadSeg (MICCAI25 RU)"
+      ],
+      "colors": {
+        "gene_expr_amber": "#F2B866",
+        "gene_expr_edge": "#B7791F",
+        "histology_blue": "#8CB8F2",
+        "histology_edge": "#2B6CB0",
+        "spatial_purple": "#9E8AC2",
+        "cell_seg_teal": "#4A9A8E",
+        "taxonomy_ramp": [
+          "#D88C9A",
+          "#E2A878",
+          "#DCCA82",
+          "#8FB996",
+          "#6BA6C9",
+          "#7F7CAF",
+          "#B388EB"
+        ],
+        "scalebar_fg": "#FFFFFF",
+        "scalebar_bg": "#111827",
+        "ink": "#1E293B"
+      }
+    },
+    "style6_tight_budget_compact": {
+      "name_zh": "极限篇幅高信息密度流派 (Tight-Budget-Compact)",
+      "target_venues": [
+        "AAAI",
+        "MICCAI",
+        "KDD",
+        "ICML"
+      ],
+      "reference_papers": [
+        "ReconVLA (AAAI26)",
+        "GxVAEs (AAAI24)",
+        "RoCoSDF (MICCAI24)",
+        "RadSeg (MICCAI25)",
+        "CAT (KDD24)"
+      ],
+      "colors": {
+        "primary": "#2B5C8F",
+        "secondary": "#D96B27",
+        "tertiary": "#3B8C75",
+        "muted_bg": "#F5F7FA",
+        "table_shade": "#EEF2F7",
+        "check_green": "#15803D",
+        "cross_muted": "#94A3B8",
+        "ink": "#1E293B"
+      }
+    }
+  }
+}

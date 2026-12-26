@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 90" width="140" height="90">
+  <path d="M12,24 L128,10 L128,80 L12,66 Z" fill="#DCF2E9" stroke="#3D9978" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="74" y="49" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#1E293B" text-anchor="middle">Decoder</text>
+</svg>
