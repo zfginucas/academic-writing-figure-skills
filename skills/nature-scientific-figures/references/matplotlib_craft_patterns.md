@@ -1,56 +1,70 @@
-# Matplotlib Craft Patterns & Visual Bug Prevention
+# Matplotlib Craft Patterns & Visual Bug Prevention (CNS Print-Edition)
 
-Concrete code patterns distilled from debugging real 300 DPI multi-panel publication figures.
+Concrete, battle-tested code patterns distilled from debugging real 300 DPI *Nature* / *Cell* / *Genome Biology* multi-panel figures at exact `7.2 in` (`183 mm`) print width.
 
 ---
 
-## 1. Zero Missing-Glyph Warnings & Zero Raw Underscores
+## 1. Zero Missing-Glyph Warnings, Mathtext Compatibility & Zero Version Tags
 
-Never pass raw code identifiers or unsupported Arial Unicode symbols directly into Matplotlib strings:
+Never pass raw code identifiers, unsupported `\text{}` / `\le` mathtext tokens (which break older Matplotlib 3.x parsers!), unsupported Unicode glyphs, or internal engineering version tags into Matplotlib strings:
 
-| Buggy Pattern (Triggers Warnings or Looks Amateur) | Clean Publication Pattern |
+| Buggy / Amateur Pattern | Clean CNS Publication Pattern |
 | :--- | :--- |
-| `"Disjoint genes\n(A ∩ B = ∅)"` (Arial lacks `∅` $\to$ renders `□`!) | `"Disjoint genes\n" + r"($A \cap B = \emptyset$)"` |
+| `r"$R^2_{\mathrm{depth}} \le \tau$"` or `r"$N>50\text{K}$"` (fails on Matplotlib 3.8!) | `r"$R^2_{\mathrm{depth}} \leq \tau$"` and `r"$N > 50\mathrm{K}$"` |
+| `"Disjoint genes (A ∩ B = ∅)"` (missing `∅` $\to$ `□` box!) | `"Disjoint genes " + r"($A \cap B = \emptyset$)"` |
 | `"Clean protein & ρ_scale"` (raw underscore `_`) | `r"Clean protein & $\rho_{\mathrm{scale}}$"` |
-| `"Equal-k_sel official controls"` | `r"Equal-$k_{\mathrm{sel}}$ official controls"` |
-| `Peer_SpatialAgent_Qwen`, `Spatial_AnisoMod` on y-axis | Clean display names: `Peer SpatialAgent (Qwen4)`, `Spatial AnisoMod` |
+| `"Weickert-ATMS v5"`, `"Archival v4"`, `"Prune → v5"` | `"Weickert-ATMS"`, `"Weickert-ATMS+"`, `"− KME/SW2"` |
 
 ---
 
-## 2. Eliminating Legend & Annotation Overlaps Deterministically
+## 2. Exact Geometric Circles on Funkyheatmaps / Scorecards (Zero Stretched Ovals!)
 
-Never hope `loc="best"` will behave nicely across dense multi-panel grids. Use deterministic spatial budgeting:
+On non-square axes (e.g., `xlim(-0.2, 7.2)` × `ylim(12, -1.8)`), calling `Ellipse((x, y), width=r, height=r)` in data coordinates stretches bubbles into ugly horizontal ovals!
 
-1. **Bottom/top headroom trick for horizontal dot/dumbbell charts**:
-   Extend `ylim` by `1.3–1.6` empty rows (`ax.set_ylim(-1.55, n_rows - 0.35)`) and place a sleek horizontal 1-row legend (`loc="lower center", ncol=3, frameon=False`) directly inside the reserved empty band. **Guarantees 0% data occlusion.**
-2. **Shaded cliff annotations**:
-   When plotting high-y OOM `X` markers on log-scale runtime curves, place the warning label text block *below* the `X` markers and *above* the linear CPU curve inside the shaded zone—never at the same y-level as the markers.
-3. **Inline endpoint labels on paired slopegraphs**:
-   When multiple lines converge near the right edge, compute small vertical nudges (`dy = +0.006 / 0.0 / -0.006`) explicitly per series and place reference-line labels (e.g., peer agents) centered in open whitespace rather than stacked on top of left-axis numbers.
-4. **Bar value labels near `x = 0`**:
-   When plotting `0.00` horizontal bars or lollipops, add a `+0.035` offset from `x = 0` so the text never touches the y-axis spine.
-
----
-
-## 3. High-Density Scatter Plots Without Bloated 50 MB PDFs
-
-Spatial transcriptomics slides often have 50k–550k points. Plotting them as unrasterized vector circles creates 40–100 MB PDFs that freeze PDF viewers!
-
-**Fix**:
-- Always pass `rasterized=True` to high-point-count `ax.scatter(...)` calls while keeping all axes, scale bars, borders, titles, arrows, and legends **100% vector**.
-- On 500k+ cell panoramic panels, deterministically subsample display points (e.g., `rng = np.random.default_rng(42); idx = np.sort(rng.choice(N, 75000, replace=False))`) for the whole-slide overview, and plot the zoomed ROI at **native unsubsampled resolution** so every micro-anatomical boundary is razor sharp while keeping each figure PDF at ~1–2 MB.
-- Always **Hungarian-align** predicted domain IDs (`figure_kit.align_labels_hungarian(pred, gt)`) before mapping to `DOM_PAL` so identical biological compartments render in identical colors across ground truth and all compared methods!
-
----
-
-## 4. Dual Export & Mandatory Post-Render Visual Audit
-
-Always export **both** `.pdf` (vector text + rasterized dense scatters for LaTeX) and `.png` (300 DPI for direct vision inspection):
+**Deterministic Fix (`figure_kit.add_true_circle`)**: Compute physical inches-per-data-unit along X and Y from the exact axes fraction and `figsize`, then specify circle radii in physical inches (`0.025–0.070 in`):
 
 ```python
-save_dual(fig, figs_dir / "fig3_megascale_and_atlas")
+ax_w_in = ax_pos.width * fig.get_figwidth()
+ax_h_in = ax_pos.height * fig.get_figheight()
+in_per_x = ax_w_in / abs(xmax - xmin)
+in_per_y = ax_h_in / abs(ymax - ymin)
+ax.add_patch(Ellipse((xc, yc), width=2*r_in/in_per_x, height=2*r_in/in_per_y, ...))
 ```
 
-After running the script:
-1. Confirm **0 Matplotlib warnings** in stdout/stderr.
-2. Visually inspect **every single `.png`** at high resolution before proceeding to LaTeX compilation. Never assume a layout looks clean from coordinates alone!
+---
+
+## 3. Framed Zoomed ROIs & Avoiding Blank Tissue-Seam Traps
+
+1. **Restoring crisp black frames after `ax.axis("off")`**: Calling `ax.axis("off")` hides all 4 spines even if you later set `sp.set_visible(True)`! On zoomed ROI insets (`ax_roi`), explicitly call:
+   ```python
+   ax_roi.axis("on")
+   ax_roi.set_xticks([]); ax_roi.set_yticks([])
+   for sp in ax_roi.spines.values():
+       sp.set_visible(True); sp.set_edgecolor("#000000"); sp.set_linewidth(0.65)
+   ```
+2. **Never pick blind percentile ROIs without visual inspection**: Multi-piece slides (e.g., dual-section Visium HD LUAD) often have a blank white split near `x ∈ [45%, 55%]`! Always visually inspect every ROI crop at high resolution and verify it sits squarely inside dense, biologically informative tissue with zero empty seam.
+3. **Avoid crossing zoom lines over sibling panels**: Place the focal method panel immediately adjacent to its zoomed ROI (`GT | Comparator | Proposed → Zoom ROI`) so dashed black zoom lines connect directly without crossing another panel.
+4. **Laser-aligned horizontal baselines across multi-frame strips**: When placing `H&E` alongside scatter maps (`draw_he` + `draw_spatial`), pass `adjustable="box"` uniformly to EVERY frame (`ax.set_aspect("equal", adjustable="box")`) and match 1-line vs. 2-line titles across all frames so every title and top edge aligns on one straight horizontal line.
+
+---
+
+## 4. Eliminating Legend, Polyline & Annotation Collisions Deterministically
+
+1. **Unboxed legends (`frameon=False`) in guaranteed whitespace**: Never wrap legends in gray boxes. Place them in structurally empty pockets (`upper right` on short top bars, `center left` on right-clustered dumbbells, or extend `ylim` by `1.2–1.5` empty rows for a single-row bottom legend).
+2. **Zero zig-zag on mixed scaling curves**: On 2D log–log scaling landscapes, connect **only** the monotonic synthetic/subsampled ladder (`10K → 50K → 100K → 204K → 400K`) with a polyline; plot distinct native untiled mega-atlases (`339K OvCa`, `484K Liver`) as standalone star markers (`★`)!
+3. **Off-scale CI annotations on forest plots**: Never let off-scale text (`+0.06→`, `←-0.02`) sit directly on top of error-bar lines or collide with adjacent fold-enrichment labels; offset vertically (`±0.22`) into clean whitespace and widen `xlim` slightly.
+4. **Inline endpoint labels on slopegraphs**: Assign explicit vertical nudges (`dy_left`, `dy_right`) with thin `0.45 pt` leader hairlines whenever two methods share the same endpoint value.
+
+---
+
+## 5. High-Density Scatter Plots Without Bloated 50 MB PDFs
+
+- Always pass `rasterized=True` on scatter clouds with `>10k` points while keeping all text, axes, scale bars, borders, arrows, and legends **100% vector** (keeps full 6-panel figures to `0.4–2.2 MB` PDFs!).
+- Subsample panoramic 300k–500k overviews deterministically (`rng.choice(N, 120000, replace=False)`) while rendering zoomed ROIs at full native density.
+- Always **Hungarian-align** predicted domain IDs (`figure_kit.align_labels_hungarian`) before color mapping so identical tissue regions share identical colors across Ground Truth and all compared methods.
+
+---
+
+## 6. Dual Export & Two-Pass High-Resolution Visual Audit
+
+Always export **both** `.pdf` (for LaTeX) and `.png` (300 DPI) via `save_dual()`, confirm **0 Matplotlib warnings**, and inspect **100% of PNGs at `high` resolution** before integrating into LaTeX — fixing every single spotted micro-overlap or tissue-framing issue in a dedicated surgical polish pass.

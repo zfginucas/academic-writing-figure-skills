@@ -80,6 +80,9 @@ From `ALL_JOURNALS.llm_cards.top_panel_idioms`, the ten most frequently used vis
 
 ## 4. Verified Hex Palette Tokens by Venue Family (Harmonized with `figure_kit.py`)
 
+> [!IMPORTANT]
+> **Critical CNS Restraint Rule (v2.1 Audit Correction)**: The pastel `surface_*` hex tokens extracted below reflect occasional publisher-typeset conceptual bands in review articles (`Nature Reviews`, `Cell` Graphical Abstracts). **For primary research figures, DO NOT wrap Matplotlib subplots in tinted rounded pastel cards (`draw_soft_card`) or wash axes/titles/chrome in a single theme color.** Keep the structural skeleton **100% pure `#000000` black on `#FFFFFF` pure white** (zero grids, zero text boxes, `frameon=False` legends) and reserve unified, vivid multi-color palettes (`figure_kit.METHOD_PALETTE` & `SPATIAL_PAL`) strictly for encoding **data** (see `visual_aesthetic_system.md` & `cns_figure_playbook.md`).
+
 ### 4.1 Critical Audit Warning: The Crimson Masthead Artifact (`#C81818` / `#C80818` / `#C81828`)
 
 In raw pixel-quantized `top_hex_palettes_by_venue_family`, saturated reds (`#C81818`, `#C80818`, `#C81828`) appear among top tokens for *Nature Biotechnology* (`J057`, `J059`) and *Nature Methods* (`J102`, `J103`). Visual verification proves these hexes originate **almost exclusively from the journal page's top crimson `ARTICLE` masthead banner**, NOT from figure interiors! When masthead banners are excluded, **all top journal families converge on low-saturation, print-safe editorial pastel surfaces (`8–20%` saturation) paired with disciplined cool-vs-warm semantic accents**.

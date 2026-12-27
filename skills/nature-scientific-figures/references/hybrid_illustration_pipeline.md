@@ -1,59 +1,44 @@
-# Hybrid AI Sprite-Sheet + Matplotlib Vector Pipeline
+# Flat Vector Geometry First — Strict Scope for Optional AI Scientific Sprites
 
-Why pure AI-generated scientific diagrams fail — and why pure Matplotlib box diagrams look like amateur slides — and how combining both produces *Nature*-cover-grade clarity.
-
----
-
-## 1. The Core Problem & Hybrid Solution
-
-- **Pure AI image generation** renders gorgeous biological textures (tissue sections, organs, cellular niches, molecular receptors), **but fails badly on dense scientific text, equations, exact data points, and precise alignment** (warped letters, hallucinated numbers, unreadable fuzzy fonts on zoom).
-- **Pure Matplotlib / TikZ boxes** give razor-sharp vector text and exact data, **but lack biological richness** when drawing organs, histology slides, or cellular interactions.
-- **The Hybrid Solution**:
-  1. Generate **100% text-free** editorial sprite sheets on a **solid pure white `#FFFFFF` background** using an image-generation model.
-  2. Extract individual sprites with **border-connected flood-fill alpha matting** so interior white highlights (cell lumens, white sclera, glass slide reflections) are preserved while exterior backgrounds become 100% transparent.
-  3. Composite sprites onto Matplotlib axes via `AnnotationBbox(OffsetImage(..., interpolation="lanczos"))` alongside **100% vector Matplotlib text, math, arrows, and real data plots**.
+Lessons learned from auditing real *Nature* / *Cell* / *Science* (CNS) plates (`J002`, `J003`, `J014`, `J021`, `J023`, `J034`) against over-decorated BioRender/AI-sprite drafts.
 
 ---
 
-## 2. Prompt Engineering Rules for Text-Free Scientific Sprite Sheets
+## 1. Core Rule: Flat Vector Geometry & Real Data First (Zero 3D Watercolor Clipart!)
 
-Always batch 3–8 cohesive icons onto a single grid sheet so all icons across the entire paper share **one unified editorial art style** (line weight, pastel watercolor + clean ink outline, lighting):
+In published CNS articles, **>90% of conceptual and mechanism panels are built from crisp flat 2D vector geometry, pure monochrome anatomical line contours, banded data matrices, and real microscopy/histology** — NOT 3D shaded watercolor icons.
 
-### Proven Prompt Blueprint
+| Concept Type | NEVER Use AI 3D Watercolor Icons | Authentic CNS Visual Encoding |
+| :--- | :--- | :--- |
+| GPU streaming / chunked memory | 3D blue GPU chip, glowing server rack | **Flat striped $N\times d$ matrix sliced into $B$-row chunks** vs. $N\times N$ dense square + escalating RAM bars (`J021`, `J023`) |
+| Non-circular gene excision / zero leakage | 3D golden padlock, vault, scissors | **Flat genomic panel bar** (`4,906 input genes` grey + `95 excised (0%)` crimson segment, `J003` Fig. 7A style) |
+| Monotone variational energy / optimization | 3D glass bowl with glowing marble | **Flat 4-node cyclic graph** `(v → u → Θ → Q)` with `ΔJ ≤ 0` or crisp mini monotone decay curve |
+| Anatomical organ/tissue context (brain, lobule, cortex) | Soft shaded 3D watercolor sticker | **Pure `#000000` flat anatomical contour line art** (e.g., Allen CCF brain outline, hexagonal hepatic lobule with portal/central markers, layered cortical cross-section with crisp shaded flat cells) |
+| Cell-to-cell signaling / L–R interface | Glossy 3D sphere cartoon | **Flat 2-cell schematic** (crisp `#000000`-outlined circles + nuclei + dashed boundary line + black arrow) paired with real cross-boundary expression curves |
+
+---
+
+## 2. When Optional Text-Free Flat 2D Sprites Are Appropriate
+
+Generate a text-free sprite sheet **ONLY** when an overview plate genuinely requires recognizable whole-organism or complex organ silhouettes (e.g., *Cell* Graphical Abstract or a multi-organ clinical cohort wheel where hand-coding 8 Bezier organ silhouettes in Matplotlib would look crude):
+
+1. **Strict Style Lock**: Prompt for **pure flat 2D editorial line-art / flat vector** (NO 3D shading, NO watercolor wash, NO drop shadows, NO gradients, NO frames) on solid `#FFFFFF` white.
+2. **100% Text-Free**: Strictly forbid any text, letters, numbers, labels, or arrows inside the generated image — render all text as crisp vector Matplotlib typography.
+3. **Serial Generation (Avoid 503 Capacity Errors)**: Always invoke image-generation subagents **1 at a time serially** (not 3–4 in parallel) using standard aspect ratios (`16:9` or `1:1`).
+4. **Border-Connected Flood-Fill Alpha Matting**: Always strip `#FFFFFF` exterior backgrounds via `figure_kit.crop_sprite_alpha()` (seeded strictly from the 4 outer crop borders via `scipy.ndimage.binary_propagation`) so enclosed white biological lumens stay opaque while outer borders blend cleanly with zero white boxes.
+
+---
+
+## 3. Proven Flat-2D Prompt Blueprint (Only When Genuinely Needed)
+
 ```text
-Flat editorial scientific illustration sprite sheet in Nature Methods / BioRender style,
+Minimalist flat 2D scientific line-art icon sheet in Nature / Cell Art Department style,
 arranged cleanly in a [2x4 / 1x3] grid with wide pure white (#FFFFFF) margins between icons.
-Icons: (1) [organ/mechanism 1], (2) [organ/mechanism 2], ...
-Style: soft muted editorial pastel palette (slate blue #4874A6, sage teal #4A9A8E,
-warm ochre #D48850, soft rose #CC6668), delicate crisp dark-slate outlines, subtle shading.
+Icons: (1) [organ 1], (2) [organ 2], ...
+Style: crisp thin black (#000000) outlines, flat unshaded solid fills (muted navy/coral/sage),
+zero 3D rendering, zero gradients, zero watercolor texture, zero drop shadows.
 STRICT RULES:
-- ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO LABELS, NO ARROWS, NO CAPTIONS anywhere.
-- Pure flat solid white (#FFFFFF) background with no drop shadows, no frames, no grid lines.
-- Each icon fully isolated inside its own grid cell with generous white padding.
+- ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO ARROWS, NO LABELS anywhere.
+- Pure flat solid white (#FFFFFF) background with no frames or grid lines.
+- Each icon isolated inside its grid cell with generous white padding.
 ```
-
-**Three sprite sheets usually cover an entire biomedical paper**:
-1. **Organ / Tissue Atlas Sheet (`2×4`)**: e.g., cortex, breast, colon/CRC, kidney, lung, heart, tumor biopsy, microscope glass slide.
-2. **Mechanism Sheet (`1×3`)**: e.g., spatial neighborhood halo, gene excision scissors, ligand–receptor cell interface.
-3. **Concept Icon Sheet (`1×3`)**: e.g., autonomous coding agent / neural workflow icon, locked data vault, multi-layer consensus tiles.
-
----
-
-## 3. Why Border-Connected Flood-Fill Alpha Matting Beats Naive Thresholding
-
-Naive `alpha = where(rgb > 240, 0, 1)` punches ugly transparent holes inside white biological interiors (e.g., glass slides, white matter cores, vesicles).
-
-Instead, `figure_kit.crop_sprite_alpha()` uses **`scipy.ndimage.binary_propagation` seeded strictly from the four outer borders** of each cropped bounding box:
-1. Mark pixels with `all(rgb > 241)` as candidate white background.
-2. Seed propagation ONLY along the top, bottom, left, and right edges of the crop box.
-3. Propagate through connected white pixels $\to$ ONLY exterior background becomes transparent; enclosed interior white details stay 100% opaque!
-4. Compute an Euclidean distance transform (`distance_transform_edt`) for a 1.4-px anti-aliased edge feather and soften bright halo fringes (`near_bg & lum > 235`) so sprites blend seamlessly onto white or pastel panel backgrounds with zero jagged fringes.
-
----
-
-## 4. Compositing & Aspect-Ratio Best Practices
-
-- Set explicit axis limits (`ax.set_xlim(0, 10.6); ax.set_ylim(0, 6.55); ax.axis("off")`) on schematic axes so coordinate math is predictable and repeatable.
-- Place sprites with `place_sprite(ax, sprite_rgba, (x, y), zoom=0.11..0.18, zorder=5)`.
-- Always connect icons with subtle thin vector arrows (`lw=0.95`, `color="#64748B"`, `FancyArrowPatch` with `-|>,head_length=0.50,head_width=0.27`).
-- Reserve a quiet visual hierarchy: **Sprite on top $\to$ Bold `6.2 pt` short title (2–4 words) $\to$ Regular `5.4 pt` slate subtitle (3–5 words)** — NEVER write full sentences inside schematic panels!
