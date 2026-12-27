@@ -409,19 +409,87 @@ def load_journal_vector_catalog(family: str | None = None) -> list[dict[str, Any
     return out
 
 
+def sanitize_pdf_images(pdf_path: str | pathlib.Path) -> int:
+    """Rewrite Matplotlib PDF raster XObjects to canonical 8-bit DeviceRGB/DeviceGray FlateDecode.
+
+    Fixes a classic Matplotlib PDF backend bug where low-cardinality imshow images
+    (2–4 unique colors) are written as Indexed + BitsPerComponent 1/2 + PNG Predictor 10
+    without /BitsPerComponent inside /DecodeParms — causing Adobe Acrobat, Ghostscript,
+    WPS, Apple Preview, and PDF.js to drop those panels as blank white boxes while MuPDF
+    silently hides the defect. Keeps all vector paths, lines, and fonts 100% untouched.
+    """
+    try:
+        import fitz  # PyMuPDF
+    except ImportError:
+        return 0
+    import re
+    p = pathlib.Path(pdf_path)
+    doc = fitz.open(p)
+    seen: set[int] = set()
+    touched = 0
+    for page in doc:
+        for im in page.get_images(full=True):
+            xref, smask, _, _, bpc, cs = im[:6]
+            if xref not in seen:
+                seen.add(xref)
+                obj = doc.xref_object(xref, compressed=False)
+                if bpc < 8 or "Indexed" in str(cs) or "Predictor" in obj or "DecodeParms" in obj:
+                    pix = fitz.Pixmap(doc, xref)
+                    if pix.alpha:
+                        pix = fitz.Pixmap(pix, 0)
+                    if pix.colorspace != fitz.csRGB:
+                        pix = fitz.Pixmap(fitz.csRGB, pix)
+                    sm = f" /SMask {smask} 0 R" if smask else ""
+                    doc.update_object(
+                        xref,
+                        f"<< /Type /XObject /Subtype /Image /Width {pix.width} /Height {pix.height} "
+                        f"/ColorSpace /DeviceRGB /BitsPerComponent 8{sm} >>",
+                    )
+                    doc.update_stream(xref, pix.samples, compress=True)
+                    touched += 1
+            if smask and smask not in seen:
+                seen.add(smask)
+                sobj = doc.xref_object(smask, compressed=False)
+                if "Predictor" in sobj or "DecodeParms" in sobj:
+                    spix = fitz.Pixmap(doc, smask)
+                    if spix.colorspace != fitz.csGRAY:
+                        spix = fitz.Pixmap(fitz.csGRAY, spix)
+                    sw = int(re.search(r"/Width\s+(\d+)", sobj).group(1))
+                    sh = int(re.search(r"/Height\s+(\d+)", sobj).group(1))
+                    assert spix.width == sw and spix.height == sh
+                    doc.update_object(
+                        smask,
+                        f"<< /Type /XObject /Subtype /Image /Width {sw} /Height {sh} "
+                        f"/ColorSpace /DeviceGray /BitsPerComponent 8 >>",
+                    )
+                    doc.update_stream(smask, spix.samples, compress=True)
+                    touched += 1
+    if touched > 0:
+        tmp = p.with_suffix(".sanitized.pdf")
+        doc.save(tmp, garbage=3, deflate=False)
+        doc.close()
+        tmp.replace(p)
+    else:
+        doc.close()
+    return touched
+
+
 def save_dual(
     fig: plt.Figure,
     stem_path: str | pathlib.Path,
     exts: Sequence[str] = ("pdf", "png"),
     dpi: int = 300,
+    sanitize_pdf: bool = True,
 ) -> list[pathlib.Path]:
-    """Save figure cleanly in both vector PDF and 300 DPI PNG formats and close."""
+    """Save figure cleanly in both vector PDF (ISO-32000 sanitized) and 300 DPI PNG formats and close."""
     stem = pathlib.Path(stem_path)
     stem.parent.mkdir(parents=True, exist_ok=True)
     saved: list[pathlib.Path] = []
     for ext in exts:
         p = stem.with_suffix(f".{ext.lstrip('.')}")
         fig.savefig(p, dpi=dpi)
+        if sanitize_pdf and p.suffix.lower() == ".pdf":
+            sanitize_pdf_images(p)
         saved.append(p)
     plt.close(fig)
     return saved
